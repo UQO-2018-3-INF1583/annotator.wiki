@@ -172,6 +172,7 @@ Relation avec les autres interfaces : Cette interface est dépendante de l’int
 | Termes | Description |
 | :----: | ----------- |
 | Annotation | L’association d’une partie d’un texte à une catégorie prédéfinie dans le corpus. Dans le contexte de la présente application, une annotation produit aussi un symbole visuel sur le texte en question, soit le surlignage du texte visé et une note indiquant la catégorie spécifiée. |
+| Entité | Représente une abstraction que l'on considère comme une réalité. L'entité est utilisé pour annoter un mot ou une partie du texte.  |
 | Catégorie | Une catégorie d’annotation déterminée par l’administrateur de projet. Ces catégories sont les seules annotations possibles pour l’annotateur. |
 | Corpus | L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même au projet. |
 | Projet | Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet. |
