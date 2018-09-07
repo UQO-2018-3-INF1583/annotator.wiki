@@ -44,8 +44,11 @@ Une utilisation future de l’application pourrait exploiter les bénéfices de 
 
 On suppose qu’un utilisateur type n’a pas nécessairement d’expertise particulière en informatique et le logiciel doit donc être assez intuitif.
 
-<a name="exigences"></a>
+<a name="exigences">
+
 # II Spécification des exigences
+
+</a>
 
 <a name="fonctionnement"></a>
 ## 1. Fonctionnement général
@@ -68,6 +71,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 **1.4.** L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
 
 <a name="admin"></a>
+
 ## 2. Administrateur du système
 
 **2.1.** Il doit pouvoir créer un compte d'administrateur de projet pour chaque projet.
@@ -75,6 +79,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 **2.2.** Il a aussi tous les droits d'administrateur de projet.
 
 <a name="projet"></a>
+
 ## 3. Administrateur de projet
 
 **3.1.** Il doit pouvoir définir le corpus à annoter (téléverser ses documents).
@@ -95,6 +100,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 **3.4.** Il a aussi tous les droits d'annotateur.
 
 <a name="annotateur"></a>
+
 ## 4. Annotateur
 
 **4.1.** Il doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet.
@@ -108,6 +114,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 **4.5.** Plusieurs annotations peuvent être associées au même texte.
 
 <a name="lecteur"></a>
+
 ## 5. Lecteur
 
 **5.1.** Il doit pouvoir visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
@@ -115,9 +122,11 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 **5.2.** Il a la possibilité de télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
 <a name="securite"></a>
+
 ## 6. Sécurité
 
 <a name="connexion"></a>
+
 **6.1.** Connexion et authentification
 
 **6.1.1.** L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
@@ -125,71 +134,133 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 **6.1.2.** L’application doit permettre de restaurer le mot de passe en cas de perte.
 
 <a name="acces"></a>
+
 **6.2.** L'accès au documents
 
 **6.2.1.** L’application doit permettre de gérer les accès et les restrictions aux projets et documents.
 
 <a name="interfaces"></a>
-## 7. Interfaces externes
 
-**7.1.** Interface d’authentification des utilisateurs
+## 7. Interfaces
 
-Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question.<br/>
-Source de données : Les données en relations avec les utilisateurs sont récupérées directement de la base de données en place.<br/>
-Relation avec les autres interfaces : Cette interface définit les droits que l’utilisateur a lorsque sa session est commencée.
+**7.1.** Authentification des utilisateurs
 
-**7.2.** Interface de sélection du répertoire
+<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question. 
 
-Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte.<br/>
-Source et destination de données : Les données sont récupérées et importées directement de la base de données en place.<br/>
-Relation avec les autres interfaces : Cette interface définit ce qui sera ouvert dans l’interface de manipulation des données.
+<u>Source de données</u> : Les données en relations avec les utilisateurs sont récupérées directement de la base de données en place.
 
-**7.3.** Interface d’administrateur de projet
+<u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur a lorsque sa session est commencée.
 
-Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.<br/>
-Source et destination de données : Toutes données modifiées ou ajoutées (permissions et utilisateurs) proviennent de la base de données en place.<br/>
-Relation avec les autres interfaces : Cette interface en affecte plusieurs dont l’interface de manipulation des données.
+**7.2.** Sélection du répertoire
 
-**7.4.** Interface de manipulation des données
+<u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte.
 
-Cette interface permet de visualiser le fichier xml et de lui appliquer des annotations.<br/>
-Destination de données : Toutes données modifiées prennent effet directement dans la base de données en place.<br/>
-Relation avec les autres interfaces : Cette interface est dépendante de l’interface de création de catégories.
+<u>Source et destination de données</u> : Les données sont récupérées et importées directement de la base de données en place.
 
-**7.5.** Interface de création de catégories
+<u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera ouvert dans l’interface de manipulation des données.
 
-**7.6.** Interface de l’administrateur système
+**7.3.** Administration de projet
+
+<u>Interactions</u> : Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.
+
+<u>Source et destination de données</u> : Toutes données modifiées ou ajoutées (permissions et utilisateurs) proviennent de la base de données en place.
+
+<u>Relation avec les autres interfaces</u> : Cette interface en affecte plusieurs dont l’interface de manipulation des données.
+
+**7.4.** Manipulation des données
+
+<u>Interactions</u> : Cette interface permet de visualiser le fichier xml et de lui appliquer des annotations.
+
+<u>Source et destination de données</u> : Toutes données modifiées prennent effet directement dans la base de données en place.
+
+<u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface de création de catégories.
+
+**7.5.** Gestion des annotations
+
+<u>Interactions</u> : 
+
+<u>Source et destination de données</u> :
+
+<u>Relation avec les autres interfaces</u> :
+
+**7.6.** Administration du système
+
+<u>Interactions</u> :
+
+<u>Source et destination de données</u> :
+
+<u>Relation avec les autres interfaces</u> :
+
+## 8. Brat
 
 <a name="glossaire"></a>
+
 # III Glossaire
-+ Administrateur de projet
-> Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet, et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
-+ Administrateur de système
-> Celui-ci peut ajouter des administrateurs de projet et est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.)
-+ Annotateur
-> Un utilisateur ayant les droits d’accès à un corpus et ajouter des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs.
-+ Annotation
-> L’association d’une partie d’un texte à une catégorie prédéfinie dans le corpus. Dans le contexte de la présente application, une annotation produit aussi un symbole visuel sur le texte en question, soit le surlignage du texte visé et une note indiquant la catégorie spécifiée.
-+ Catégorie
-> Une catégorie d’annotation déterminée par l’administrateur de projet. Ces catégories sont les seules annotations possibles pour l’annotateur.
-+ Corpus
-> L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même au projet.
-+ Lecteur
-> Un utilisateur quelconque qui accède à la partie publique de l’application via le web.
-+ Projet
-> Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet.
-+ Texte de corpus
-> Le fichier texte ou le fichier de format UIMA.
+
+* Administrateur de projet
+  
+  Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet, et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
+
+* Administrateur de système
+
+  Celui-ci peut ajouter des administrateurs de projet et est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.)
+
+* Annotateur
+   
+  Un utilisateur ayant les droits d’accès à un corpus et ajouter des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs.
+
+* Annotation 
+
+    Une annotation est de l’information ajouté à du texte qui amène plus de précision et fait des liens avec des concepts sans pour autant changer le contenu du texte initial.
+
+  * Entité
+  
+      Une entité est une section de texte composé de mot qui a un début et une fin qui peut être référencé par d’autre annotation.
+
+  * Type
+  
+      Une type est un nom que nous donnons à une entité pour la catégoriser (ex. personne, pays).
+
+  * Relation
+  
+      Une relation est une liaison entre deux entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble.     
+
+  * Attribut
+  
+      Un attribut est de l’information supplémentaire qui peut être donné à une entité et qui peut avoir une valeur (ex. Nom, Âge).
+
+  * Événemet
+  
+      Une relation N-air entre différente entité, ou chaque relation est accompagné d'un type (ex. Assasinat avec les arcs Victime et Assassin)
+
+* Corpus
+  
+  L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même au projet.
+
+* Lecteur
+  
+  Un utilisateur quelconque qui accède à la partie publique de l’application via le web.
+
+* Projet
+  
+  Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet.
+
+* Texte de corpus
+   
+  Le fichier texte ou le fichier de format UIMA.
 
 <a name="contraintes"></a>
+
 # IV Contraintes d’ordre général
-- Tout le cheminement (cahier de charges, plan de tests, code, ...) doit être partagé sur GitHub.
 
-- L'application doit fonctionner au moins sur les navigateurs Chrome et Firefox.
+* Tout le cheminement (cahier de charges, plan de tests, code, ...) doit être partagé sur GitHub.
 
-- L'application sera développée en utilisant soit la plateforme de développement Firebase, soit Docker sur un VPS Linux, soit ... .
+* L'application doit fonctionner au moins sur les navigateurs Chrome et Firefox.
+
+* L'application sera développée en utilisant soit la plateforme de développement Firebase, soit Docker sur un VPS Linux.
 
 <a name="evolution"></a>
+
 # V Évolution de l'application
 
-- Traitement des situations où deux annotateurs ne sont pas en accord (e.g. niveau de certitude).
+* Traitement des situations où deux annotateurs ne sont pas en accord (e.g. niveau de certitude).
