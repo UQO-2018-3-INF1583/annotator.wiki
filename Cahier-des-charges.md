@@ -26,6 +26,8 @@ II. [Spécification des exigences](#exigences)
 
   7. [Interfaces externes](#interfaces)
 
+  8. [Brat](#brat)
+
 III. [Glossaire](#glossaire)
 
 IV. [Contraintes d’ordre général](#contraintes)
@@ -160,6 +162,33 @@ Relation avec les autres interfaces : Cette interface est dépendante de l’int
 **7.5.** Interface de création de d'annotation
 
 **7.6.** Interface de l’administrateur système
+
+<a name="brat"></a>
+## 8. Brat
+**8.1.** Entité
+**8.1.1** Format
+| Champs | Description | Type |
+| ------ | ----------- | ---- |
+| type | Le nom de l'entité | string |
+| labels | Les labels sont utilisées lors de l'affichage de l'annotation | string |
+| bgColor | La couleur de l'annotation dans le texte | string |
+| borderColor | La couleur de la bordure de l'annotation | string |
+**8.1.2** Exemple
+```javascript
+
+var collData = {
+    entity_types: [{
+            type   : 'Person',
+            labels : ['Person', 'Per'],
+            bgColor: '#7fa2ff',
+            borderColor: 'darken'
+    }]
+};
+```
+**8.2.** Attribut
+**8.3.** Relation
+**8.4.** Événement
+
 
 <a name="glossaire"></a>
 # III Glossaire
