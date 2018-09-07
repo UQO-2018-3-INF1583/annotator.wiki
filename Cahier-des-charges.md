@@ -159,7 +159,9 @@ Cette interface permet de visualiser le fichier xml et de lui appliquer des anno
 Destination de données : Toutes données modifiées prennent effet directement dans la base de données en place.<br/>
 Relation avec les autres interfaces : Cette interface est dépendante de l’interface de création d'annotation.
 
-**7.5.** Interface de création de d'annotation
+**7.5.** Interface de création d'annotation
+
+Cette interface permet la création/suppression/modification d'entités et d'attributs par l'administrateur de projet.
 
 **7.6.** Interface de l’administrateur système
 
