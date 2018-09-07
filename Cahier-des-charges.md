@@ -67,20 +67,11 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 | [2.1.3](#projet) | Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, gérer les catégories d’annotation, gérer les documents du projet |
 | [2.1.4](#system) | Administrateur du système  | Il doit pouvoir gérer les administrateurs de projet |
 
+<i>* Tous types d'utilisateurs à les droits de tout les types qui le précèdent.</i>
 
 <p align="center">Table: Rôles des utilisateurs</p>
 
-<i>* Tout type d'utilisateur à les droit de tout les types qui le précèdent.</i>
-
 #### 2.1.1. Lecteur <a name="lecteur"></a>
-
-* Doit pouvoir se connecter au système et avoir une identité unique. <a name="connexion"></a>
-
-  * L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
-
-  * L’application doit permettre de se connecter grâce à un compte d'un réseau social.
-
-* L’application doit permettre de restaurer le mot de passe en cas de perte.
 
 * Il doit pouvoir visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
 
@@ -88,37 +79,45 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 #### 2.1.2. Annotateur <a name="annotateur"></a>
 
+* Doit pouvoir se connecter au système et avoir une identité unique. 
+
+  * L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
+
+  * L’application doit permettre de se connecter grâce à un compte d'un réseau social.
+
+* L’application doit permettre de restaurer le mot de passe en cas de perte.
+
 * Il doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet.
 
-* Il doit pouvoir visualiser les annotations existantes et les textes correspondants. 
+  * Il doit pouvoir visualiser les annotations existantes et les textes correspondants. 
 
-* Il doit pouvoir supprimer une annotation existante.
+  * Il doit pouvoir supprimer une annotation existante.
 
-* Il doit pouvoir ajouter une nouvelle annotation à partir d'un texte sélectionné.
+  * Il doit pouvoir ajouter une nouvelle annotation à partir d'un texte sélectionné.
 
-* Il doit pouvoir modifier une annotation à partir d'une annotation sélectionné.
+  * Il doit pouvoir modifier une annotation à partir d'une annotation sélectionné.
 
-* Plusieurs annotations peuvent être associées au même texte.
+  * Plusieurs annotations peuvent être associées au même texte.
 
-* Une annotation peut être associée avec d'autres annotation.
+  * Une annotation peut être associée avec d'autres annotation.
+
+* Il doit être capable de contacter son administrateur de projet ou les autres annotateurs au besoin.
 
 #### 2.1.3. Administrateur de projet <a name="projet"></a>
 
-* Il doit pouvoir définir le corpus à annoter (téléverser ses documents).
+* Il doit pouvoir définir le corpus à annoter (téléverser ses documents) qui contient :
 
-* Un corpus contient les fichiers suivants:
-
-  * un ou plusieurs fichiers qui définissent les catégories d'annotation ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
+  * un ou plusieurs fichiers qui définissent les type d'entité ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
 
   * les fichiers texte .txt à annoter
 
   * les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi) qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
 
-* Il doit pouvoir modifier les catégories du projet.
+* Il doit pouvoir modifier les annotation de ses projets.
 
 * Il doit pouvoir ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
-* Il a aussi tous les droits d'annotateur.
+* Il doit être capable de contacter un administrateur de système au besoin.
 
 #### 2.1.4. Administrateur du système <a name="system"></a>
 
@@ -127,6 +126,8 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 * Il a aussi tous les droits d'administrateur de projet.
 
 * Il doit pouvoir retiré un utilisateur du système.
+
+* Il doit pouvoir faire des modifications au système lui-même.
 
 ## 3. Interfaces <a name="interfaces"></a>
 
