@@ -147,7 +147,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 <u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question. 
 
-<u>Source de données</u> : Les données en relations avec les utilisateurs sont récupérées directement de la base de données en place.
+<u>Source de données</u> : Base de données.
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur a lorsque sa session est commencée.
 
@@ -155,7 +155,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 <u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte.
 
-<u>Source et destination de données</u> : Les données sont récupérées et importées directement de la base de données en place.
+<u>Source et destination de données</u> : Base de données.
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera ouvert dans l’interface de manipulation des données.
 
@@ -163,7 +163,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 <u>Interactions</u> : Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.
 
-<u>Source et destination de données</u> : Toutes données modifiées ou ajoutées (permissions et utilisateurs) proviennent de la base de données en place.
+<u>Source et destination de données</u> : Base de données.
 
 <u>Relation avec les autres interfaces</u> : Cette interface en affecte plusieurs dont l’interface de manipulation des données.
 
@@ -171,25 +171,25 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 <u>Interactions</u> : Cette interface permet de visualiser le fichier xml et de lui appliquer des annotations.
 
-<u>Source et destination de données</u> : Toutes données modifiées prennent effet directement dans la base de données en place.
+<u>Source et destination de données</u> : Base de données et directement dans les données présente dans le client.
 
 <u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface de création de catégories.
 
 **7.5.** Gestion des annotations
 
-<u>Interactions</u> : 
+<u>Interactions</u> : Cette interface permet de modifier les annotations disponible sur un projet spécifique.
 
-<u>Source et destination de données</u> :
+<u>Source et destination de données</u> : Base de données.
 
 <u>Relation avec les autres interfaces</u> :
 
 **7.6.** Administration du système
 
-<u>Interactions</u> :
+<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du systèmes, les projets, les annotations disponible dans les projets et certaine valeurs par défaut.
 
-<u>Source et destination de données</u> :
+<u>Source et destination de données</u> : Base de données.
 
-<u>Relation avec les autres interfaces</u> :
+<u>Relation avec les autres interfaces</u> : Cette interfaces interagis avec la plupart des autres interfaces.
 
 ## 8. Brat
 
