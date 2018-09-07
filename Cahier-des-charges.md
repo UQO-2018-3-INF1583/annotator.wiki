@@ -143,39 +143,49 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 ## 7. Interfaces
 
-**7.1.** Authentification des utilisateurs
+<a name="7.1"></a>
 
-<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question. 
+### **7.1.** Authentification des utilisateurs
 
-<u>Source de données</u> : Base de données.
+<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentication par email ou grâce à différents réseaux sociaux. De plus c'est ici qu'un utilisateur peur demander à réinitialiser leurs mot de passe. 
+
+<u>Source de données</u> : Base de données et API de réseau sociaux.
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur a lorsque sa session est commencée.
 
-**7.2.** Sélection du répertoire
+<a name="7.2"></a>
 
-<u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte.
+### **7.2.** Sélection du projet
+
+<u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte et de voir les différentes annotations disponible dans celui-ci.
 
 <u>Source et destination de données</u> : Base de données.
 
-<u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera ouvert dans l’interface de manipulation des données.
+<u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera ouvert dans l’interface [**7.4**](#7.4).
 
-**7.3.** Administration de projet
+<a name="7.3"></a>
+
+### **7.3.** Administration de projet
 
 <u>Interactions</u> : Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.
 
 <u>Source et destination de données</u> : Base de données.
 
-<u>Relation avec les autres interfaces</u> : Cette interface en affecte plusieurs dont l’interface de manipulation des données.
+<u>Relation avec les autres interfaces</u> : Cette interface en affecte plusieurs dont l’interface [**7.4**](#7.4).
 
-**7.4.** Manipulation des données
+<a name="7.4"></a>
 
-<u>Interactions</u> : Cette interface permet de visualiser le fichier xml et de lui appliquer des annotations.
+ ### **7.4.** Manipulation de projets
 
-<u>Source et destination de données</u> : Base de données et directement dans les données présente dans le client.
+<u>Interactions</u> : Cette interface permet à un utilisateur de visualiser le fichier sélectionner et de lui appliquer des annotations qui ont été défini.
 
-<u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface de création de catégories.
+<u>Source et destination de données</u> : Base de données et directement dans les données présentes dans le client.
 
-**7.5.** Gestion des annotations
+<u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface [**7.5**](#7.5) et est choisi dans d'interface [**7.2**](#7.2).
+
+<a name="7.5"></a>
+
+### **7.5.** Gestion des annotations
 
 <u>Interactions</u> : Cette interface permet de modifier les annotations disponible sur un projet spécifique.
 
@@ -183,13 +193,17 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 <u>Relation avec les autres interfaces</u> :
 
-**7.6.** Administration du système
+<a name="7.6"></a>
 
-<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du systèmes, les projets, les annotations disponible dans les projets et certaine valeurs par défaut.
+### **7.6.** Administration du système
+
+<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du systèmes, les projets, les annotations disponible dans les projets et certaine valeurs par défaut et d'assigner des administrateurs de projet sur un projet.
 
 <u>Source et destination de données</u> : Base de données.
 
 <u>Relation avec les autres interfaces</u> : Cette interfaces interagis avec la plupart des autres interfaces.
+
+<a name="brat"></a>
 
 ## 8. Brat
 
