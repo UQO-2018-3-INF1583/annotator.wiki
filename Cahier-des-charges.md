@@ -34,12 +34,13 @@ V. [Évolution de l'application](#evolution)
 
 <a name="introduction"></a>
 # I Introduction
-L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou annoter des fichiers texte. Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent création/suppression de catégories, création/suppression d'annotations, gestion d'annotateurs par projet.
+L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou annoter des fichiers texte. Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent la création/suppression d'annotations et la gestion d'annotateurs par projet.
 
-Dans l’application, un projet n’est autre qu’un corpus de fichiers texte. Chaque projet possède ses propres catégories d’annotations. Une annotation peut être définie dans une ou plusieurs catégories.
+Dans l’application, un projet n’est autre qu’un corpus de fichiers texte. Chaque projet possède ses propres annotations.
 
 L’application n’est pas réservée à un seul domaine d’application - elle sera utile dans multiples contextes où l’utilisation des annotations est nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir de textes écrits.
-Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon les catégories “symptôme” et diverses maladies. Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés au patients où l’annotation “diabète” apparaît dans son dossier.
+
+Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon des annotations comme l'entité “symptôme” et "diverses maladies". Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés au patients où l’annotation “diabète” apparaît dans son dossier.
 Une utilisation future de l’application pourrait exploiter les bénéfices de l’apprentissage automatique afin de trouver des liens auparavant inconnus entre certains symptômes et maladies.
 
 On suppose qu’un utilisateur type n’a pas nécessairement d’expertise particulière en informatique et le logiciel doit donc être assez intuitif.
@@ -59,7 +60,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 | Utilisateurs  | Fonctions |
 | ------------- | ------------- |
 | Administrateur du système  | Il doit pouvoir gérer les administrateurs de projet  |
-| Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, gérer les catégories d’annotation, gérer les documents du projet  |
+| Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, gérer les annotations du projet, gérer les documents du projet  |
 | Annotateur  | Il doit pouvoir consulter et annoter un document |
 | Lecteur  | Il doit pouvoir consulter les documents annotés |
 <p align="center">Table: Rôles des utilisateurs</p>
@@ -81,14 +82,14 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 **3.1.1.** Un corpus contient les fichiers suivants:
 
-- un ou plusieurs fichiers qui définissent les catégories d'annotation ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
+- un ou plusieurs fichiers qui définissent les annotations
 
 - les fichiers texte .txt à annoter
 
 - les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi)
   qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
 
-**3.2.** Il doit pouvoir modifier les catégories du projet.
+**3.2.** Il doit pouvoir modifier et supprimer les annotations du projet.
 
 **3.3.** Il doit pouvoir ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
@@ -99,7 +100,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 **4.1.** Il doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet.
 
-**4.2.** Il doit pouvoir visualiser les annotations existantes d'une catégorie donnée et les textes correspondants. 
+**4.2.** Il doit pouvoir visualiser les annotations existantes.
 
 **4.3.** Il doit pouvoir supprimer une annotation existante.
 
@@ -110,7 +111,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 <a name="lecteur"></a>
 ## 5. Lecteur
 
-**5.1.** Il doit pouvoir visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+**5.1.** Il doit pouvoir visualiser les différentes annotations d’un corpus de texte.
 
 **5.2.** Il a la possibilité de télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
@@ -154,9 +155,9 @@ Relation avec les autres interfaces : Cette interface en affecte plusieurs dont 
 
 Cette interface permet de visualiser le fichier xml et de lui appliquer des annotations.<br/>
 Destination de données : Toutes données modifiées prennent effet directement dans la base de données en place.<br/>
-Relation avec les autres interfaces : Cette interface est dépendante de l’interface de création de catégories.
+Relation avec les autres interfaces : Cette interface est dépendante de l’interface de création d'annotation.
 
-**7.5.** Interface de création de catégories
+**7.5.** Interface de création de d'annotation
 
 **7.6.** Interface de l’administrateur système
 
@@ -164,17 +165,17 @@ Relation avec les autres interfaces : Cette interface est dépendante de l’int
 # III Glossaire
 | Rôles | Description |
 | :---: | ----------- |
-| Administrateur | Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet, et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur. |
+| Administrateur | Un utilisateur créateur d’un projet. Celui-ci peut déterminer les annotations associées au corpus, ajouter des annotateurs au projet, et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur. |
 | Administrateur de projet | Celui-ci peut ajouter des administrateurs de projet et est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.) |
-| Annotateur | Un utilisateur ayant les droits d’accès à un corpus et ajouter des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs. |
+| Annotateur | Un utilisateur ayant les droits d’accès à un corpus et ajouter des annotations aux documents du corpus selon les annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs. |
 | Lecteur | Un utilisateur quelconque qui accède à la partie publique de l’application via le web. |
 
 | Termes | Description |
 | :----: | ----------- |
 | Projet | Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet. |
-| Corpus | L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même au projet. |
+| Corpus | L’ensemble des utilisateurs (administrateur, annotateurs), des annotation et des textes qui sont associés au même au projet. |
 | Texte de corpus | Le fichier texte ou le fichier de format UIMA. |
-| Annotation | Regroupement des concepts d'entité, de relation, d'événement et d'attribut. Une annotation produit aussi un symbole visuel sur le texte en question, soit le surlignage du texte visé et une note indiquant la catégorie spécifiée. |
+| Annotation | Regroupement des concepts d'entité, de relation, d'événement et d'attribut. Une annotation produit aussi un symbole visuel sur le texte en question, soit le surlignage du texte visé et une note indiquant l'annotation spécifiée. |
 | Entité | Représente une abstraction que l'on considère comme une réalité. L'entité est utilisé pour annoter un mot ou une partie du texte.  |
 | Attribut | Permet l'ajout d'information sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elle est célèbre, on y ajouterais l'attribut "Célèbre". |
 | Relation | Permet une liaison binaire entre deux annotations afin de créer une dépendance. La relation peut être unilatérale et bilatérale |
