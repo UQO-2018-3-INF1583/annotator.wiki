@@ -181,6 +181,112 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 ## 4. Brat <a name="brat"></a>
 
+### 4.1. Donnees
+
+[Reference](http://brat.nlplab.org/embed.html)
+
+#### Données des collections (collData)
+
+##### Type
+
+```json
+{
+    "entity_types": [
+        {
+            "type": "Person",
+            "labels": [ "Person", "Per" ],
+            "bgColor": "#7fa2ff",
+            "borderColor": "darken"
+        }
+    ]
+}
+```
+
+##### Attribut
+
+```json
+{
+    "entity_attribute_types": [
+        {
+            "type": "Notorious",
+            "values": {"Notorious": { "glyph": "★" }},
+            "bool": "Notorious"
+        }
+    ]
+}
+```
+
+##### Relation
+
+```json
+{ 
+    "relation_types": [
+        {
+            "type": "Anaphora",
+            "labels": [ "Anaphora", "Ana" ],
+            "dashArray": "3,3",
+            "color": "purple",
+            "args": [
+                {"role": "Anaphor", "targets": [ "Person" ]},
+                {"role": "Entity",  "targets": [ "Person" ]}
+            ]
+        }
+    ]
+}
+```
+
+##### Événement
+
+```json
+{  
+    "event_types": [
+        {
+            "type": "Assassination",
+            "labels": [ "Assassination", "Assas" ],
+            "bgColor": "lightgreen",
+            "borderColor": "darken",
+            "arcs": [
+                {
+                  "type": "Victim", 
+                  "labels": [ "Victim", "Vict" ]
+                },
+                {
+                  "type": "Perpetrator", 
+                  "labels": [ "Perpetrator", "Perp" ], 
+                  "color": "green"
+                }
+            ]
+        }
+    ]
+}
+```
+
+#### Données du document (docData)
+
+![Annotation Example](https://i.imgur.com/aLoSmtR.png "Annotation Example")
+
+```json
+{
+   "text":"Ed O'Kelley was the man who shot the man who shot Jesse James.",
+   "entities":[
+      ["T1", "Person", [[0, 11]]],
+      ["T2", "Person", [[20, 23]]],
+      ["T3", "Person", [[37, 40]]],
+      ["T4", "Person", [[50, 61]]]
+   ],
+   "attributes":[["A1", "Notorious", "T4"]],
+   "relations":[["R1", "Anaphora", [["Anaphor", "T2"], ["Entity", "T1"]]]],
+   "triggers":[
+      ["T5", "Assassination", [[45, 49]]],
+      ["T6", "Assassination", [[28, 32]]]
+   ],
+   "events":[
+      ["E1", "T5", [["Perpetrator", "T3"], ["Victim", "T4"]]],
+      ["E2", "T6", [["Perpetrator", "T2"], ["Victim", "T3"]]]
+   ]
+}
+```
+
 # III Glossaire <a name="glossaire"></a>
 
 * Administrateur de projet
