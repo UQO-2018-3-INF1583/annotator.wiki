@@ -2,6 +2,7 @@
 |Date|Version|Description|Auteurs|
 |-------|-------|-------|-------|
 2017-12-21|1.0|Création du document|Étudiants du cours INF1583 Aut 2017 à l'Université du Québec en Outaouais|
+2018-09-18|2.0|Modification de l'intégration de brat|Étudiants de l'équipe #1 du cours INF1583 Aut 2018 à l'UQO|
 
 # Table des matières
 I. [Introduction](#introduction)
@@ -181,7 +182,48 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 ## 4. Brat <a name="brat"></a>
 
-### 4.1. Donnees
+### 4.1. Actions
+
+<i>(?) : Actions facultative.</i><br />
+<i>(X) : Actions peut-etre fait a repetition.</i>
+
+#### 4.1.1 Ajouter une annotation
+
+##### Entité
+
+1. Sélectionner une section de texte.
+2. Choix d'un type dans la liste de type disponible à la gauche.
+3. (?) Ajouter des attributs.
+4. (?) Ajouté une note.
+5. Appuyer sur "OK".
+
+##### Événement
+
+1. Sélectionner une section de texte.
+2. Choix d'un type d'événement.
+3. (?) Ajouté un (des) attribut(s) à l'événement.
+4. (?) Faire la négation de l'événement.
+5. (?) Ajouté une note.
+6. Appuyer sur "OK".
+7. (X) Cliquer sur l'événement et garder enfoncé et déplacer le curseur sur une autre entité qui deviendra un de ses arguments.
+    1. Choisir le type.
+    2. Appuyer sur "OK".
+
+##### Relation
+
+1. Sélectionner une entité déjà créée.
+2. Cliquer sur l'entité et garder enfoncé et déplacer le curseur sur une autre entité.
+3. Choisir le type de relation.
+4. Appuyer sur "OK".
+
+#### 4.1.2 Modifier une annotation
+
+#### 4.1.3 Supprimer une annotation
+
+1. Double cliquer sur une annotation.
+2. Appuyer sur "Delete".
+
+#### 4.1. Donnees
 
 [Reference](http://brat.nlplab.org/embed.html)
 
