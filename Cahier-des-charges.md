@@ -366,7 +366,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
   
       Permet l'ajout d'information sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elle est célèbre, on y ajouterais l'attribut "Célèbre". Elle peut aussi avoir une valeur.
 
-  * Événemet
+  * Événement
   
       Définisse une relation n-aire entre des annotations (entité ou évenement) où chaque relation est accompagné d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
 
