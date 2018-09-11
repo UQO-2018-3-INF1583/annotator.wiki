@@ -27,6 +27,8 @@ II. [Spécification des exigences](#exigences)
 
   7. [Interfaces externes](#interfaces)
 
+  8. [Brat](#brat)
+
 III. [Glossaire](#glossaire)
 
 IV. [Contraintes d’ordre général](#contraintes)
@@ -37,10 +39,11 @@ V. [Évolution de l'application](#evolution)
 
 L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou annoter des fichiers texte. Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent création/suppression de catégories, création/suppression d'annotations, gestion d'annotateurs par projet.
 
-Dans l’application, un projet n’est autre qu’un corpus de fichiers texte. Chaque projet possède ses propres catégories d’annotations. Une annotation peut être définie dans une ou plusieurs catégories.
+Dans l’application, un projet n’est autre qu’un corpus de fichiers texte. Chaque projet possède ses propres annotations.
 
 L’application n’est pas réservée à un seul domaine d’application - elle sera utile dans multiples contextes où l’utilisation des annotations est nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir de textes écrits.
-Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon les catégories “symptôme” et diverses maladies. Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés au patients où l’annotation “diabète” apparaît dans son dossier.
+
+Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon des annotations comme l'entité “symptôme” et "diverses maladies". Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés au patients où l’annotation “diabète” apparaît dans son dossier.
 Une utilisation future de l’application pourrait exploiter les bénéfices de l’apprentissage automatique afin de trouver des liens auparavant inconnus entre certains symptômes et maladies.
 
 On suppose qu’un utilisateur type n’a pas nécessairement d’expertise particulière en informatique et le logiciel doit donc être assez intuitif.
@@ -349,23 +352,23 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
   * Entité
   
-      Une entité est une section de texte composé de mot qui a un début et une fin qui peut être référencé par d’autre annotation.
+      Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composé de mot qui a un début et une fin qui peut être référencé par d’autre annotation.
 
   * Type
   
       Une type est un nom que nous donnons à une entité pour la catégoriser (ex. personne, pays).
 
   * Relation
-  
-      Une relation est une liaison entre deux entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble.     
+   
+      Permet une liaison binaire entre entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble. La relation peut être unilatérale et bilatérale.     
 
   * Attribut
   
-      Un attribut est de l’information supplémentaire qui peut être donné à une entité et qui peut avoir une valeur (ex. Nom, Âge).
+      Permet l'ajout d'information sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elle est célèbre, on y ajouterais l'attribut "Célèbre". Elle peut aussi avoir une valeur.
 
   * Événemet
   
-      Une relation N-air entre différente entité, ou chaque relation est accompagné d'un type (ex. Assasinat avec les arcs Victime et Assassin)
+      Définisse une relation n-aire entre des annotations (entité ou évenement) où chaque relation est accompagné d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
 
 * Corpus
   
