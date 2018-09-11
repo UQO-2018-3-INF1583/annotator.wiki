@@ -336,55 +336,55 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 * Administrateur de projet
   
-  Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet, et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
+  > Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet, et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
 
 * Administrateur de système
 
-  Celui-ci peut ajouter des administrateurs de projet et est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.)
+  > Celui-ci peut ajouter des administrateurs de projet et est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.)
 
 * Annotateur
    
-  Un utilisateur ayant les droits d’accès à un corpus et ajouter des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs.
+  > Un utilisateur ayant les droits d’accès à un corpus et ajouter des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs.
 
 * Annotation 
 
-    Une annotation est de l’information ajouté à du texte qui amène plus de précision et fait des liens avec des concepts sans pour autant changer le contenu du texte initial.
+    > Une annotation est de l’information ajouté à du texte qui amène plus de précision et fait des liens avec des concepts sans pour autant changer le contenu du texte initial.
 
   * Entité
   
-      Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composé de mot qui a un début et une fin qui peut être référencé par d’autre annotation.
+      > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composé de mot qui a un début et une fin qui peut être référencé par d’autre annotation.
 
   * Type
   
-      Une type est un nom que nous donnons à une entité pour la catégoriser (ex. personne, pays).
+      > Une type est un nom que nous donnons à une entité pour la catégoriser (ex. personne, pays).
 
   * Relation
    
-      Permet une liaison binaire entre entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble. La relation peut être unilatérale et bilatérale.     
+      > Permet une liaison binaire entre entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble. La relation peut être unilatérale et bilatérale.     
 
   * Attribut
   
-      Permet l'ajout d'information sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elle est célèbre, on y ajouterais l'attribut "Célèbre". Elle peut aussi avoir une valeur.
+      > Permet l'ajout d'information sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elle est célèbre, on y ajouterais l'attribut "Célèbre". Elle peut aussi avoir une valeur.
 
   * Événement
   
-      Définisse une relation n-aire entre des annotations (entité ou évenement) où chaque relation est accompagné d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
+      > Définisse une relation n-aire entre des annotations (entité ou évenement) où chaque relation est accompagné d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
 
 * Corpus
   
-  L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même au projet.
+  > L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même au projet.
 
 * Lecteur
   
-  Un utilisateur quelconque qui accède à la partie publique de l’application via le web.
+  > Un utilisateur quelconque qui accède à la partie publique de l’application via le web.
 
 * Projet
   
-  Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet.
+  > Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet.
 
 * Texte de corpus
    
-  Le fichier texte ou le fichier de format UIMA.
+  > Le fichier texte ou le fichier de format UIMA.
 
 # IV Contraintes d’ordre général <a name="contraintes"></a>
 
