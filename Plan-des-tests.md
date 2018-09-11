@@ -387,7 +387,67 @@ L'utilisateur à ajouter a déjà un compte.
 </tr>
 </table> 
 
-## 4. Annotateur
+## 4. BRAT
+
+#### _Test 4.1.3.a Supprimer une annotation_
+
+<table>
+<tr>
+<td>Objectif:</td>
+<td>Vérifier que la suppresion d'une annotation s'effectue correctement.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>4.1.3</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>
+	L'annotation a bien été supprimée.
+</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td></td>
+</tr>
+</table>
+
+##### Scénario de test
+
+<table>
+<tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> Non </td>
+<td>Créer une annotation sur une sélection de texte</td>
+<td></td>
+<td>Annotation créer sur la sélection de texte</td>
+</tr>
+<tr>
+<td> 2 </td>
+<td> Oui </td>
+<td>Sélectionner l'annotation et la supprimer</td>
+<td></td>
+<td>L'annotation est retirée du mot ou de la phrase. La couleur est retirée.</td>
+</tr>
+<tr>
+<td> 3 </td>
+<td> Oui </td>
+<td>Recharger le document annoté</td>
+<td></td>
+<td>L'annotation est retirée du mot ou de la phrase. La couleur est retirée. Le but est de vérifier la modification de la base de données</td>
+</tr>
+</table> 
 
 ## 5. Lecteur
 
