@@ -28,7 +28,7 @@
 
 # I Introduction <a name="introduction"></a>
 
-L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou annoter des fichiers texte. Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent création/suppression de catégories, création/suppression d'annotations, gestion d'annotateurs par projet.
+L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou annoter des fichiers texte. Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent la  création/suppression d'annotations et la gestion d'annotateurs par projet.
 
 Dans l’application, un projet n’est autre qu’un corpus de fichiers texte. Chaque projet possède ses propres annotations.
 
@@ -68,39 +68,45 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 #### 2.1.1. Lecteur <a name="lecteur"></a>
 
-* Il doit pouvoir visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+Il doit pouvoir...
 
-* Il a la possibilité de télécharger un fichier ou un corpus entier avec ses différentes annotations.
+* visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+
+* télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
 #### 2.1.2. Annotateur <a name="annotateur"></a>
 
-* Doit pouvoir se connecter au système et avoir une identité unique. 
+Il doit pouvoir...
 
-  * L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
+* se connecter au système et avoir une identité unique. 
 
-  * L’application doit permettre de se connecter grâce à un compte d'un réseau social.
+  * se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
 
-* L’application doit permettre de restaurer le mot de passe en cas de perte.
+  * se connecter grâce à un compte d'un réseau social.
 
-* Il doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet.
+* restaurer le mot de passe en cas de perte.
 
-  * Il doit pouvoir visualiser les annotations existantes et les textes correspondants. 
+* sélectionner un fichier à annoter si ce fichier fait partie de son projet.
 
-  * Il doit pouvoir supprimer une annotation existante.
+  * visualiser les annotations existantes et les textes correspondants. 
 
-  * Il doit pouvoir ajouter une nouvelle annotation à partir d'un texte sélectionné.
+  * supprimer une annotation existante.
 
-  * Il doit pouvoir modifier une annotation à partir d'une annotation sélectionné.
+  * ajouter une nouvelle annotation à partir d'un texte sélectionné.
 
-  * Plusieurs annotations peuvent être associées au même texte.
+  * modifier une annotation à partir d'une annotation sélectionné.
 
-  * Une annotation peut être associée avec d'autres annotation.
+  * associer plusieurs annotations au même texte.
 
-* Il doit être capable de contacter son administrateur de projet ou les autres annotateurs au besoin.
+  * associer une annotation avec d'autres annotation.
+
+*  contacter son administrateur de projet ou les autres annotateurs au besoin.
 
 #### 2.1.3. Administrateur de projet <a name="projet"></a>
 
-* Il doit pouvoir définir le corpus à annoter (téléverser ses documents) qui contient :
+Il doit pouvoir...
+
+* définir le corpus à annoter (téléverser ses documents) qui contient :
 
   * un ou plusieurs fichiers qui définissent les type d'entité ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
 
@@ -108,19 +114,21 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
   * les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi) qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
 
-* Il doit pouvoir modifier les annotation de ses projets.
+* modifier les annotation de ses projets.
 
-* Il doit pouvoir ajouter de nouveaux utilisateurs (annotateurs) de projet.
+* ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
-* Il doit être capable de contacter un administrateur de système au besoin.
+* contacter un administrateur de système au besoin.
 
 #### 2.1.4. Administrateur du système <a name="system"></a>
 
-* Il doit pouvoir créer un compte d'administrateur de projet pour chaque projet.
+Il doit pouvoir...
 
-* Il doit pouvoir retiré un utilisateur du système.
+* créer un compte d'administrateur de projet pour chaque projet.
 
-* Il doit pouvoir faire des modifications au système lui-même.
+* retiré un utilisateur du système.
+
+* faire des modifications au système lui-même.
 
 ## 3. Interfaces <a name="interfaces"></a>
 
@@ -171,6 +179,8 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 #### 4.1.1 Ajouter une annotation
 
+
+
 ##### Entité
 
 1. Sélectionner une section de texte.
@@ -191,6 +201,9 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
     1. Choisir le type.
     2. Appuyer sur "OK".
 
+![Ajouter une entité ou un événement](https://i.imgur.com/Hd9pbw2.png "Ajouter une entité ou un événement")
+<p>Image: Ajouter une entité ou un événement</p>
+
 ##### Relation
 
 1. Sélectionner une entité déjà créée.
@@ -198,11 +211,64 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 3. Choisir le type de relation.
 4. Appuyer sur "OK".
 
+![Ajouter une relation](https://i.imgur.com/wzupzIS.png "Ajouter une relation")
+<p>Image: Ajouter une relation</p>
+
 #### 4.1.2 Modifier une annotation
 
 ##### Entité
 
+Modifier les valeurs de l'entité
+1. Double cliquer sur une entité. 
+2. (?) Changer le type.
+3. (?) Changer les attributs.
+4. (?) Changer les notes.
+5. Appuyer sur "OK".
+
+Déplacer l'entité.
+1. Double cliquer sur une entité. 
+2. Appuyer sur "Move".
+3. Selectionner la nouvelle section de texte.
+
+Fragmenter l'entité.
+1. Double cliquer sur une entité. 
+2. Appuyer sur "Add Frag.".
+3. Selectionner le nouveau fragment de texte.
+
+![Modifier une entité](https://i.imgur.com/b4Ao7Td.png "Modifier une entité")
+<p>Image: Modifier une entité</p>
+
 ##### Événement
+
+Modifier les valeurs de l'evenement.
+1. Double cliquer sur l'evenement. 
+2. (?) Changer le type.
+3. (?) Changer les attributs.
+4. (?) Changer les notes.
+5. Appuyer sur "OK".
+
+Déplacer l'evenement.
+1. Double cliquer sur une l'evenement. 
+2. Appuyer sur "Move".
+3. Selectionner la nouvelle section de texte.
+
+Fragmenter l'evenement.
+1. Double cliquer sur une l'evenement. 
+2. Appuyer sur "Add Frag.".
+3. Selectionner le nouveau fragment de texte.
+
+Modifier les liens de l'evenement.
+1. Double cliquer sur un lien. 
+2. (?) Changer le type.
+3. Appuyer sur "OK".
+
+Changer les liens de l'evenement.
+1. Double cliquer sur un lien. 
+2. Appuyer sur "Reselect".
+3. Selectionner la nouvelle section de texte.
+
+![Modifier un événement](https://i.imgur.com/w9KhFlt.png "Modifier un événement")
+<p>Image: Modifier un événement</p>
 
 ##### Relation
 
@@ -217,12 +283,15 @@ Changer la relation.
 1. Appuyer sur "Reselect".
 2. Cliquer sur la nouvelle destination.
 
+![Modifier une relation](https://i.imgur.com/DRfIfNx.png "Modifier une relation")
+<p>Image: Modifier une relation</p>
+
 #### 4.1.3 Supprimer une annotation
 
 1. Double cliquer sur une annotation.
 2. Appuyer sur "Delete".
 
-#### 4.1. Donnees
+#### 4.2. Donnees
 
 [Reference](http://brat.nlplab.org/embed.html)
 
@@ -304,7 +373,8 @@ Changer la relation.
 
 #### Données du document (docData)
 
-![Annotation Example](https://i.imgur.com/aLoSmtR.png "Annotation Example")
+![Example annotation](https://i.imgur.com/aLoSmtR.png "Example annotation")
+<p>Image: Example annotation</p>
 
 ```json
 {
