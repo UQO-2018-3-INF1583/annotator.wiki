@@ -5,35 +5,26 @@
 2018-09-18|2.0|Modification de l'intégration de brat|Étudiants de l'équipe #1 du cours INF1583 Aut 2018 à l'UQO|
 
 # Table des matières
-I. [Introduction](#introduction)
 
-II. [Spécification des exigences](#exigences)
-
-  1. [Fonctionnement général](#fonctionnement)
-
-  2. [Administrateur du système](#admin)
-
-  3. [Administrateur de projet](#projet)
-
-  4. [Annotateur](#annotateur)
-
-  5. [Lecteur](#lecteur)
-
-  6. [Sécurité](#securite)
-
-  `` `` 6.1. [Connexion et authentification](#connexion)
-
-  `` `` 6.2. [L'accès au documents](#acces)
-
-  7. [Interfaces externes](#interfaces)
-
-  8. [Brat](#brat)
-
-III. [Glossaire](#glossaire)
-
-IV. [Contraintes d’ordre général](#contraintes)
-
-V. [Évolution de l'application](#evolution)
+<ol type="I">
+  <li><a href="#introduction">Introduction</a></li>
+  <ol>
+    <li><a href="#fonctionnement">Fonctionnement général</a></li>
+    <li><a href="#utilisateurs">Utilisateurs</a></li>
+    <ol>
+        <li><a href="#lecteur">Lecteur</a></li>
+        <li><a href="#annotateur">Annotateur</a></li>
+        <li><a href="#projet">Administrateur du projet</a></li>
+        <li><a href="#system">Administrateur du système</a></li>
+    </ol>
+    <li><a href="#interfaces">Interfaces</a></li>
+    <li><a href="#brat">Brat</a></li>
+  </ol>
+  <li><a href="#exigences">Spécification des exigences</a></li>  
+  <li><a href="#glossaire">Glossaire</a></li>
+  <li><a href="#contraintes">Contraintes d’ordre général</a></li>
+  <li><a href="#evolution">Évolution de l'application</a></li>
+</ol>
 
 # I Introduction <a name="introduction"></a>
 
@@ -127,8 +118,6 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 * Il doit pouvoir créer un compte d'administrateur de projet pour chaque projet.
 
-* Il a aussi tous les droits d'administrateur de projet.
-
 * Il doit pouvoir retiré un utilisateur du système.
 
 * Il doit pouvoir faire des modifications au système lui-même.
@@ -139,15 +128,11 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 <u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentication par email ou grâce à différents réseaux sociaux. De plus c'est ici qu'un utilisateur peur demander à réinitialiser leurs mot de passe. 
 
-<u>Source de données</u> : Base de données et API de réseau sociaux.
-
 <u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur a lorsque sa session est commencée.
 
 ### **3.2.** Sélection du projet <a name="3.2"></a>
 
 <u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte et de voir les différentes annotations disponible dans celui-ci.
-
-<u>Source et destination de données</u> : Base de données.
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera ouvert dans l’interface [**3.4**](#3.4).
 
@@ -155,15 +140,11 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 <u>Interactions</u> : Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.
 
-<u>Source et destination de données</u> : Base de données.
-
 <u>Relation avec les autres interfaces</u> : Cette interface en affecte plusieurs mais surtout l’interface [**3.4**](#3.4).
 
  ### **3.4.** Manipulation de projets <a name="3.4"></a>
 
 <u>Interactions</u> : Cette interface permet à un utilisateur de visualiser le fichier sélectionner et de lui appliquer des annotations qui ont été défini.
-
-<u>Source et destination de données</u> : Base de données et directement dans les données présentes dans le client.
 
 <u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface [**3.5**](#3.5) et est choisi dans d'interface [**3.2**](#3.2).
 
@@ -171,15 +152,11 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 <u>Interactions</u> : Cette interface permet de modifier les annotations disponible sur un projet spécifique.
 
-<u>Source et destination de données</u> : Base de données.
-
 <u>Relation avec les autres interfaces</u> : Cette interface interagis avec l'interface [**3.4**](#3.4) en y ajoutant des annotations.
 
 ### **3.6.** Administration du système <a name="3.6"></a>
 
 <u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du systèmes, les projets, les annotations disponible dans les projets et certaine valeurs par défaut et d'assigner des administrateurs de projet sur un projet.
-
-<u>Source et destination de données</u> : Base de données.
 
 <u>Relation avec les autres interfaces</u> : Cette interfaces interagis avec la plupart des autres interfaces.
 
