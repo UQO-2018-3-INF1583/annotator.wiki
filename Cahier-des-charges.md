@@ -23,6 +23,9 @@
   <li><a href="#exigences">Spécification des exigences</a></li>  
   <li><a href="#glossaire">Glossaire</a></li>
   <li><a href="#contraintes">Contraintes d’ordre général</a></li>
+    <ol>
+        <li><a href="#packageNpm">Version des packages npm principaux utilisés par l'application</a></li>
+    </ol>
   <li><a href="#evolution">Évolution de l'application</a></li>
 </ol>
 
@@ -458,7 +461,22 @@ Changer la relation.
 
 * L'application doit fonctionner au moins sur les navigateurs Chrome et Firefox.
 
-* L'application sera développée en utilisant soit la plateforme de développement Firebase, soit Docker sur un VPS Linux.
+* L'application sera développée en utilisant la plateforme de développement Firebase.
+
+## 1. Version des packages npm principaux utilisés par l'application : <a name="packageNpm"></a>
+
+|Nom|Version|
+|------|------|
+|Angular|5.2.9|
+|Angular Material| 5.2.4|
+|ng-bootstrap|1.0.0|
+|AngularFire2|5.0.0-rc.4|
+|Firebase|4.10.1|
+|ngx-file-drop|2.0.5|
+|rxjs|5.5.2|
+|tslint|5.9.1|
+|Typescript|2.4.2 < 2.7|
+
 
 # V Évolution de l'application <a name="evolution"></a>
 
