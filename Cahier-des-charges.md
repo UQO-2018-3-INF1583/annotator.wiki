@@ -253,7 +253,7 @@ Déplacer l'evenement.
 2. Appuyer sur "Move".
 3. Selectionner la nouvelle section de texte.
 
-Fragmenter l'evenement.
+Fragmenter l'événement.
 1. Double cliquer sur une l'evenement. 
 2. Appuyer sur "Add Frag.".
 3. Selectionner le nouveau fragment de texte.
