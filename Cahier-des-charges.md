@@ -4,7 +4,7 @@
 2017-12-21|1.0|Création du document|Étudiants du cours INF1583 Aut 2017 à l'Université du Québec en Outaouais|
 2018-09-18|2.0|Modification de l'intégration de brat|Étudiants de l'équipe #1 du cours INF1583 Aut 2018 à l'UQO|
 
-# Table des matière
+# Table des matières
 
 <ol type="I">
   <li><a href="#introduction">Introduction</a></li>
