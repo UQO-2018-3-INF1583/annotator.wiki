@@ -171,7 +171,7 @@ Il doit pouvoir...
 
 <u>Relation avec les autres interfaces</u> : Cette interfaces interagis avec la plupart des autres interfaces.
 
-## 4. Brat <a name="brat"></a>
+## 4. <mark>Brat <a name="brat"></a></mark>
 
 ### 4.1. Actions
 
@@ -182,9 +182,7 @@ Il doit pouvoir...
 
 #### 4.1.1 Ajouter une annotation
 
-
-
-##### Entité
+##### <mark>Entité</mark>
 
 1. Sélectionner une section de texte.
 2. Choix d'un type dans la liste de type disponible à la gauche.
@@ -219,7 +217,7 @@ Il doit pouvoir...
 
 #### 4.1.2 Modifier une annotation
 
-##### Entité
+##### <mark>Entité</mark>
 
 Modifier les valeurs de l'entité
 1. Double cliquer sur une entité. 
@@ -294,13 +292,13 @@ Changer la relation.
 1. Double cliquer sur une annotation.
 2. Appuyer sur "Delete".
 
-#### 4.2. Donnees
+#### 4.2. <mark>Donnees</mark>
 
 [Reference](http://brat.nlplab.org/embed.html)
 
-#### Données des collections (collData)
+#### <mark>Données des collections (collData)</mark>
 
-##### Type
+##### <mark>Type</mark>
 
 ```json
 {
@@ -315,7 +313,7 @@ Changer la relation.
 }
 ```
 
-##### Attribut
+##### <mark>Attribut</mark>
 
 ```json
 {
@@ -374,7 +372,7 @@ Changer la relation.
 }
 ```
 
-#### Données du document (docData)
+#### <mark>Données du document (docData)</mark>
 
 ![Example annotation](https://i.imgur.com/aLoSmtR.png "Example annotation")
 <p>Image: Example annotation</p>
@@ -415,15 +413,15 @@ Changer la relation.
    
   > Un utilisateur ayant les droits d’accès à un corpus et ajouter des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs.
 
-* Annotation 
+* <mark>Annotation </mark>
 
     > Une annotation est de l’information ajouté à du texte qui amène plus de précision et fait des liens avec des concepts sans pour autant changer le contenu du texte initial.
 
-  * Entité
+  * <mark>Entité</mark>
   
       > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composé de mot qui a un début et une fin qui peut être référencé par d’autre annotation.
 
-  * Type
+  * <mark>Type</mark>
   
       > Une type est un nom que nous donnons à une entité pour la catégoriser (ex. personne, pays).
 
@@ -431,7 +429,7 @@ Changer la relation.
    
       > Permet une liaison binaire entre entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble. La relation peut être unilatérale et bilatérale.     
 
-  * Attribut
+  * <mark>Attribut</mark>
   
       > Permet l'ajout d'information sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elle est célèbre, on y ajouterais l'attribut "Célèbre". Elle peut aussi avoir une valeur.
 
