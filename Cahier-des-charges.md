@@ -40,7 +40,7 @@ L’application n’est pas réservée à un seul domaine d’application , elle
 Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon des annotations comme l'entité “symptôme” et "diverses maladies". Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés au patients où l’annotation “diabète” apparaît dans son dossier.
 Une utilisation future de l’application pourrait exploiter les bénéfices de l’apprentissage automatique afin de trouver des liens auparavant inconnus entre certains symptômes et maladies.
 
-On suppose qu’un utilisateur type n’a pas nécessairement d’expertise particulière en informatique et le logiciel doit donc être assez intuitif.
+On suppose qu’un utilisateur type n’a pas nécessairement les expertises particulières en informatique,donc , le logiciel doit être assez intuitif.
 
 # II Spécification des exigences <a name="exigences"></a>
 
@@ -52,7 +52,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 * L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
 
-* L'application doit permettre d'ouvrir un document annoté dans l'interface de brat.
+* L'application doit permettre d'ouvrir un document annoté dans l'interface du brat.
 
 ## 2. Utilisateurs <a name="utilisateurs"></a>
 
@@ -73,77 +73,77 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 Il doit pouvoir...
 
-* visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+* Visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
 
-* télécharger un fichier ou un corpus entier avec ses différentes annotations.
+* Télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
 #### 2.1.2. Annotateur <a name="annotateur"></a>
 
 Il doit pouvoir...
 
-* se connecter au système et avoir une identité unique. 
+* Se connecter au système et avoir une identité unique. 
 
-  * se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
+  * Se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
 
-  * se connecter grâce à un compte d'un réseau social.
+  * Se connecter grâce à un compte d'un réseau social.
 
-* restaurer le mot de passe en cas de perte.
+* Restaurer le mot de passe en cas de perte.
 
 * sélectionner un fichier à annoter si ce fichier fait partie de son projet.
 
-  * visualiser les annotations existantes et les textes correspondants. 
+  * Visualiser les annotations existantes et les textes correspondants. 
 
-  * supprimer une annotation existante.
+  * Supprimer une annotation existante.
 
-  * ajouter une nouvelle annotation à partir d'un texte sélectionné.
+  * Ajouter une nouvelle annotation à partir d'un texte sélectionné.
 
-  * modifier une annotation à partir d'une annotation sélectionné.
+  * Modifier une annotation à partir d'une annotation sélectionnée.
 
-  * associer plusieurs annotations au même texte.
+  * Associer plusieurs annotations au même texte.
 
-  * associer une annotation avec d'autres annotation.
+  * Associer une annotation avec d'autres annotation.
 
-*  contacter son administrateur de projet ou les autres annotateurs au besoin.
+*  Contacter son administrateur de projet ou les autres annotateurs au besoin.
 
 #### 2.1.3. Administrateur de projet <a name="projet"></a>
 
 Il doit pouvoir...
 
-* définir le corpus à annoter (téléverser ses documents) qui contient :
+* Définir le corpus à annoter (téléverser ses documents) qui contient :
 
-  * un ou plusieurs fichiers qui définissent les type d'entité ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
+  * Un ou plusieurs fichiers qui définissent les type d'entités ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
 
-  * les fichiers texte .txt à annoter
+  * Les fichiers texte .txt à annoter
 
-  * les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi) qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
+  * Les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi) qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
 
-* modifier les annotation de ses projets.
+* Modifier les annotation de ses projets.
 
-* ajouter de nouveaux utilisateurs (annotateurs) de projet.
+* Ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
-* contacter un administrateur de système au besoin.
+* Contacter un administrateur de système au besoin.
 
 #### 2.1.4. Administrateur du système <a name="system"></a>
 
 Il doit pouvoir...
 
-* créer un compte d'administrateur de projet pour chaque projet.
+* Créer un compte d'administrateur de projet pour chaque projet.
 
-* retiré un utilisateur du système.
+* Retiré un utilisateur du système.
 
-* faire des modifications au système lui-même.
+* Faire des modifications au système lui-même.
 
 ## 3. Interfaces <a name="interfaces"></a>
 
 ### **3.1.** Authentification des utilisateurs <a name="3.1"></a>
 
-<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentication par email ou grâce à différents réseaux sociaux. De plus c'est ici qu'un utilisateur peur demander à réinitialiser leurs mot de passe. 
+<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentication par email ou grâce aux différents réseaux sociaux. De plus c'est ici qu'un utilisateur peut demander à réinitialiser son mot de passe. 
 
-<u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur a lorsque sa session est commencée.
+<u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur aura lorsque sa session est commencée.
 
 ### **3.2.** Sélection du projet <a name="3.2"></a>
 
-<u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte et de voir les différentes annotations disponible dans celui-ci.
+<u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte et de voir les différentes annotations disponibles dans celui-ci.
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera ouvert dans l’interface [**3.4**](#3.4).
 
@@ -151,13 +151,13 @@ Il doit pouvoir...
 
 <u>Interactions</u> : Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.
 
-<u>Relation avec les autres interfaces</u> : Cette interface en affecte plusieurs mais surtout l’interface [**3.4**](#3.4).
+<u>Relation avec les autres interfaces</u> : Cette interface en affectera plusieurs, mais,surtout l’interface [**3.4**](#3.4).
 
  ### **3.4.** Manipulation de projets <a name="3.4"></a>
 
-<u>Interactions</u> : Cette interface permet à un utilisateur de visualiser le fichier sélectionner et de lui appliquer des annotations qui ont été défini.
+<u>Interactions</u> : Cette interface permet à un utilisateur de visualiser le fichier, sélectionner et de lui appliquer des annotations qui ont été défini.
 
-<u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface [**3.5**](#3.5) et est choisi dans d'interface [**3.2**](#3.2).
+<u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface [**3.5**](#3.5) et choisie dans d'interface [**3.2**](#3.2).
 
 ### **3.5.** Gestion des annotations <a name="3.5"></a>
 
