@@ -161,24 +161,24 @@ Il doit pouvoir...
 
 ### **3.5.** Gestion des annotations <a name="3.5"></a>
 
-<u>Interactions</u> : Cette interface permet de modifier les annotations disponible sur un projet spécifique.
+<u>Interactions</u> : Cette interface permet de modifier les annotations disponibles sur un projet spécifique.
 
-<u>Relation avec les autres interfaces</u> : Cette interface interagis avec l'interface [**3.4**](#3.4) en y ajoutant des annotations.
+<u>Relation avec les autres interfaces</u> : Cette interface interagie avec l'interface [**3.4**](#3.4) en y ajoutant des annotations.
 
 ### **3.6.** Administration du système <a name="3.6"></a>
 
-<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du systèmes, les projets, les annotations disponible dans les projets et certaine valeurs par défaut et d'assigner des administrateurs de projet sur un projet.
+<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets ,certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
 
-<u>Relation avec les autres interfaces</u> : Cette interfaces interagis avec la plupart des autres interfaces.
+<u>Relation avec les autres interfaces</u> : Cette interface interagi avec la plupart des autres interfaces.
 
 ## 4. <mark>Brat <a name="brat"></a></mark>
 
 ### 4.1. Actions
 
 <i>(?) : Actions facultative.</i><br />
-<i>(X) : Actions peut-etre fait a repetition.</i>
+<i>(X) : Actions peuvent-etre fait à repetition.</i>
 
-<i>*Une action peut toujours être annulé avant la sauvegarde avec le boutton "Cancel"</i>
+<i>*Une action peut toujours être annulée avant la sauvegarder avec le boutton "Cancel"</i>
 
 #### 4.1.1 Ajouter une annotation
 
@@ -194,11 +194,11 @@ Il doit pouvoir...
 
 1. Sélectionner une section de texte.
 2. Choix d'un type d'événement.
-3. (?) Ajouté un (des) attribut(s) à l'événement.
+3. (?) Ajouter un (des) attribut(s) à l'événement.
 4. (?) Faire la négation de l'événement.
-5. (?) Ajouté une note.
+5. (?) Ajouter une note.
 6. Appuyer sur "OK".
-7. (X) Cliquer sur l'événement et garder enfoncé et déplacer le curseur sur une autre entité qui deviendra un de ses arguments.
+7. (X) Cliquer sur l'événement,garder enfoncé et déplacer le curseur sur une autre entité qui deviendra un de ses arguments.
     1. Choisir le type.
     2. Appuyer sur "OK".
 
@@ -208,7 +208,7 @@ Il doit pouvoir...
 ##### Relation
 
 1. Sélectionner une entité déjà créée.
-2. Cliquer sur l'entité et garder enfoncé et déplacer le curseur sur une autre entité.
+2. Cliquer sur l'entité,garder enfoncé et déplacer le curseur sur une autre entité.
 3. Choisir le type de relation.
 4. Appuyer sur "OK".
 
@@ -220,19 +220,19 @@ Il doit pouvoir...
 ##### <mark>Entité</mark>
 
 Modifier les valeurs de l'entité
-1. Double cliquer sur une entité. 
+1. Double clique sur une entité. 
 2. (?) Changer le type.
 3. (?) Changer les attributs.
 4. (?) Changer les notes.
 5. Appuyer sur "OK".
 
 Déplacer l'entité.
-1. Double cliquer sur une entité. 
+1. Double clique sur une entité. 
 2. Appuyer sur "Move".
 3. Selectionner la nouvelle section de texte.
 
 Fragmenter l'entité.
-1. Double cliquer sur une entité. 
+1. Double clique sur une entité. 
 2. Appuyer sur "Add Frag.".
 3. Selectionner le nouveau fragment de texte.
 
@@ -242,19 +242,19 @@ Fragmenter l'entité.
 ##### Événement
 
 Modifier les valeurs de l'evenement.
-1. Double cliquer sur l'evenement. 
+1. Double clique sur l'evenement. 
 2. (?) Changer le type.
 3. (?) Changer les attributs.
 4. (?) Changer les notes.
 5. Appuyer sur "OK".
 
 Déplacer l'evenement.
-1. Double cliquer sur une l'evenement. 
+1. Double clique sur l'évenement. 
 2. Appuyer sur "Move".
 3. Selectionner la nouvelle section de texte.
 
 Fragmenter l'événement.
-1. Double cliquer sur une l'evenement. 
+1. Double clique sur une l'évenement. 
 2. Appuyer sur "Add Frag.".
 3. Selectionner le nouveau fragment de texte.
 
@@ -266,7 +266,7 @@ Modifier les liens de l'evenement.
 Changer les liens de l'evenement.
 1. Double cliquer sur un lien. 
 2. Appuyer sur "Reselect".
-3. Selectionner la nouvelle section de texte.
+3. Sélectionner la nouvelle section du texte.
 
 ![Modifier un événement](https://i.imgur.com/w9KhFlt.png "Modifier un événement")
 <p>Image: Modifier un événement</p>
@@ -274,7 +274,7 @@ Changer les liens de l'evenement.
 ##### Relation
 
 Modifier les valeurs de la relation.
-1. Double cliquer sur une relation.
+1. Double clique sur une relation.
 2. (?) Changer le type.
 3. (?) Changer les notes.
 4. (?) Supprimer la relation avec "Delete".
@@ -289,7 +289,7 @@ Changer la relation.
 
 #### 4.1.3 Supprimer une annotation
 
-1. Double cliquer sur une annotation.
+1. Double clique sur une annotation.
 2. Appuyer sur "Delete".
 
 #### 4.2. <mark>Donnees</mark>
@@ -403,11 +403,11 @@ Changer la relation.
 
 * Administrateur de projet
   
-  > Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet, et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
+  > Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
 
 * Administrateur de système
 
-  > Celui-ci peut ajouter des administrateurs de projet et est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.)
+  > Celui-ci peut ajouter des administrateurs de projet et il est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.)
 
 * Annotateur
    
@@ -415,15 +415,15 @@ Changer la relation.
 
 * <mark>Annotation </mark>
 
-    > Une annotation est de l’information ajouté à du texte qui amène plus de précision et fait des liens avec des concepts sans pour autant changer le contenu du texte initial.
+    > Une annotation est l’information ajoutée au texte qui amène plus de précision et fait des liens avec des concepts sans changer le contenu du texte initial.
 
   * <mark>Entité</mark>
   
-      > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composé de mot qui a un début et une fin qui peut être référencé par d’autre annotation.
+      > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composée de mot qui a un début et une fin , qui peut être référencée par d’autre annotation.
 
   * <mark>Type</mark>
   
-      > Une type est un nom que nous donnons à une entité pour la catégoriser (ex. personne, pays).
+      > Une type est un nom qu'on le donne à une entité pour la catégoriser (ex. personne, pays).
 
   * Relation
    
@@ -431,15 +431,15 @@ Changer la relation.
 
   * <mark>Attribut</mark>
   
-      > Permet l'ajout d'information sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elle est célèbre, on y ajouterais l'attribut "Célèbre". Elle peut aussi avoir une valeur.
+      > Permet l'ajout d'informations sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elles est célèbre, on y ajouterai l'attribut "Célèbre". Elle peut aussi avoir une valeur.
 
   * Événement
   
-      > Définisse une relation n-aire entre des annotations (entité ou évenement) où chaque relation est accompagné d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
+      > Définisse une relation n-aire entre des annotations (entité ou évenement) où chaque relation est accompagnée d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
 
 * Corpus
   
-  > L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même au projet.
+  > L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même projet.
 
 * Lecteur
   
@@ -451,7 +451,7 @@ Changer la relation.
 
 * Texte de corpus
    
-  > Le fichier texte ou le fichier de format UIMA.
+  > Le fichier texte ou le fichier du format UIMA.
 
 # IV Contraintes d’ordre général <a name="contraintes"></a>
 
