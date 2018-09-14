@@ -31,11 +31,11 @@
 
 # I Introduction <a name="introduction"></a>
 
-L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou annoter des fichiers texte. Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent la  création/suppression d'annotations et la gestion d'annotateurs par projet.
+L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou d'annoter les fichiers texte. Durant son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent la  création/suppression d'annotations et la gestion d'annotateurs par projet.
 
-Dans l’application, un projet n’est autre qu’un corpus de fichiers texte. Chaque projet possède ses propres annotations.
+Dans l’application, un projet n’est qu’un corpus des fichiers texte , parsuite ,chaque projet possède ses propres annotations.
 
-L’application n’est pas réservée à un seul domaine d’application - elle sera utile dans multiples contextes où l’utilisation des annotations est nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir de textes écrits.
+L’application n’est pas réservée à un seul domaine d’application , elle sera utile dans plusieurs contextes où l’utilisation des annotations sera nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir des textes écrits.
 
 Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon des annotations comme l'entité “symptôme” et "diverses maladies". Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés au patients où l’annotation “diabète” apparaît dans son dossier.
 Une utilisation future de l’application pourrait exploiter les bénéfices de l’apprentissage automatique afin de trouver des liens auparavant inconnus entre certains symptômes et maladies.
