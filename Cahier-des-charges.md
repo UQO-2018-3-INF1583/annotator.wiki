@@ -33,14 +33,14 @@
 
 L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou d'annoter les fichiers texte. Durant son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent la  création/suppression d'annotations et la gestion d'annotateurs par projet.
 
-Dans l’application, un projet n’est qu’un corpus des fichiers texte , parsuite ,chaque projet possède ses propres annotations.
+Dans l’application, un projet n’est qu’un corpus de fichiers texte qui possède ses propres annotations.
 
 L’application n’est pas réservée à un seul domaine d’application , elle sera utile dans plusieurs contextes où l’utilisation des annotations sera nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir des textes écrits.
 
 Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon des annotations comme l'entité “symptôme” et "diverses maladies". Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés au patients où l’annotation “diabète” apparaît dans son dossier.
 Une utilisation future de l’application pourrait exploiter les bénéfices de l’apprentissage automatique afin de trouver des liens auparavant inconnus entre certains symptômes et maladies.
 
-On suppose qu’un utilisateur type n’a pas nécessairement les expertises particulières en informatique,donc , le logiciel doit être assez intuitif.
+On suppose qu’un utilisateur type n’a pas nécessairement les expertises particulières en informatique nécéssaires, donc, le logiciel doit être assez intuitif.
 
 # II Spécification des exigences <a name="exigences"></a>
 
@@ -52,7 +52,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 
 * L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
 
-* L'application doit permettre d'ouvrir un document annoté dans l'interface du brat.
+* L'application doit permettre d'ouvrir un document annoté dans l'interface de brat.
 
 ## 2. Utilisateurs <a name="utilisateurs"></a>
 
@@ -103,7 +103,7 @@ Il doit pouvoir...
 
   * Associer une annotation avec d'autres annotation.
 
-*  Contacter son administrateur de projet ou les autres annotateurs au besoin.
+* Contacter son administrateur de projet ou les autres annotateurs au besoin.
 
 #### 2.1.3. Administrateur de projet <a name="projet"></a>
 
@@ -198,7 +198,7 @@ Il doit pouvoir...
 4. (?) Faire la négation de l'événement.
 5. (?) Ajouter une note.
 6. Appuyer sur "OK".
-7. (X) Cliquer sur l'événement,garder enfoncé et déplacer le curseur sur une autre entité qui deviendra un de ses arguments.
+7. (X) Cliquer sur l'événement, garder enfoncé et déplacer le curseur sur une autre entité qui deviendra un de ses arguments.
     1. Choisir le type.
     2. Appuyer sur "OK".
 
@@ -208,7 +208,7 @@ Il doit pouvoir...
 ##### Relation
 
 1. Sélectionner une entité déjà créée.
-2. Cliquer sur l'entité,garder enfoncé et déplacer le curseur sur une autre entité.
+2. Cliquer sur l'entité, garder enfoncé et déplacer le curseur sur une autre entité.
 3. Choisir le type de relation.
 4. Appuyer sur "OK".
 
@@ -220,19 +220,22 @@ Il doit pouvoir...
 ##### <mark>Entité</mark>
 
 Modifier les valeurs de l'entité
-1. Double clique sur une entité. 
+
+1. Double clique sur une entité.
 2. (?) Changer le type.
 3. (?) Changer les attributs.
 4. (?) Changer les notes.
 5. Appuyer sur "OK".
 
 Déplacer l'entité.
-1. Double clique sur une entité. 
+
+1. Double-cliquer sur une entité.
 2. Appuyer sur "Move".
 3. Selectionner la nouvelle section de texte.
 
 Fragmenter l'entité.
-1. Double clique sur une entité. 
+
+1. Double-cliquer sur une entité.
 2. Appuyer sur "Add Frag.".
 3. Selectionner le nouveau fragment de texte.
 
@@ -241,30 +244,35 @@ Fragmenter l'entité.
 
 ##### Événement
 
-Modifier les valeurs de l'evenement.
-1. Double clique sur l'evenement. 
+Modifier les valeurs de l'événement.
+
+1. Double-cliquer sur l'événement.
 2. (?) Changer le type.
 3. (?) Changer les attributs.
 4. (?) Changer les notes.
 5. Appuyer sur "OK".
 
-Déplacer l'evenement.
-1. Double clique sur l'évenement. 
+Déplacer l'événement.
+
+1. Double-cliquer sur l'événement.
 2. Appuyer sur "Move".
 3. Selectionner la nouvelle section de texte.
 
 Fragmenter l'événement.
-1. Double clique sur une l'évenement. 
+
+1. Double-cliquer sur une l'événement.
 2. Appuyer sur "Add Frag.".
 3. Selectionner le nouveau fragment de texte.
 
-Modifier les liens de l'evenement.
-1. Double cliquer sur un lien. 
-2. (?) Changer le type.
-3. Appuyer sur "OK". 
+Modifier les liens de l'événement.
 
-Changer les liens de l'evenement.
-1. Double cliquer sur un lien. 
+1. Double-cliquer sur un lien.
+2. (?) Changer le type.
+3. Appuyer sur "OK".
+
+Changer les liens de l'événement.
+
+1. Double-cliquer sur un lien.
 2. Appuyer sur "Reselect".
 3. Sélectionner la nouvelle section du texte.
 
@@ -274,13 +282,15 @@ Changer les liens de l'evenement.
 ##### Relation
 
 Modifier les valeurs de la relation.
-1. Double clique sur une relation.
+
+1. Double-cliquer sur une relation.
 2. (?) Changer le type.
 3. (?) Changer les notes.
 4. (?) Supprimer la relation avec "Delete".
 5. Appuyer sur "OK".
 
 Changer la relation.
+
 1. Appuyer sur "Reselect".
 2. Cliquer sur la nouvelle destination.
 
@@ -289,7 +299,7 @@ Changer la relation.
 
 #### 4.1.3 Supprimer une annotation
 
-1. Double clique sur une annotation.
+1. Double-cliquer sur une annotation.
 2. Appuyer sur "Delete".
 
 #### 4.2. <mark>Donnees</mark>
@@ -410,7 +420,7 @@ Changer la relation.
   > Celui-ci peut ajouter des administrateurs de projet et il est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.)
 
 * Annotateur
-   
+
   > Un utilisateur ayant les droits d’accès à un corpus et ajouter des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs.
 
 * <mark>Annotation </mark>
@@ -423,11 +433,11 @@ Changer la relation.
 
   * <mark>Type</mark>
   
-      > Une type est un nom qu'on le donne à une entité pour la catégoriser (ex. personne, pays).
+      > Une type est un nom qu'on donne à une entité pour la catégoriser (ex. personne, pays).
 
   * Relation
-   
-      > Permet une liaison binaire entre entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble. La relation peut être unilatérale et bilatérale.     
+
+      > Permet une liaison binaire entre entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble. La relation peut être unilatérale et bilatérale.
 
   * <mark>Attribut</mark>
   
@@ -435,7 +445,7 @@ Changer la relation.
 
   * Événement
   
-      > Définisse une relation n-aire entre des annotations (entité ou évenement) où chaque relation est accompagnée d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
+      > Définisse une relation n-aire entre des annotations (entité ou événement) où chaque relation est accompagnée d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
 
 * Corpus
   
@@ -450,7 +460,7 @@ Changer la relation.
   > Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet.
 
 * Texte de corpus
-   
+
   > Le fichier texte ou le fichier du format UIMA.
 
 # IV Contraintes d’ordre général <a name="contraintes"></a>
@@ -474,7 +484,6 @@ Changer la relation.
 |rxjs|5.5.2|
 |tslint|5.9.1|
 |Typescript|2.4.2 < 2.7|
-
 
 # V Évolution de l'application <a name="evolution"></a>
 
