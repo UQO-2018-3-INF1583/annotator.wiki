@@ -261,7 +261,7 @@ Fragmenter l'événement.
 Modifier les liens de l'evenement.
 1. Double cliquer sur un lien. 
 2. (?) Changer le type.
-3. Appuyer sur "OK".
+3. Appuyer sur "OK". 
 
 Changer les liens de l'evenement.
 1. Double cliquer sur un lien. 
