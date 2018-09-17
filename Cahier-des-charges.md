@@ -2,194 +2,489 @@
 |Date|Version|Description|Auteurs|
 |-------|-------|-------|-------|
 2017-12-21|1.0|Création du document|Étudiants du cours INF1583 Aut 2017 à l'Université du Québec en Outaouais|
+2018-09-18|2.0|Modification de l'intégration de brat|Étudiants de l'équipe #1 du cours INF1583 Aut 2018 à l'UQO|
 
 # Table des matières
-I. [Introduction](#introduction)
 
-II. [Spécification des exigences](#exigences)
+<ol type="I">
+  <li><a href="#introduction">Introduction</a></li>
+  <ol>
+    <li><a href="#fonctionnement">Fonctionnement général</a></li>
+    <li><a href="#utilisateurs">Utilisateurs</a></li>
+    <ol>
+        <li><a href="#lecteur">Lecteur</a></li>
+        <li><a href="#annotateur">Annotateur</a></li>
+        <li><a href="#projet">Administrateur du projet</a></li>
+        <li><a href="#system">Administrateur du système</a></li>
+    </ol>
+    <li><a href="#interfaces">Interfaces</a></li>
+    <li><a href="#brat">Brat</a></li>
+  </ol>
+  <li><a href="#exigences">Spécification des exigences</a></li>  
+  <li><a href="#glossaire">Glossaire</a></li>
+  <li><a href="#contraintes">Contraintes d’ordre général</a></li>
+    <ol>
+        <li><a href="#packageNpm">Version des packages npm principaux utilisés par l'application</a></li>
+    </ol>
+  <li><a href="#evolution">Évolution de l'application</a></li>
+</ol>
 
-  1. [Fonctionnement général](#fonctionnement)
+# I Introduction <a name="introduction"></a>
 
-  2. [Administrateur du système](#admin)
+L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou d'annoter les fichiers texte. Durant son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent la  création/suppression d'annotations et la gestion d'annotateurs par projet.
 
-  3. [Administrateur de projet](#projet)
+Dans l’application, un projet n’est qu’un corpus de fichiers texte qui possède ses propres annotations.
 
-  4. [Annotateur](#annotateur)
+L’application n’est pas réservée à un seul domaine d’application , elle sera utile dans plusieurs contextes où l’utilisation des annotations sera nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir des textes écrits.
 
-  5. [Lecteur](#lecteur)
-
-  6. [Sécurité](#securite)
-
-  `` `` 6.1. [Connexion et authentification](#connexion)
-
-  `` `` 6.2. [L'accès au documents](#acces)
-
-  7. [Interfaces externes](#interfaces)
-
-III. [Glossaire](#glossaire)
-
-IV. [Contraintes d’ordre général](#contraintes)
-
-V. [Évolution de l'application](#evolution)
-
-<a name="introduction"></a>
-# I Introduction
-L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou annoter des fichiers texte. Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent création/suppression de catégories, création/suppression d'annotations, gestion d'annotateurs par projet.
-
-Dans l’application, un projet n’est autre qu’un corpus de fichiers texte. Chaque projet possède ses propres catégories d’annotations. Une annotation peut être définie dans une ou plusieurs catégories.
-
-L’application n’est pas réservée à un seul domaine d’application - elle sera utile dans multiples contextes où l’utilisation des annotations est nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir de textes écrits.
-Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon les catégories “symptôme” et diverses maladies. Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés au patients où l’annotation “diabète” apparaît dans son dossier.
+Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon des annotations comme l'entité “symptôme” et "diverses maladies". Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés au patients où l’annotation “diabète” apparaît dans son dossier.
 Une utilisation future de l’application pourrait exploiter les bénéfices de l’apprentissage automatique afin de trouver des liens auparavant inconnus entre certains symptômes et maladies.
 
-On suppose qu’un utilisateur type n’a pas nécessairement d’expertise particulière en informatique et le logiciel doit donc être assez intuitif.
+On suppose qu’un utilisateur type n’a pas nécessairement les expertises particulières en informatique nécéssaires, donc, le logiciel doit être assez intuitif.
 
-<a name="exigences"></a>
-# II Spécification des exigences
+# II Spécification des exigences <a name="exigences"></a>
 
-<a name="fonctionnement"></a>
-## 1. Fonctionnement général
+## 1. Fonctionnement général <a name="fonctionnement"></a>
 
-**1.1.** L’application doit être disponible sur le web.
+* L’application doit être disponible sur le web.
 
-**1.2.** L’application doit prendre en compte les différents problèmes d’accès concurrent.
+* L’application doit prendre en compte les différents problèmes d’accès concurrent.
 
-**1.3.** On distingue quatre types d’utilisateurs pour cette application.
+* L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
 
-| Utilisateurs  | Fonctions |
-| ------------- | ------------- |
-| Administrateur du système  | Il doit pouvoir gérer les administrateurs de projet  |
-| Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, gérer les catégories d’annotation, gérer les documents du projet  |
-| Annotateur  | Il doit pouvoir consulter et annoter un document |
-| Lecteur  | Il doit pouvoir consulter les documents annotés |
+* L'application doit permettre d'ouvrir un document annoté dans l'interface de brat.
+
+## 2. Utilisateurs <a name="utilisateurs"></a>
+
+### 2.1. Type
+
+| | Utilisateurs* | Fonctions |
+| - | - | - |
+| [2.1.1](#lecteur) | Lecteur  | Il doit pouvoir consulter les documents annotés |
+| [2.1.2](#annotateur) | Annotateur  | Il doit pouvoir consulter et annoter un document |
+| [2.1.3](#projet) | Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, gérer les catégories d’annotation, gérer les documents du projet |
+| [2.1.4](#system) | Administrateur du système  | Il doit pouvoir gérer les administrateurs de projet |
+
+<i>* Tous types d'utilisateurs à les droits de tout les types qui le précèdent.</i>
+
 <p align="center">Table: Rôles des utilisateurs</p>
 
+#### 2.1.1. Lecteur <a name="lecteur"></a>
 
-**1.4.** L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
+Il doit pouvoir...
 
-<a name="admin"></a>
-## 2. Administrateur du système
+* Visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
 
-**2.1.** Il doit pouvoir créer un compte d'administrateur de projet pour chaque projet.
+* Télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
-**2.2.** Il a aussi tous les droits d'administrateur de projet.
+#### 2.1.2. Annotateur <a name="annotateur"></a>
 
-<a name="projet"></a>
-## 3. Administrateur de projet
+Il doit pouvoir...
 
-**3.1.** Il doit pouvoir définir le corpus à annoter (téléverser ses documents).
+* Se connecter au système et avoir une identité unique. 
 
-**3.1.1.** Un corpus contient les fichiers suivants:
+  * Se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
 
-- un ou plusieurs fichiers qui définissent les catégories d'annotation ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
+  * Se connecter grâce à un compte d'un réseau social.
 
-- les fichiers texte .txt à annoter
+* Restaurer le mot de passe en cas de perte.
 
-- les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi)
-  qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
+* sélectionner un fichier à annoter si ce fichier fait partie de son projet.
 
-**3.2.** Il doit pouvoir modifier les catégories du projet.
+  * Visualiser les annotations existantes et les textes correspondants. 
 
-**3.3.** Il doit pouvoir ajouter de nouveaux utilisateurs (annotateurs) de projet.
+  * Supprimer une annotation existante.
 
-**3.4.** Il a aussi tous les droits d'annotateur.
+  * Ajouter une nouvelle annotation à partir d'un texte sélectionné.
 
-<a name="annotateur"></a>
-## 4. Annotateur
+  * Modifier une annotation à partir d'une annotation sélectionnée.
 
-**4.1.** Il doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet.
+  * Associer plusieurs annotations au même texte.
 
-**4.2.** Il doit pouvoir visualiser les annotations existantes d'une catégorie donnée et les textes correspondants. 
+  * Associer une annotation avec d'autres annotation.
 
-**4.3.** Il doit pouvoir supprimer une annotation existante.
+* Contacter son administrateur de projet ou les autres annotateurs au besoin.
 
-**4.4.** Il doit pouvoir ajouter une nouvelle annotation à partir d'un texte sélectionné.
+#### 2.1.3. Administrateur de projet <a name="projet"></a>
 
-**4.5.** Plusieurs annotations peuvent être associées au même texte.
+Il doit pouvoir...
 
-<a name="lecteur"></a>
-## 5. Lecteur
+* Définir le corpus à annoter (téléverser ses documents) qui contient :
 
-**5.1.** Il doit pouvoir visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+  * Un ou plusieurs fichiers qui définissent les type d'entités ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
 
-**5.2.** Il a la possibilité de télécharger un fichier ou un corpus entier avec ses différentes annotations.
+  * Les fichiers texte .txt à annoter
 
-<a name="securite"></a>
-## 6. Sécurité
+  * Les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi) qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
 
-<a name="connexion"></a>
-**6.1.** Connexion et authentification
+* Modifier les annotation de ses projets.
 
-**6.1.1.** L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
+* Ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
-**6.1.2.** L’application doit permettre de restaurer le mot de passe en cas de perte.
+* Contacter un administrateur de système au besoin.
 
-<a name="acces"></a>
-**6.2.** L'accès au documents
+#### 2.1.4. Administrateur du système <a name="system"></a>
 
-**6.2.1.** L’application doit permettre de gérer les accès et les restrictions aux projets et documents.
+Il doit pouvoir...
 
-<a name="interfaces"></a>
-## 7. Interfaces externes
+* Créer un compte d'administrateur de projet pour chaque projet.
 
-**7.1.** Interface d’authentification des utilisateurs
+* Retiré un utilisateur du système.
 
-Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question.<br/>
-Source de données : Les données en relations avec les utilisateurs sont récupérées directement de la base de données en place.<br/>
-Relation avec les autres interfaces : Cette interface définit les droits que l’utilisateur a lorsque sa session est commencée.
+* Faire des modifications au système lui-même.
 
-**7.2.** Interface de sélection du répertoire
+## 3. Interfaces <a name="interfaces"></a>
 
-Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte.<br/>
-Source et destination de données : Les données sont récupérées et importées directement de la base de données en place.<br/>
-Relation avec les autres interfaces : Cette interface définit ce qui sera ouvert dans l’interface de manipulation des données.
+### **3.1.** Authentification des utilisateurs <a name="3.1"></a>
 
-**7.3.** Interface d’administrateur de projet
+<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentication par email ou grâce aux différents réseaux sociaux. De plus c'est ici qu'un utilisateur peut demander à réinitialiser son mot de passe. 
 
-Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.<br/>
-Source et destination de données : Toutes données modifiées ou ajoutées (permissions et utilisateurs) proviennent de la base de données en place.<br/>
-Relation avec les autres interfaces : Cette interface en affecte plusieurs dont l’interface de manipulation des données.
+<u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur aura lorsque sa session est commencée.
 
-**7.4.** Interface de manipulation des données
+### **3.2.** Sélection du projet <a name="3.2"></a>
 
-Cette interface permet de visualiser le fichier xml et de lui appliquer des annotations.<br/>
-Destination de données : Toutes données modifiées prennent effet directement dans la base de données en place.<br/>
-Relation avec les autres interfaces : Cette interface est dépendante de l’interface de création de catégories.
+<u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte et de voir les différentes annotations disponibles dans celui-ci.
 
-**7.5.** Interface de création de catégories
+<u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera ouvert dans l’interface [**3.4**](#3.4).
 
-**7.6.** Interface de l’administrateur système
+### **3.3.** Administration de projet <a name="3.3"></a>
 
-<a name="glossaire"></a>
-# III Glossaire
-+ Administrateur de projet
-> Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet, et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
-+ Administrateur de système
-> Celui-ci peut ajouter des administrateurs de projet et est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.)
-+ Annotateur
-> Un utilisateur ayant les droits d’accès à un corpus et ajouter des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs.
-+ Annotation
-> L’association d’une partie d’un texte à une catégorie prédéfinie dans le corpus. Dans le contexte de la présente application, une annotation produit aussi un symbole visuel sur le texte en question, soit le surlignage du texte visé et une note indiquant la catégorie spécifiée.
-+ Catégorie
-> Une catégorie d’annotation déterminée par l’administrateur de projet. Ces catégories sont les seules annotations possibles pour l’annotateur.
-+ Corpus
-> L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même au projet.
-+ Lecteur
-> Un utilisateur quelconque qui accède à la partie publique de l’application via le web.
-+ Projet
-> Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet.
-+ Texte de corpus
-> Le fichier texte ou le fichier de format UIMA.
+<u>Interactions</u> : Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.
 
-<a name="contraintes"></a>
-# IV Contraintes d’ordre général
-- Tout le cheminement (cahier de charges, plan de tests, code, ...) doit être partagé sur GitHub.
+<u>Relation avec les autres interfaces</u> : Cette interface en affectera plusieurs, mais,surtout l’interface [**3.4**](#3.4).
 
-- L'application doit fonctionner au moins sur les navigateurs Chrome et Firefox.
+ ### **3.4.** Manipulation de projets <a name="3.4"></a>
 
-- L'application sera développée en utilisant soit la plateforme de développement Firebase, soit Docker sur un VPS Linux, soit ... .
+<u>Interactions</u> : Cette interface permet à un utilisateur de visualiser le fichier, sélectionner et de lui appliquer des annotations qui ont été défini.
 
-<a name="evolution"></a>
-# V Évolution de l'application
+<u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface [**3.5**](#3.5) et choisie dans d'interface [**3.2**](#3.2).
 
-- Traitement des situations où deux annotateurs ne sont pas en accord (e.g. niveau de certitude).
+### **3.5.** Gestion des annotations <a name="3.5"></a>
+
+<u>Interactions</u> : Cette interface permet de modifier les annotations disponibles sur un projet spécifique.
+
+<u>Relation avec les autres interfaces</u> : Cette interface interagie avec l'interface [**3.4**](#3.4) en y ajoutant des annotations.
+
+### **3.6.** Administration du système <a name="3.6"></a>
+
+<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets ,certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
+
+<u>Relation avec les autres interfaces</u> : Cette interface interagi avec la plupart des autres interfaces.
+
+## 4. <mark>Brat <a name="brat"></a></mark>
+
+### 4.1. Actions
+
+<i>(?) : Actions facultative.</i><br />
+<i>(X) : Actions peuvent-etre fait à repetition.</i>
+
+<i>*Une action peut toujours être annulée avant la sauvegarder avec le boutton "Cancel"</i>
+
+#### 4.1.1 Ajouter une annotation
+
+##### <mark>Entité</mark>
+
+1. Sélectionner une section de texte.
+2. Choix d'un type dans la liste de type disponible à la gauche.
+3. (?) Ajouter des attributs.
+4. (?) Ajouté une note.
+5. Appuyer sur "OK".
+
+##### Événement
+
+1. Sélectionner une section de texte.
+2. Choix d'un type d'événement.
+3. (?) Ajouter un (des) attribut(s) à l'événement.
+4. (?) Faire la négation de l'événement.
+5. (?) Ajouter une note.
+6. Appuyer sur "OK".
+7. (X) Cliquer sur l'événement, garder enfoncé et déplacer le curseur sur une autre entité qui deviendra un de ses arguments.
+    1. Choisir le type.
+    2. Appuyer sur "OK".
+
+![Ajouter une entité ou un événement](https://i.imgur.com/Hd9pbw2.png "Ajouter une entité ou un événement")
+<p>Image: Ajouter une entité ou un événement</p>
+
+##### Relation
+
+1. Sélectionner une entité déjà créée.
+2. Cliquer sur l'entité, garder enfoncé et déplacer le curseur sur une autre entité.
+3. Choisir le type de relation.
+4. Appuyer sur "OK".
+
+![Ajouter une relation](https://i.imgur.com/wzupzIS.png "Ajouter une relation")
+<p>Image: Ajouter une relation</p>
+
+#### 4.1.2 Modifier une annotation
+
+##### <mark>Entité</mark>
+
+Modifier les valeurs de l'entité
+
+1. Double clique sur une entité.
+2. (?) Changer le type.
+3. (?) Changer les attributs.
+4. (?) Changer les notes.
+5. Appuyer sur "OK".
+
+Déplacer l'entité.
+
+1. Double-cliquer sur une entité.
+2. Appuyer sur "Move".
+3. Selectionner la nouvelle section de texte.
+
+Fragmenter l'entité.
+
+1. Double-cliquer sur une entité.
+2. Appuyer sur "Add Frag.".
+3. Selectionner le nouveau fragment de texte.
+
+![Modifier une entité](https://i.imgur.com/b4Ao7Td.png "Modifier une entité")
+<p>Image: Modifier une entité</p>
+
+##### Événement
+
+Modifier les valeurs de l'événement.
+
+1. Double-cliquer sur l'événement.
+2. (?) Changer le type.
+3. (?) Changer les attributs.
+4. (?) Changer les notes.
+5. Appuyer sur "OK".
+
+Déplacer l'événement.
+
+1. Double-cliquer sur l'événement.
+2. Appuyer sur "Move".
+3. Selectionner la nouvelle section de texte.
+
+Fragmenter l'événement.
+
+1. Double-cliquer sur une l'événement.
+2. Appuyer sur "Add Frag.".
+3. Selectionner le nouveau fragment de texte.
+
+Modifier les liens de l'événement.
+
+1. Double-cliquer sur un lien.
+2. (?) Changer le type.
+3. Appuyer sur "OK".
+
+Changer les liens de l'événement.
+
+1. Double-cliquer sur un lien.
+2. Appuyer sur "Reselect".
+3. Sélectionner la nouvelle section du texte.
+
+![Modifier un événement](https://i.imgur.com/w9KhFlt.png "Modifier un événement")
+<p>Image: Modifier un événement</p>
+
+##### Relation
+
+Modifier les valeurs de la relation.
+
+1. Double-cliquer sur une relation.
+2. (?) Changer le type.
+3. (?) Changer les notes.
+4. (?) Supprimer la relation avec "Delete".
+5. Appuyer sur "OK".
+
+Changer la relation.
+
+1. Appuyer sur "Reselect".
+2. Cliquer sur la nouvelle destination.
+
+![Modifier une relation](https://i.imgur.com/DRfIfNx.png "Modifier une relation")
+<p>Image: Modifier une relation</p>
+
+#### 4.1.3 Supprimer une annotation
+
+1. Double-cliquer sur une annotation.
+2. Appuyer sur "Delete".
+
+#### 4.2. <mark>Donnees</mark>
+
+[Reference](http://brat.nlplab.org/embed.html)
+
+#### <mark>Données des collections (collData)</mark>
+
+##### <mark>Type</mark>
+
+```json
+{
+    "entity_types": [
+        {
+            "type": "Person",
+            "labels": [ "Person", "Per" ],
+            "bgColor": "#7fa2ff",
+            "borderColor": "darken"
+        }
+    ]
+}
+```
+
+##### <mark>Attribut</mark>
+
+```json
+{
+    "entity_attribute_types": [
+        {
+            "type": "Notorious",
+            "values": {"Notorious": { "glyph": "★" }},
+            "bool": "Notorious"
+        }
+    ]
+}
+```
+
+##### Relation
+
+```json
+{ 
+    "relation_types": [
+        {
+            "type": "Anaphora",
+            "labels": [ "Anaphora", "Ana" ],
+            "dashArray": "3,3",
+            "color": "purple",
+            "args": [
+                {"role": "Anaphor", "targets": [ "Person" ]},
+                {"role": "Entity",  "targets": [ "Person" ]}
+            ]
+        }
+    ]
+}
+```
+
+##### Événement
+
+```json
+{  
+    "event_types": [
+        {
+            "type": "Assassination",
+            "labels": [ "Assassination", "Assas" ],
+            "bgColor": "lightgreen",
+            "borderColor": "darken",
+            "arcs": [
+                {
+                  "type": "Victim", 
+                  "labels": [ "Victim", "Vict" ]
+                },
+                {
+                  "type": "Perpetrator", 
+                  "labels": [ "Perpetrator", "Perp" ], 
+                  "color": "green"
+                }
+            ]
+        }
+    ]
+}
+```
+
+#### <mark>Données du document (docData)</mark>
+
+![Example annotation](https://i.imgur.com/aLoSmtR.png "Example annotation")
+<p>Image: Example annotation</p>
+
+```json
+{
+   "text":"Ed O'Kelley was the man who shot the man who shot Jesse James.",
+   "entities":[
+      ["T1", "Person", [[0, 11]]],
+      ["T2", "Person", [[20, 23]]],
+      ["T3", "Person", [[37, 40]]],
+      ["T4", "Person", [[50, 61]]]
+   ],
+   "attributes":[["A1", "Notorious", "T4"]],
+   "relations":[["R1", "Anaphora", [["Anaphor", "T2"], ["Entity", "T1"]]]],
+   "triggers":[
+      ["T5", "Assassination", [[45, 49]]],
+      ["T6", "Assassination", [[28, 32]]]
+   ],
+   "events":[
+      ["E1", "T5", [["Perpetrator", "T3"], ["Victim", "T4"]]],
+      ["E2", "T6", [["Perpetrator", "T2"], ["Victim", "T3"]]]
+   ]
+}
+```
+
+# III Glossaire <a name="glossaire"></a>
+
+* Administrateur de projet
+  
+  > Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
+
+* Administrateur de système
+
+  > Celui-ci peut ajouter des administrateurs de projet et il est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.)
+
+* Annotateur
+
+  > Un utilisateur ayant les droits d’accès à un corpus et ajouter des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs.
+
+* <mark>Annotation </mark>
+
+    > Une annotation est l’information ajoutée au texte qui amène plus de précision et fait des liens avec des concepts sans changer le contenu du texte initial.
+
+  * <mark>Entité</mark>
+  
+      > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composée de mot qui a un début et une fin , qui peut être référencée par d’autre annotation.
+
+  * <mark>Type</mark>
+  
+      > Une type est un nom qu'on donne à une entité pour la catégoriser (ex. personne, pays).
+
+  * Relation
+
+      > Permet une liaison binaire entre entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble. La relation peut être unilatérale et bilatérale.
+
+  * <mark>Attribut</mark>
+  
+      > Permet l'ajout d'informations sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elles est célèbre, on y ajouterai l'attribut "Célèbre". Elle peut aussi avoir une valeur.
+
+  * Événement
+  
+      > Définisse une relation n-aire entre des annotations (entité ou événement) où chaque relation est accompagnée d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
+
+* Corpus
+  
+  > L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même projet.
+
+* Lecteur
+  
+  > Un utilisateur quelconque qui accède à la partie publique de l’application via le web.
+
+* Projet
+  
+  > Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet.
+
+* Texte de corpus
+
+  > Le fichier texte ou le fichier du format UIMA.
+
+# IV Contraintes d’ordre général <a name="contraintes"></a>
+
+* Tout le cheminement (cahier de charges, plan de tests, code, ...) doit être partagé sur GitHub.
+
+* L'application doit fonctionner au moins sur les navigateurs Chrome et Firefox.
+
+* L'application sera développée en utilisant la plateforme de développement Firebase.
+
+## 1. Version des packages npm principaux utilisés par l'application : <a name="packageNpm"></a>
+
+|Nom|Version|
+|------|------|
+|Angular|5.2.9|
+|Angular Material| 5.2.4|
+|ng-bootstrap|1.0.0|
+|AngularFire2|5.0.0-rc.4|
+|Firebase|4.10.1|
+|ngx-file-drop|2.0.5|
+|rxjs|5.5.2|
+|tslint|5.9.1|
+|Typescript|2.4.2 < 2.7|
+
+# V Évolution de l'application <a name="evolution"></a>
+
+* Traitement des situations où deux annotateurs ne sont pas en accord (e.g. niveau de certitude).
