@@ -31,16 +31,16 @@
 
 # I Introduction <a name="introduction"></a>
 
-L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou annoter des fichiers texte. Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent la  création/suppression d'annotations et la gestion d'annotateurs par projet.
+L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou d'annoter les fichiers texte. Durant son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent la  création/suppression d'annotations et la gestion d'annotateurs par projet.
 
-Dans l’application, un projet n’est autre qu’un corpus de fichiers texte. Chaque projet possède ses propres annotations.
+Dans l’application, un projet n’est qu’un corpus de fichiers texte qui possède ses propres annotations.
 
-L’application n’est pas réservée à un seul domaine d’application - elle sera utile dans multiples contextes où l’utilisation des annotations est nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir de textes écrits.
+L’application n’est pas réservée à un seul domaine d’application , elle sera utile dans plusieurs contextes où l’utilisation des annotations sera nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir des textes écrits.
 
 Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon des annotations comme l'entité “symptôme” et "diverses maladies". Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés au patients où l’annotation “diabète” apparaît dans son dossier.
 Une utilisation future de l’application pourrait exploiter les bénéfices de l’apprentissage automatique afin de trouver des liens auparavant inconnus entre certains symptômes et maladies.
 
-On suppose qu’un utilisateur type n’a pas nécessairement d’expertise particulière en informatique et le logiciel doit donc être assez intuitif.
+On suppose qu’un utilisateur type n’a pas nécessairement les expertises particulières en informatique nécéssaires, donc, le logiciel doit être assez intuitif.
 
 # II Spécification des exigences <a name="exigences"></a>
 
@@ -73,77 +73,77 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 Il doit pouvoir...
 
-* visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+* Visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
 
-* télécharger un fichier ou un corpus entier avec ses différentes annotations.
+* Télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
 #### 2.1.2. Annotateur <a name="annotateur"></a>
 
 Il doit pouvoir...
 
-* se connecter au système et avoir une identité unique. 
+* Se connecter au système et avoir une identité unique. 
 
-  * se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
+  * Se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
 
-  * se connecter grâce à un compte d'un réseau social.
+  * Se connecter grâce à un compte d'un réseau social.
 
-* restaurer le mot de passe en cas de perte.
+* Restaurer le mot de passe en cas de perte.
 
 * sélectionner un fichier à annoter si ce fichier fait partie de son projet.
 
-  * visualiser les annotations existantes et les textes correspondants. 
+  * Visualiser les annotations existantes et les textes correspondants. 
 
-  * supprimer une annotation existante.
+  * Supprimer une annotation existante.
 
-  * ajouter une nouvelle annotation à partir d'un texte sélectionné.
+  * Ajouter une nouvelle annotation à partir d'un texte sélectionné.
 
-  * modifier une annotation à partir d'une annotation sélectionné.
+  * Modifier une annotation à partir d'une annotation sélectionnée.
 
-  * associer plusieurs annotations au même texte.
+  * Associer plusieurs annotations au même texte.
 
-  * associer une annotation avec d'autres annotation.
+  * Associer une annotation avec d'autres annotation.
 
-*  contacter son administrateur de projet ou les autres annotateurs au besoin.
+* Contacter son administrateur de projet ou les autres annotateurs au besoin.
 
 #### 2.1.3. Administrateur de projet <a name="projet"></a>
 
 Il doit pouvoir...
 
-* définir le corpus à annoter (téléverser ses documents) qui contient :
+* Définir le corpus à annoter (téléverser ses documents) qui contient :
 
-  * un ou plusieurs fichiers qui définissent les type d'entité ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
+  * Un ou plusieurs fichiers qui définissent les type d'entités ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
 
-  * les fichiers texte .txt à annoter
+  * Les fichiers texte .txt à annoter
 
-  * les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi) qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
+  * Les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi) qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
 
-* modifier les annotation de ses projets.
+* Modifier les annotation de ses projets.
 
-* ajouter de nouveaux utilisateurs (annotateurs) de projet.
+* Ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
-* contacter un administrateur de système au besoin.
+* Contacter un administrateur de système au besoin.
 
 #### 2.1.4. Administrateur du système <a name="system"></a>
 
 Il doit pouvoir...
 
-* créer un compte d'administrateur de projet pour chaque projet.
+* Créer un compte d'administrateur de projet pour chaque projet.
 
-* retiré un utilisateur du système.
+* Retiré un utilisateur du système.
 
-* faire des modifications au système lui-même.
+* Faire des modifications au système lui-même.
 
 ## 3. Interfaces <a name="interfaces"></a>
 
 ### **3.1.** Authentification des utilisateurs <a name="3.1"></a>
 
-<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentication par email ou grâce à différents réseaux sociaux. De plus c'est ici qu'un utilisateur peur demander à réinitialiser leurs mot de passe. 
+<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentication par email ou grâce aux différents réseaux sociaux. De plus c'est ici qu'un utilisateur peut demander à réinitialiser son mot de passe. 
 
-<u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur a lorsque sa session est commencée.
+<u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur aura lorsque sa session est commencée.
 
 ### **3.2.** Sélection du projet <a name="3.2"></a>
 
-<u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte et de voir les différentes annotations disponible dans celui-ci.
+<u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte et de voir les différentes annotations disponibles dans celui-ci.
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera ouvert dans l’interface [**3.4**](#3.4).
 
@@ -151,34 +151,34 @@ Il doit pouvoir...
 
 <u>Interactions</u> : Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.
 
-<u>Relation avec les autres interfaces</u> : Cette interface en affecte plusieurs mais surtout l’interface [**3.4**](#3.4).
+<u>Relation avec les autres interfaces</u> : Cette interface en affectera plusieurs, mais,surtout l’interface [**3.4**](#3.4).
 
  ### **3.4.** Manipulation de projets <a name="3.4"></a>
 
-<u>Interactions</u> : Cette interface permet à un utilisateur de visualiser le fichier sélectionner et de lui appliquer des annotations qui ont été défini.
+<u>Interactions</u> : Cette interface permet à un utilisateur de visualiser le fichier, sélectionner et de lui appliquer des annotations qui ont été défini.
 
-<u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface [**3.5**](#3.5) et est choisi dans d'interface [**3.2**](#3.2).
+<u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface [**3.5**](#3.5) et choisie dans d'interface [**3.2**](#3.2).
 
 ### **3.5.** Gestion des annotations <a name="3.5"></a>
 
-<u>Interactions</u> : Cette interface permet de modifier les annotations disponible sur un projet spécifique.
+<u>Interactions</u> : Cette interface permet de modifier les annotations disponibles sur un projet spécifique.
 
-<u>Relation avec les autres interfaces</u> : Cette interface interagis avec l'interface [**3.4**](#3.4) en y ajoutant des annotations.
+<u>Relation avec les autres interfaces</u> : Cette interface interagie avec l'interface [**3.4**](#3.4) en y ajoutant des annotations.
 
 ### **3.6.** Administration du système <a name="3.6"></a>
 
-<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du systèmes, les projets, les annotations disponible dans les projets et certaine valeurs par défaut et d'assigner des administrateurs de projet sur un projet.
+<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets ,certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
 
-<u>Relation avec les autres interfaces</u> : Cette interfaces interagis avec la plupart des autres interfaces.
+<u>Relation avec les autres interfaces</u> : Cette interface interagi avec la plupart des autres interfaces.
 
 ## 4. <mark>Brat <a name="brat"></a></mark>
 
 ### 4.1. Actions
 
 <i>(?) : Actions facultative.</i><br />
-<i>(X) : Actions peut-etre fait a repetition.</i>
+<i>(X) : Actions peuvent-etre fait à repetition.</i>
 
-<i>*Une action peut toujours être annulé avant la sauvegarde avec le boutton "Cancel"</i>
+<i>*Une action peut toujours être annulée avant la sauvegarder avec le boutton "Cancel"</i>
 
 #### 4.1.1 Ajouter une annotation
 
@@ -194,11 +194,11 @@ Il doit pouvoir...
 
 1. Sélectionner une section de texte.
 2. Choix d'un type d'événement.
-3. (?) Ajouté un (des) attribut(s) à l'événement.
+3. (?) Ajouter un (des) attribut(s) à l'événement.
 4. (?) Faire la négation de l'événement.
-5. (?) Ajouté une note.
+5. (?) Ajouter une note.
 6. Appuyer sur "OK".
-7. (X) Cliquer sur l'événement et garder enfoncé et déplacer le curseur sur une autre entité qui deviendra un de ses arguments.
+7. (X) Cliquer sur l'événement, garder enfoncé et déplacer le curseur sur une autre entité qui deviendra un de ses arguments.
     1. Choisir le type.
     2. Appuyer sur "OK".
 
@@ -208,7 +208,7 @@ Il doit pouvoir...
 ##### Relation
 
 1. Sélectionner une entité déjà créée.
-2. Cliquer sur l'entité et garder enfoncé et déplacer le curseur sur une autre entité.
+2. Cliquer sur l'entité, garder enfoncé et déplacer le curseur sur une autre entité.
 3. Choisir le type de relation.
 4. Appuyer sur "OK".
 
@@ -220,19 +220,22 @@ Il doit pouvoir...
 ##### <mark>Entité</mark>
 
 Modifier les valeurs de l'entité
-1. Double cliquer sur une entité. 
+
+1. Double clique sur une entité.
 2. (?) Changer le type.
 3. (?) Changer les attributs.
 4. (?) Changer les notes.
 5. Appuyer sur "OK".
 
 Déplacer l'entité.
-1. Double cliquer sur une entité. 
+
+1. Double-cliquer sur une entité.
 2. Appuyer sur "Move".
 3. Selectionner la nouvelle section de texte.
 
 Fragmenter l'entité.
-1. Double cliquer sur une entité. 
+
+1. Double-cliquer sur une entité.
 2. Appuyer sur "Add Frag.".
 3. Selectionner le nouveau fragment de texte.
 
@@ -241,32 +244,37 @@ Fragmenter l'entité.
 
 ##### Événement
 
-Modifier les valeurs de l'evenement.
-1. Double cliquer sur l'evenement. 
+Modifier les valeurs de l'événement.
+
+1. Double-cliquer sur l'événement.
 2. (?) Changer le type.
 3. (?) Changer les attributs.
 4. (?) Changer les notes.
 5. Appuyer sur "OK".
 
-Déplacer l'evenement.
-1. Double cliquer sur une l'evenement. 
+Déplacer l'événement.
+
+1. Double-cliquer sur l'événement.
 2. Appuyer sur "Move".
 3. Selectionner la nouvelle section de texte.
 
-Fragmenter l'evenement.
-1. Double cliquer sur une l'evenement. 
+Fragmenter l'événement.
+
+1. Double-cliquer sur une l'événement.
 2. Appuyer sur "Add Frag.".
 3. Selectionner le nouveau fragment de texte.
 
-Modifier les liens de l'evenement.
-1. Double cliquer sur un lien. 
+Modifier les liens de l'événement.
+
+1. Double-cliquer sur un lien.
 2. (?) Changer le type.
 3. Appuyer sur "OK".
 
-Changer les liens de l'evenement.
-1. Double cliquer sur un lien. 
+Changer les liens de l'événement.
+
+1. Double-cliquer sur un lien.
 2. Appuyer sur "Reselect".
-3. Selectionner la nouvelle section de texte.
+3. Sélectionner la nouvelle section du texte.
 
 ![Modifier un événement](https://i.imgur.com/w9KhFlt.png "Modifier un événement")
 <p>Image: Modifier un événement</p>
@@ -274,13 +282,15 @@ Changer les liens de l'evenement.
 ##### Relation
 
 Modifier les valeurs de la relation.
-1. Double cliquer sur une relation.
+
+1. Double-cliquer sur une relation.
 2. (?) Changer le type.
 3. (?) Changer les notes.
 4. (?) Supprimer la relation avec "Delete".
 5. Appuyer sur "OK".
 
 Changer la relation.
+
 1. Appuyer sur "Reselect".
 2. Cliquer sur la nouvelle destination.
 
@@ -289,7 +299,7 @@ Changer la relation.
 
 #### 4.1.3 Supprimer une annotation
 
-1. Double cliquer sur une annotation.
+1. Double-cliquer sur une annotation.
 2. Appuyer sur "Delete".
 
 #### 4.2. <mark>Donnees</mark>
@@ -403,43 +413,43 @@ Changer la relation.
 
 * Administrateur de projet
   
-  > Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet, et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
+  > Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
 
 * Administrateur de système
 
-  > Celui-ci peut ajouter des administrateurs de projet et est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.)
+  > Celui-ci peut ajouter des administrateurs de projet et il est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.)
 
 * Annotateur
-   
+
   > Un utilisateur ayant les droits d’accès à un corpus et ajouter des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs.
 
 * <mark>Annotation </mark>
 
-    > Une annotation est de l’information ajouté à du texte qui amène plus de précision et fait des liens avec des concepts sans pour autant changer le contenu du texte initial.
+    > Une annotation est l’information ajoutée au texte qui amène plus de précision et fait des liens avec des concepts sans changer le contenu du texte initial.
 
   * <mark>Entité</mark>
   
-      > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composé de mot qui a un début et une fin qui peut être référencé par d’autre annotation.
+      > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composée de mot qui a un début et une fin , qui peut être référencée par d’autre annotation.
 
   * <mark>Type</mark>
   
-      > Une type est un nom que nous donnons à une entité pour la catégoriser (ex. personne, pays).
+      > Une type est un nom qu'on donne à une entité pour la catégoriser (ex. personne, pays).
 
   * Relation
-   
-      > Permet une liaison binaire entre entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble. La relation peut être unilatérale et bilatérale.     
+
+      > Permet une liaison binaire entre entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble. La relation peut être unilatérale et bilatérale.
 
   * <mark>Attribut</mark>
   
-      > Permet l'ajout d'information sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elle est célèbre, on y ajouterais l'attribut "Célèbre". Elle peut aussi avoir une valeur.
+      > Permet l'ajout d'informations sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elles est célèbre, on y ajouterai l'attribut "Célèbre". Elle peut aussi avoir une valeur.
 
   * Événement
   
-      > Définisse une relation n-aire entre des annotations (entité ou évenement) où chaque relation est accompagné d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
+      > Définisse une relation n-aire entre des annotations (entité ou événement) où chaque relation est accompagnée d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
 
 * Corpus
   
-  > L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même au projet.
+  > L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même projet.
 
 * Lecteur
   
@@ -450,8 +460,8 @@ Changer la relation.
   > Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet.
 
 * Texte de corpus
-   
-  > Le fichier texte ou le fichier de format UIMA.
+
+  > Le fichier texte ou le fichier du format UIMA.
 
 # IV Contraintes d’ordre général <a name="contraintes"></a>
 
@@ -474,7 +484,6 @@ Changer la relation.
 |rxjs|5.5.2|
 |tslint|5.9.1|
 |Typescript|2.4.2 < 2.7|
-
 
 # V Évolution de l'application <a name="evolution"></a>
 
