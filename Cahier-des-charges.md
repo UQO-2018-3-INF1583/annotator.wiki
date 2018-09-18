@@ -178,7 +178,7 @@ Il doit pouvoir...
 <i>(?) : Actions facultative.</i><br />
 <i>(X) : Actions peuvent-etre fait à répétition.</i>
 
-<i>*Une action peut toujours être annulée avant la sauvegarder avec le boutton "Cancel"</i>
+<i>*Une action peut toujours être annulée avant la sauvegarder avec le bouton "Cancel"</i>
 
 #### 4.1.1 Ajouter une annotation
 
