@@ -163,7 +163,7 @@ Il doit pouvoir...
 
 <u>Interactions</u> : Cette interface permet de modifier les annotations disponibles sur un projet spécifique.
 
-<u>Relation avec les autres interfaces</u> : Cette interface interagie avec l'interface [**3.4**](#3.4) en y ajoutant des annotations.
+<u>Relation avec les autres interfaces</u> : Cette interface interagit avec l'interface [**3.4**](#3.4) en y ajoutant des annotations.
 
 ### **3.6.** Administration du système <a name="3.6"></a>
 
