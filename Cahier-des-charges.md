@@ -151,7 +151,7 @@ Il doit pouvoir...
 
 <u>Interactions</u> : Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.
 
-<u>Relation avec les autres interfaces</u> : Cette interface en affectera plusieurs, mais, surtout l’interface [**3.4**](#3.4).
+<u>Relation avec les autres interfaces</u> : Cette interface en affectera plusieurs, mais surtout l’interface [**3.4**](#3.4).
 
  ### **3.4.** Manipulation de projets <a name="3.4"></a>
 
@@ -169,14 +169,14 @@ Il doit pouvoir...
 
 <u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets, certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
 
-<u>Relation avec les autres interfaces</u> : Cette interface interagie avec la plupart des autres interfaces.
+<u>Relation avec les autres interfaces</u> : Cette interface interagit avec la plupart des autres interfaces.
 
 ## 4. <mark>Brat <a name="brat"></a></mark>
 
 ### 4.1. Actions
 
-<i>(?) : Actions facultative.</i><br />
-<i>(X) : Actions peuvent-etre fait à répétition.</i>
+<i>(?) : Actions facultatives.</i><br />
+<i>(X) : Actions peuvent être fait à répétition.</i>
 
 <i>*Une action peut toujours être annulée avant la sauvegarder avec le bouton "Cancel"</i>
 
