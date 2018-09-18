@@ -35,7 +35,7 @@ L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotat
 
 Dans l’application, un projet n’est qu’un corpus de fichiers texte qui possède ses propres annotations.
 
-L’application n’est pas réservée à un seul domaine d’application , elle sera utile dans plusieurs contextes où l’utilisation des annotations sera nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir des textes écrits.
+L’application n’est pas réservée à un seul domaine d’application, elle sera utile dans plusieurs contextes où l’utilisation des annotations sera nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir des textes écrits.
 
 Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon des annotations comme l'entité “symptôme” et "diverses maladies". Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés aux patients où l’annotation “diabète” apparaît dans leur dossier.
 Une utilisation future de l’application pourrait exploiter les bénéfices de l’apprentissage automatique afin de trouver des liens auparavant inconnus entre certains symptômes et maladies.
@@ -167,7 +167,7 @@ Il doit pouvoir...
 
 ### **3.6.** Administration du système <a name="3.6"></a>
 
-<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets ,certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
+<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets, certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
 
 <u>Relation avec les autres interfaces</u> : Cette interface interagie avec la plupart des autres interfaces.
 
@@ -429,7 +429,7 @@ Changer la relation.
 
   * <mark>Entité</mark>
   
-      > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composée de mot qui a un début et une fin , qui peut être référencée par d’autre annotation.
+      > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composée de mot qui a un début et une fin, qui peut être référencée par d’autre annotation.
 
   * <mark>Type</mark>
   
