@@ -62,7 +62,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 | - | - | - |
 | [2.1.1](#lecteur) | Lecteur  | Il doit pouvoir consulter les documents annotés |
 | [2.1.2](#annotateur) | Annotateur  | Il doit pouvoir consulter et annoter un document |
-| [2.1.3](#projet) | Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, gérer les catégories d’annotation, gérer les documents du projet |
+| [2.1.3](#projet) | Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, gérer les annotations, gérer les documents du projet |
 | [2.1.4](#system) | Administrateur du système  | Il doit pouvoir gérer les administrateurs de projet |
 
 <i>* Tous types d'utilisateurs à les droits de tout les types qui le précèdent.</i>
