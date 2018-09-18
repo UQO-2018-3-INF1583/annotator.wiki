@@ -101,7 +101,7 @@ Il doit pouvoir...
 
   * Associer plusieurs annotations au même texte.
 
-  * Associer une annotation avec d'autres annotation.
+  * Associer une annotation avec d'autres annotations.
 
 * Contacter son administrateur de projet ou les autres annotateurs au besoin.
 
@@ -117,7 +117,7 @@ Il doit pouvoir...
 
   * Les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi) qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
 
-* Modifier les annotation de ses projets.
+* Modifier les annotations de ses projets.
 
 * Ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
@@ -137,7 +137,7 @@ Il doit pouvoir...
 
 ### **3.1.** Authentification des utilisateurs <a name="3.1"></a>
 
-<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentication par email ou grâce aux différents réseaux sociaux. De plus c'est ici qu'un utilisateur peut demander à réinitialiser son mot de passe. 
+<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentification par courriel ou grâce aux différents réseaux sociaux. De plus c'est ici qu'un utilisateur peut demander à réinitialiser son mot de passe. 
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur aura lorsque sa session est commencée.
 
@@ -151,7 +151,7 @@ Il doit pouvoir...
 
 <u>Interactions</u> : Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.
 
-<u>Relation avec les autres interfaces</u> : Cette interface en affectera plusieurs, mais,surtout l’interface [**3.4**](#3.4).
+<u>Relation avec les autres interfaces</u> : Cette interface en affectera plusieurs, mais, surtout l’interface [**3.4**](#3.4).
 
  ### **3.4.** Manipulation de projets <a name="3.4"></a>
 
@@ -169,14 +169,14 @@ Il doit pouvoir...
 
 <u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets ,certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
 
-<u>Relation avec les autres interfaces</u> : Cette interface interagi avec la plupart des autres interfaces.
+<u>Relation avec les autres interfaces</u> : Cette interface interagie avec la plupart des autres interfaces.
 
 ## 4. <mark>Brat <a name="brat"></a></mark>
 
 ### 4.1. Actions
 
 <i>(?) : Actions facultative.</i><br />
-<i>(X) : Actions peuvent-etre fait à repetition.</i>
+<i>(X) : Actions peuvent-etre fait à répétition.</i>
 
 <i>*Une action peut toujours être annulée avant la sauvegarder avec le boutton "Cancel"</i>
 
