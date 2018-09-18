@@ -429,7 +429,7 @@ Changer la relation.
 
   * <mark>Entité</mark>
   
-      > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composée de mot qui a un début et une fin, qui peut être référencée par d’autre annotation.
+      > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composée de mots qui a un début et une fin, qui peut être référencée par d’autre annotation.
 
   * <mark>Type</mark>
   
