@@ -40,7 +40,7 @@ L’application n’est pas réservée à un seul domaine d’application, elle 
 Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon des annotations comme l'entité “symptôme” et "diverses maladies". Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés aux patients où l’annotation “diabète” apparaît dans leur dossier.
 Une utilisation future de l’application pourrait exploiter les bénéfices de l’apprentissage automatique afin de trouver des liens auparavant inconnus entre certains symptômes et maladies.
 
-On suppose qu’un utilisateur type n’a pas nécessairement les expertises particulières en informatique nécéssaires, donc, le logiciel doit être assez intuitif.
+On suppose qu’un utilisateur type n’a pas nécessairement les expertises particulières en informatique nécessaire, donc, le logiciel doit être assez intuitif.
 
 # II Spécification des exigences <a name="exigences"></a>
 
@@ -65,7 +65,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 | [2.1.3](#projet) | Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, gérer les annotations, gérer les documents du projet |
 | [2.1.4](#system) | Administrateur du système  | Il doit pouvoir gérer les administrateurs de projet |
 
-<i>* Tous types d'utilisateurs à les droits de tout les types qui le précèdent.</i>
+<i>* Tous types d'utilisateurs a les droits de tous les types qui le précèdent.</i>
 
 <p align="center">Table: Rôles des utilisateurs</p>
 
@@ -111,7 +111,7 @@ Il doit pouvoir...
 
 * Définir le corpus à annoter (téléverser ses documents) qui contient :
 
-  * Un ou plusieurs fichiers qui définissent les type d'entités ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
+  * Un ou plusieurs fichiers qui définissent les types d'entités ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
 
   * Les fichiers texte .txt à annoter
 
@@ -129,7 +129,7 @@ Il doit pouvoir...
 
 * Créer un compte d'administrateur de projet pour chaque projet.
 
-* Retiré un utilisateur du système.
+* Retirer un utilisateur du système.
 
 * Faire des modifications au système lui-même.
 
@@ -155,7 +155,7 @@ Il doit pouvoir...
 
  ### **3.4.** Manipulation de projets <a name="3.4"></a>
 
-<u>Interactions</u> : Cette interface permet à un utilisateur de visualiser le fichier, sélectionner et de lui appliquer des annotations qui ont été défini.
+<u>Interactions</u> : Cette interface permet à un utilisateur de visualiser le fichier, sélectionner et de lui appliquer des annotations qui ont été définies.
 
 <u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface [**3.5**](#3.5) et choisie dans d'interface [**3.2**](#3.2).
 
@@ -178,7 +178,7 @@ Il doit pouvoir...
 <i>(?) : Actions facultatives.</i><br />
 <i>(X) : Actions peuvent être fait à répétition.</i>
 
-<i>*Une action peut toujours être annulée avant la sauvegarder avec le bouton "Cancel"</i>
+<i>*Une action peut toujours être annulée avant la sauvegarde avec le bouton "Cancel"</i>
 
 #### 4.1.1 Ajouter une annotation
 
@@ -221,7 +221,7 @@ Il doit pouvoir...
 
 Modifier les valeurs de l'entité
 
-1. Double clique sur une entité.
+1. Double-clique sur une entité.
 2. (?) Changer le type.
 3. (?) Changer les attributs.
 4. (?) Changer les notes.
@@ -231,13 +231,13 @@ Déplacer l'entité.
 
 1. Double-cliquer sur une entité.
 2. Appuyer sur "Move".
-3. Selectionner la nouvelle section de texte.
+3. Sélectionner la nouvelle section de texte.
 
 Fragmenter l'entité.
 
 1. Double-cliquer sur une entité.
 2. Appuyer sur "Add Frag.".
-3. Selectionner le nouveau fragment de texte.
+3. Sélectionner le nouveau fragment de texte.
 
 ![Modifier une entité](https://i.imgur.com/b4Ao7Td.png "Modifier une entité")
 <p>Image: Modifier une entité</p>
@@ -256,13 +256,13 @@ Déplacer l'événement.
 
 1. Double-cliquer sur l'événement.
 2. Appuyer sur "Move".
-3. Selectionner la nouvelle section de texte.
+3. Sélectionner la nouvelle section de texte.
 
 Fragmenter l'événement.
 
 1. Double-cliquer sur une l'événement.
 2. Appuyer sur "Add Frag.".
-3. Selectionner le nouveau fragment de texte.
+3. Sélectionner le nouveau fragment de texte.
 
 Modifier les liens de l'événement.
 
@@ -421,7 +421,7 @@ Changer la relation.
 
 * Annotateur
 
-  > Un utilisateur ayant les droits d’accès à un corpus et ajouter des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs.
+  > Un utilisateur ayant les droits d’accès à un corpus qui ajoute des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs.
 
 * <mark>Annotation </mark>
 
@@ -433,7 +433,7 @@ Changer la relation.
 
   * <mark>Type</mark>
   
-      > Une type est un nom qu'on donne à une entité pour la catégoriser (ex. personne, pays).
+      > Un type est un nom qu'on donne à une entité pour la catégoriser (ex. personne, pays).
 
   * Relation
 
@@ -441,11 +441,11 @@ Changer la relation.
 
   * <mark>Attribut</mark>
   
-      > Permet l'ajout d'informations sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elles est célèbre, on y ajouterai l'attribut "Célèbre". Elle peut aussi avoir une valeur.
+      > Permet l'ajout d'informations sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elles est célèbre, on y ajouterait l'attribut "Célèbre". Elle peut aussi avoir une valeur.
 
   * Événement
   
-      > Définisse une relation n-aire entre des annotations (entité ou événement) où chaque relation est accompagnée d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
+      > Définit une relation n-aire entre des annotations (entité ou événement) où chaque relation est accompagnée d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
 
 * Corpus
   
