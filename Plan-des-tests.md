@@ -328,6 +328,29 @@ d’annotation.</td>
 </tr>
 </table> 
 
+
+<h4><em>Test 2.1.3 Créer une nouvelle catégorie</em></h4>
+
+Objectif: | Vérifier qu'il est possible de créer une nouvelle catégorie.
+-- | --
+Références: | 2.1.3
+Technique: | 
+Critère de succès: | La catégorie est créée et attribuable à une entité.
+Considérations particulières: |  
+
+
+Étape | Point de contrôle? | Action | Valeurs à saisir | Valeurs attendues
+-- | -- | -- | -- | --
+1 | Oui | Se connecter comme utilisateur, entrer dans un projet|   | Vérification que l'option "Ajouter une catégorie" n'est pas présente
+2 | Oui | Se connecter comme administrateur, entrer dans un projet |   | Vérification que l'option "Ajouter une catégorie" est présente.
+3 | Non | Cliquer sur "Ajouter une catégorie" |   | 
+4 | Non | Entrer une valeur pour le titre de la catégorie | "'%*éàa  |  
+5 | Non | Choisir une couleur | Rouge  |  
+6 | Non | Cliquer sur Soumettre |   |  
+7 | Oui | Cliquer sur "Gérer les catégories" |   | Le titre est "'%*éàa. La couleur est rouge.
+8 | Oui | Aller modifier un texte, et créer une entité |   | La catégorie '%*éàa. est dans la liste de gauche.
+9 | Oui | Choisir la catégorie, et cliquer sur "Soumettre" |   | Le texte devient rouge.
+
 ## 3. Administrateur de projet
 
 #### _Test 3.3.a Création d’un utilisateur de type Annotateur_
@@ -387,7 +410,274 @@ L'utilisateur à ajouter a déjà un compte.
 </tr>
 </table> 
 
-## 4. Annotateur
+## 4. BRAT
+
+<h4><em>4.1.1.a.2 Test Ajouter une annotation avec un type </em></h4>
+<table>
+<tbody><tr>
+<td>Objectif:</td>
+<td>Vérifier si le type de l’annotation a été sauvegardé</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>4.1.1</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>Utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>
+	Le type a été bien sauvegardé.
+</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td>existence  du type </td>
+</tr>
+</tbody></table>
+<h5>Scénario de test</h5>
+<table>
+<tbody><tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> oui </td>
+<td>Sélectionner une annotation pour verifier son type</td>
+<td>Une annotation quelconque</td>
+<td>voir si l'annotation a un type</td>
+</tr>
+<tr>
+<td> 2 </td>
+<td> Oui </td>
+<td>Vérifier si le type a été sauvegardé</td>
+<td></td>
+<td>Si oui retourner le type Sinon retourner : Aucun type.</td>
+</tr>
+<tr>
+</table>
+
+<h4><em>Test 4.1.1.a.4 Sauvegarder une note </em></h4>
+<table>
+<tbody><tr>
+<td>Objectif:</td>
+<td>Vérifier si la note est sauvegardée si elle existe.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>4.1.1</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>
+	La note a été bien sauvegardée.
+</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td>existence de la note </td>
+</tr>
+</tbody></table>
+<h5>Scénario de test</h5>
+<table>
+<tbody><tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> oui</td>
+<td>Cliquer sur le bouton de sauvegarde </td>
+<td></td>
+<td>alerte: la note a été bien sauvegardée</td>
+</tr>
+<tr>
+<td> 2 </td>
+<td> Oui </td>
+<td>Appuyer sur le bouton de sauvegarde même si la note n'existe pas </td>
+<td></td>
+<td>Alerte: désolé, la note n'existe pas donc elle ne peut pas être sauvegardée.</td>
+</tr>
+</table>
+
+
+<h4><em>Test 4.1.2.a.3 Modifier un attribut de l'entité</em></h4>
+
+Objectif: | Vérifier la modification d'un attribut
+-- | --
+Références: | 4.1.1
+Technique: |  Avec des Mocks
+Critère de succès: | L'attribut a bien été modifié
+Considérations particulières: | Existence de l’attribut
+
+
+Étape | Point de contrôle? | Action | Valeurs à saisir | Valeurs attendues
+-- | -- | -- | -- | --
+1 | Oui | Vérifier si l’entité a au moins un attribut |   | Si oui retourner les attributs   Sinon retourner : Aucun attribut
+2 |   | Choisir l’attribut |   |  
+3 | Oui | Appuyer sur "Modifier" | Entrer une nouvelle valeur |  
+4 | Oui | Appuyer sur Soumettre |   | Vérifier la nouvelle valeur de l’attribut
+
+
+
+<h4><em>Test 4.1.2.b Déplacer l'entité</em></h4>
+
+Objectif: | Vérifier qu'il est possible de déplacer une entité
+-- | --
+Références: | 4.1.2
+Technique: | 
+Critère de succès: | L'entité a bien été déplacée.
+Considérations particulières: |  
+
+
+Étape | Point de contrôle? | Action | Valeurs à saisir | Valeurs attendues
+-- | -- | -- | -- | --
+1 | Oui | Sélectionner un entité en effectuant un double-click |   | Vérification que l'entité est bien selectionnée
+2 | Oui | Appuyer sur "Move" |   | Vérification qu'on est entré dans le mode de move
+3 | Oui | Sélectionner une autre partie du texte |   | Vérification que l'on a bien sélectionné une nouvelle partie du texte. La couleur est bien présente.
+4 | Non | Valider |   | 
+5 | Oui | Recharger le document annoté |   | Le but est de vérifier la modification de la base de données
+
+
+
+<h4><em>Test 4.1.2.c Fragmenter l'entité</em></h4>
+<table>
+<tbody><tr>
+<td>Objectif:</td>
+<td>Vérifier qu'il est possible de fragmenter un entité</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>4.1.2</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>
+	L'entité a bien été fragmenté.
+</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td></td>
+</tr>
+</tbody></table>
+
+<h5>Scénario de test</h5>
+<table>
+<tbody><tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> Non </td>
+<td>Sélectionner un entité en effectuant un double-click</td>
+<td></td>
+<td>Vérification que l'entité est bien selectionné</td>
+</tr>
+<tr>
+<td> 2 </td>
+<td> Oui </td>
+<td>Appuyer sur "Add Frag"</td>
+<td></td>
+<td>Vérification qu'on est entré dans le mode fragmentation</td>
+</tr>
+<tr>
+<td> 3 </td>
+<td> Oui </td>
+<td>Sélectionner le nouveau fragment du texte</td>
+<td></td>
+<td>Vérification que l'entité est bien fragmenté. La couleur est bien présente.</td>
+</tr>
+<tr>
+<td> 4 </td>
+<td> Oui </td>
+<td>Recharger le document annoté</td>
+<td></td>
+<td>L'événement est ajoutée au mot ou à la phrase. La couleur est ajoutée. Le but est de vérifier la modification de la base de données</td>
+</tr>
+</table> 
+
+#### _Test 4.1.3.a Supprimer une annotation_
+
+<table>
+<tr>
+<td>Objectif:</td>
+<td>Vérifier que la suppresion d'une annotation s'effectue correctement.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>4.1.3</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>
+	L'annotation a bien été supprimée.
+</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td></td>
+</tr>
+</table>
+
+##### Scénario de test
+
+<table>
+<tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> Non </td>
+<td>Créer une annotation sur une sélection de texte</td>
+<td></td>
+<td>Annotation créé sur la sélection de texte</td>
+</tr>
+<tr>
+<td> 2 </td>
+<td> Oui </td>
+<td>Sélectionner l'annotation et la supprimer</td>
+<td></td>
+<td>L'annotation est retirée du mot ou de la phrase. La couleur est retirée.</td>
+</tr>
+<tr>
+<td> 3 </td>
+<td> Oui </td>
+<td>Recharger le document annoté</td>
+<td></td>
+<td>L'annotation est retirée du mot ou de la phrase. La couleur est retirée. Le but est de vérifier la modification de la base de données</td>
+</tr>
+</table> 
+
 
 ## 5. Lecteur
 
