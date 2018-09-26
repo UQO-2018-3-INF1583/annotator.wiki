@@ -463,6 +463,57 @@ L'utilisateur à ajouter a déjà un compte.
 <tr>
 </table>
 
+<h4><em>Test 4.1.1.a.3 Sauvegarder un attribut </em></h4>
+<table>
+<tbody><tr>
+<td>Objectif:</td>
+<td>Vérifier si les attributs sont sauvegardés si elle existe.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>4.1.1</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>
+	Les attributs ont été sauvegardés.
+</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td>existence de la note </td>
+</tr>
+</tbody></table>
+<h5>Scénario de test</h5>
+<table>
+<tbody><tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> Non </td>
+<td>Cliquer sur le bouton de sauvegarde </td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td> 2 </td>
+<td> Oui </td>
+<td>Vérifier dans l'objet Json de Brat si les attributs ont été sauvegardés</td>
+<td></td>
+<td>Existence de l'attribut(s)</td>
+</tr>
+</table>
+
+
 <h4><em>Test 4.1.1.a.4 Sauvegarder une note </em></h4>
 <table>
 <tbody><tr>
@@ -507,18 +558,17 @@ L'utilisateur à ajouter a déjà un compte.
 <tr>
 <td> 2 </td>
 <td> Oui </td>
-<td>Appuyer sur le bouton de sauvegarde même si la note n'existe pas </td>
+<td>Vérifier dans l'objet Json de Brat si la note a été sauvegardée</td>
 <td></td>
-<td>Alerte: désolé, la note n'existe pas donc elle ne peut pas être sauvegardée.</td>
+<td>Existence de la note</td>
 </tr>
 </table>
-
 
 <h4><em>Test 4.1.2.a.3 Modifier un attribut de l'entité</em></h4>
 
 Objectif: | Vérifier la modification d'un attribut
 -- | --
-Références: | 4.1.1
+Références: | 4.1.2
 Technique: |  Avec des Mocks
 Critère de succès: | L'attribut a bien été modifié
 Considérations particulières: | Existence de l’attribut
