@@ -59,7 +59,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 <td></td>
 <td>Le code HTML de la page d’accueil de l’application</td>
 </tr>
-</table> 
+</table>
 
 #### _Test 1.2.a Accès concurrent._
 
@@ -138,7 +138,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 <td></td>
 <td>L'application signale que le document est déjà utilisé.</td>
 </tr>
-</table> 
+</table>
 
 #### _Test 1.4.a Accès aux statistiques sur les documents annotés._
 
@@ -196,7 +196,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 <td></td>
 <td>Page HTML avec les statistiques</td>
 </tr>
-</table> 
+</table>
 
 ## 2. Administrateur du système
 
@@ -261,7 +261,7 @@ d’annotation.</td>
 <td>ID de projet</td>
 <td></td>
 </tr>
-</table> 
+</table>
 
 #### _Test 2.1.b Ajout de plusieurs administrateurs de projet._
 
@@ -326,7 +326,114 @@ d’annotation.</td>
 <td>ID de projet</td>
 <td></td>
 </tr>
-</table> 
+</table>
+
+#### _Test 2.1.3 Créer une nouvelle catégorie._
+
+<table>
+  <tr>
+    <th>Objectif:</th>
+    <th>Vérifier qu'il est possible de créer une nouvelle catégorie.</th>
+  </tr>
+  <tr>
+    <td>Références:</td>
+    <td>2.1.3</td>
+  </tr>
+  <tr>
+    <td>Technique:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Critère de succès:</td>
+    <td>La catégorie est créée et attribuable à une entité</td>
+  </tr>
+  <tr>
+    <td>Considérations particulières</td>
+    <td></td>
+  </tr>
+</table>
+
+##### Scénario de test
+
+<table>
+  <tr>
+    <th>Étape</th>
+    <th>Point de contrôle?</th>
+    <th>Action</th>
+    <th>Valeurs à saisir</th>
+    <th>Valeurs attendues</th>
+  </tr>
+  <tr>
+    <td> 1 </td>
+    <td> Oui </td>
+    <td>Se connecter comme utilisateur, entrer dans un projet</td>
+    <td></td>
+    <td>Vérification que l'option "Ajouter une catégorie" n'est pas présente</td>
+  </tr>
+  <tr>
+    <td> 2 </td>
+    <td> Oui</td>
+    <td>Se connecter comme administrateur, entrer dans un projet</td>
+    <td></td>
+    <td>Vérification que l'option "Ajouter une catégorie" est présente.</td>
+  </tr>
+  <tr>
+    <td> 3 </td>
+    <td> Non </td>
+    <td>Cliquer sur "Ajouter une catégorie"</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td> 4 </td>
+    <td> Non</td>
+    <td>Entrer une valeur pour le titre de la catégorie</td>
+    <td>"'%éàa</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td> 5 </td>
+    <td> Non</td>
+    <td>Choisir une couleur</td>
+    <td>Rouge</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td> 5 </td>
+    <td> Non</td>
+    <td>Choisir une couleur</td>
+    <td>Rouge</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td> 6 </td>
+    <td> Non</td>
+    <td>Cliquer sur Soumettre</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td> 7 </td>
+    <td> Oui</td>
+    <td>Cliquer sur "Gérer les catégories"</td>
+    <td></td>
+    <td>Le titre est "'%éàa. La couleur est rouge.</td>
+  </tr>
+  <tr>
+    <td> 8 </td>
+    <td> Oui</td>
+    <td>Aller modifier un texte, et créer une entité</td>
+    <td></td>
+    <td>La catégorie '%éàa. Est dans la liste de gauche.</td>
+  </tr>
+  <tr>
+    <td> 9 </td>
+    <td> Oui</td>
+    <td>Choisir la catégorie, et cliquer sur "Soumettre"</td>
+    <td></td>
+    <td>Le texte devient rouge.</td>
+  </tr>
+</table>
 
 ## 3. Administrateur de projet
 
@@ -385,10 +492,436 @@ L'utilisateur à ajouter a déjà un compte.
 </td>
 <td>Confirmation que l'utilisateur est ajouté comme annotateur.</td>
 </tr>
-</table> 
+</table>
 
 ## 4. Annotateur
 
+#### _Test 4.1.1.a.2 Ajouter une annotation avec un type._
+
+<table>
+  <tr>
+    <th>Objectif:</th>
+    <th>Vérifier si le type de l’annotation a été sauvegardé</th>
+  </tr>
+  <tr>
+    <td>Références:</td>
+    <td>4.1.1</td>
+  </tr>
+  <tr>
+    <td>Technique:</td>
+    <td>Utilisant des mocks.</td>
+  </tr>
+  <tr>
+    <td>Critère de succès:</td>
+    <td>Le type a été bien sauvegardé.</td>
+  </tr>
+  <tr>
+    <td>Considérations particulières</td>
+    <td>Existence du type</td>
+  </tr>
+</table>
+
+##### Scénario de test
+
+<table>
+  <tr>
+    <th>Étape</th>
+    <th>Point de contrôle?</th>
+    <th>Action</th>
+    <th>Valeurs à saisir</th>
+    <th>Valeurs attendues</th>
+  </tr>
+  <tr>
+    <td> 1 </td>
+    <td> Oui </td>
+    <td>Sélectionner une annotation pour vérifier son type</td>
+    <td>Une annotation quelconque</td>
+    <td>Voir si l'annotation a un type</td>
+  </tr>
+  <tr>
+    <td> 2 </td>
+    <td> Oui</td>
+    <td>Vérifier si le type a été sauvegardé</td>
+    <td></td>
+    <td>Si oui retourner le type Sinon retourner : Aucun type.</td>
+  </tr>
+</table>
+
+#### _Test 4.1.1.a.4 Sauvegarder une note._
+
+<table>
+  <tr>
+    <th>Objectif:</th>
+    <th>Vérifier si la note est sauvegardée si elle existe.</th>
+  </tr>
+  <tr>
+    <td>Références:</td>
+    <td>4.1.1</td>
+  </tr>
+  <tr>
+    <td>Technique:</td>
+    <td>Utilisant des mocks.</td>
+  </tr>
+  <tr>
+    <td>Critère de succès:</td>
+    <td>La note a été bien sauvegardée.</td>
+  </tr>
+  <tr>
+    <td>Considérations particulières</td>
+    <td>Existence de la note</td>
+  </tr>
+</table>
+
+##### Scénario de test
+
+<table>
+  <tr>
+    <th>Étape</th>
+    <th>Point de contrôle?</th>
+    <th>Action</th>
+    <th>Valeurs à saisir</th>
+    <th>Valeurs attendues</th>
+  </tr>
+  <tr>
+    <td> 1 </td>
+    <td> Oui </td>
+    <td>Cliquer sur le bouton de sauvegarde</td>
+    <td></td>
+    <td>Alerte: la note a été bien sauvegardée</td>
+  </tr>
+  <tr>
+    <td> 2 </td>
+    <td> Oui</td>
+    <td>Appuyer sur le bouton de sauvegarde même si la note n'existe pas</td>
+    <td></td>
+    <td>Alerte: désolé, la note n'existe pas donc elle ne peut pas être sauvegardée.</td>
+  </tr>
+</table>
+
+#### _Test 4.1.2.a.2 Modifier le type de l'entité._
+
+<table>
+  <tr>
+    <th>Objectif:</th>
+    <th>Vérifier si la modification du type est effectuée</th>
+  </tr>
+  <tr>
+    <td>Références:</td>
+    <td>4.1.2</td>
+  </tr>
+  <tr>
+    <td>Technique:</td>
+    <td>Utilisant des mocks.</td>
+  </tr>
+  <tr>
+    <td>Critère de succès:</td>
+    <td>Le type de l’entité a bien été modifié</td>
+  </tr>
+  <tr>
+    <td>Considérations particulières</td>
+    <td>Existence du type</td>
+  </tr>
+</table>
+
+##### Scénario de test
+
+<table>
+  <tr>
+    <th>Étape</th>
+    <th>Point de contrôle?</th>
+    <th>Action</th>
+    <th>Valeurs à saisir</th>
+    <th>Valeurs attendues</th>
+  </tr>
+  <tr>
+    <td> 1 </td>
+    <td> Oui </td>
+    <td>Vérifier si l’entité a au moins un type</td>
+    <td></td>
+    <td>Si oui retourner les types Sinon retourner : Aucun type</td>
+  </tr>
+  <tr>
+    <td> 2 </td>
+    <td> Non</td>
+    <td>Choisir le type</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td> 3 </td>
+    <td> Oui</td>
+    <td>Appuyer sur "Modifier"</td>
+    <td>Entrer une nouvelle valeur</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td> 4 </td>
+    <td> Oui</td>
+    <td>Appuyer sur Soumettre</td>
+    <td></td>
+    <td>Vérifier la nouvelle valeur du type</td>
+  </tr>
+</table>
+
+#### _Test 4.1.2.a.3 Modifier un attribut de l'entité._
+
+<table>
+  <tr>
+    <th>Objectif:</th>
+    <th>Vérifier si la modification d'un attribut est effectuée</th>
+  </tr>
+  <tr>
+    <td>Références:</td>
+    <td>4.1.2</td>
+  </tr>
+  <tr>
+    <td>Technique:</td>
+    <td>Utilisant des mocks.</td>
+  </tr>
+  <tr>
+    <td>Critère de succès:</td>
+    <td>L'attribut a bien été modifié</td>
+  </tr>
+  <tr>
+    <td>Considérations particulières</td>
+    <td>Existence de l'attribut</td>
+  </tr>
+</table>
+
+##### Scénario de test
+
+<table>
+  <tr>
+    <th>Étape</th>
+    <th>Point de contrôle?</th>
+    <th>Action</th>
+    <th>Valeurs à saisir</th>
+    <th>Valeurs attendues</th>
+  </tr>
+  <tr>
+    <td> 1 </td>
+    <td> Oui </td>
+    <td>Vérifier si l’entité a au moins un attribut</td>
+    <td></td>
+    <td>Si oui retourner les attributs Sinon retourner : Aucun attribut</td>
+  </tr>
+  <tr>
+    <td> 2 </td>
+    <td> Non</td>
+    <td>Choisir l’attribut</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td> 3 </td>
+    <td> Oui</td>
+    <td>Appuyer sur "Modifier"</td>
+    <td>Entrer une nouvelle valeur</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td> 4 </td>
+    <td> Oui</td>
+    <td>Appuyer sur Soumettre</td>
+    <td></td>
+    <td>Vérifier la nouvelle valeur de l'attribut</td>
+  </tr>
+</table>
+
+#### _Test 4.1.2.b Déplacer l'entité._
+
+<table>
+  <tr>
+    <th>Objectif:</th>
+    <th>Vérifier qu'il est possible de déplacer une entité</th>
+  </tr>
+  <tr>
+    <td>Références:</td>
+    <td>4.1.2</td>
+  </tr>
+  <tr>
+    <td>Technique:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Critère de succès:</td>
+    <td>L'entité a bien été déplacée.</td>
+  </tr>
+  <tr>
+    <td>Considérations particulières</td>
+    <td>Existence de l’entité à déplacée.</td>
+  </tr>
+</table>
+
+##### Scénario de test
+
+<table>
+  <tr>
+    <th>Étape</th>
+    <th>Point de contrôle?</th>
+    <th>Action</th>
+    <th>Valeurs à saisir</th>
+    <th>Valeurs attendues</th>
+  </tr>
+  <tr>
+    <td> 1 </td>
+    <td> Oui </td>
+    <td>Sélectionner une entité en effectuant un double-click</td>
+    <td></td>
+    <td>Vérification que l'entité est bien sélectionnée</td>
+  </tr>
+  <tr>
+    <td> 2 </td>
+    <td> Oui</td>
+    <td>Appuyer sur "Move"</td>
+    <td></td>
+    <td>Vérification qu'on est entré dans le mode de move</td>
+  </tr>
+  <tr>
+    <td> 3 </td>
+    <td> Oui</td>
+    <td>Sélectionner une autre partie du texte</td>
+    <td></td>
+    <td>Vérification que l'on a bien sélectionné une nouvelle partie du texte. La couleur est bien présente.</td>
+  </tr>
+  <tr>
+    <td> 4 </td>
+    <td> Non</td>
+    <td>Valider</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td> 5 </td>
+    <td> Oui</td>
+    <td>Recharger le document annoté</td>
+    <td></td>
+    <td>Le but est de vérifier la modification de la base de données</td>
+  </tr>
+</table>
+
+#### _Test 4.1.2.c Fragmenter l'entité._
+
+<table>
+  <tr>
+    <th>Objectif:</th>
+    <th>Vérifier qu'il est possible de fragmenter une entité</th>
+  </tr>
+  <tr>
+    <td>Références:</td>
+    <td>4.1.2</td>
+  </tr>
+  <tr>
+    <td>Technique:</td>
+    <td>En utilisant des mocks.</td>
+  </tr>
+  <tr>
+    <td>Critère de succès:</td>
+    <td>L'entité a bien été fragmenté.</td>
+  </tr>
+  <tr>
+    <td>Considérations particulières</td>
+    <td>Existence de l’entité à fragmenté.</td>
+  </tr>
+</table>
+
+##### Scénario de test
+
+<table>
+  <tr>
+    <th>Étape</th>
+    <th>Point de contrôle?</th>
+    <th>Action</th>
+    <th>Valeurs à saisir</th>
+    <th>Valeurs attendues</th>
+  </tr>
+  <tr>
+    <td> 1 </td>
+    <td> Non </td>
+    <td>Sélectionner une entité en effectuant un double-click</td>
+    <td></td>
+    <td>Vérification que l'entité est bien sélectionnée</td>
+  </tr>
+  <tr>
+    <td> 2 </td>
+    <td> Oui</td>
+    <td>Appuyer sur "Add Frag"</td>
+    <td></td>
+    <td>Vérification qu'on est entré dans le mode fragmentation</td>
+  </tr>
+  <tr>
+    <td> 3 </td>
+    <td> Oui</td>
+    <td>Sélectionner le nouveau fragment du texte</td>
+    <td></td>
+    <td>Vérification que l'entité est bien fragmentée. La couleur est bien présente.</td>
+  </tr>
+  <tr>
+    <td> 4 </td>
+    <td> Oui</td>
+    <td>Recharger le document annoté</td>
+    <td></td>
+    <td>L'événement est ajouté au mot ou à la phrase. La couleur est ajoutée. Le but est de vérifier la modification de la base de données</td>
+  </tr>
+</table>
+
+#### _Test 4.1.3 Supprimer une annotation._
+
+<table>
+  <tr>
+    <th>Objectif:</th>
+    <th>Vérifier que la suppression d'une annotation s'effectue correctement.</th>
+  </tr>
+  <tr>
+    <td>Références:</td>
+    <td>4.1.3</td>
+  </tr>
+  <tr>
+    <td>Technique:</td>
+    <td>En utilisant des mocks.</td>
+  </tr>
+  <tr>
+    <td>Critère de succès:</td>
+    <td>L'annotation a bien été supprimée.</td>
+  </tr>
+  <tr>
+    <td>Considérations particulières</td>
+    <td></td>
+  </tr>
+</table>
+
+##### Scénario de test
+
+<table>
+  <tr>
+    <th>Étape</th>
+    <th>Point de contrôle?</th>
+    <th>Action</th>
+    <th>Valeurs à saisir</th>
+    <th>Valeurs attendues</th>
+  </tr>
+  <tr>
+    <td> 1 </td>
+    <td> Non </td>
+    <td>Créer une annotation sur une sélection de texte</td>
+    <td></td>
+    <td>Annotation créée sur la sélection de texte</td>
+  </tr>
+  <tr>
+    <td> 2 </td>
+    <td> Oui</td>
+    <td>Sélectionner l'annotation et la supprimer</td>
+    <td></td>
+    <td>L'annotation est retirée du mot ou de la phrase. La couleur est retirée.</td>
+  </tr>
+  <tr>
+    <td> 3 </td>
+    <td> Oui</td>
+    <td>Recharger le document annoté</td>
+    <td></td>
+    <td>L'annotation est retirée du mot ou de la phrase. La couleur est retirée. Le but est de vérifier la modification de la base de données</td>
+  </tr>
+</table>
 ## 5. Lecteur
 
 ## 6. Sécurité
@@ -451,7 +984,7 @@ L'utilisateur à ajouter a déjà un compte.
 <td></td>
 <td>Confirmation que l'utilisateur est disconnecté.</td>
 </tr>
-</table> 
+</table>
 
 #### _Test 6.1.1.b Connexion au serveur_
 
@@ -502,7 +1035,7 @@ L'utilisateur à ajouter a déjà un compte.
 <td> Identifiant ou mot de passe invalide.</td>
 <td>Confirmation que l'utilisateur n'a pas été connecté.</td>
 </tr>
-</table> 
+</table>
 
 #### _Test 6.1.2.a Restauration du mot de passe_
 
@@ -577,7 +1110,7 @@ passe envoyé à l’adresse courriel entrée</td>
 <td>Le nouveau mot de passe</td>
 <td>Affichage de la page bienvenue de l'application.</td>
 </tr>
-</table> 
+</table>
 
 # II Tests de performance
 
@@ -685,13 +1218,13 @@ Il est difficile d’identifier des tests de données et d’intégrité de la b
 ## 4.2  Gestion des utilisateurs
 par Josaphat
 
-### 4.2.1.1 Objet du test 
+### 4.2.1.1 Objet du test
 Le système doit permettre à un utilisateur de créer un compte utilisateur avec des privilèges selon les rôles.
 
 ### 4.2.1.2 Références à l’inventaire des tests
 TS[2.1]
 
-### 4.2.1.3 Scénario de test 
+### 4.2.1.3 Scénario de test
 
 |Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
 |------|------|------|------|------|
@@ -706,7 +1239,7 @@ L’application doit permettre à un utilisateur de se connecter grâce à son c
 ### 4.2.2.2  Références à l’inventaire des tests
 TS[2.2]
 
-### 4.2.2.3 Scénario de test 
+### 4.2.2.3 Scénario de test
 |Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
 |------|------|------|------|------|
 1|Non|L’utilisateur clique sur le menu login|Aucune|La page de connexion contenant le formulaire de connexion|
@@ -738,7 +1271,7 @@ Un administrateur de projet doit pouvoir téléverser des fichiers de type texte
 ### 4.3.2.2 Références à l’inventaire des tests
 TS[3.2]
 
-### 4.3.2.3 Scénario de test 
+### 4.3.2.3 Scénario de test
 par Etienne
 
 |Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
@@ -754,7 +1287,7 @@ L’administrateur de projet doit pouvoir définir les catégories du corpus.
 ### 4.3.3.2 Références à l’inventaire des tests
 TS[3.3]
 
-### 4.3.3.3 Scénario de test 
+### 4.3.3.3 Scénario de test
 par Etienne
 
 |Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
@@ -764,7 +1297,7 @@ par Etienne
 3|Oui|Ajouter ou supprimer une catégorie.|Clique sur ajout/suppression de catégories|Succès lors du téléversement du fichier + Texte présent dans le corpus (cas d’erreur et cas nominal)|
 4|Oui|Vérification de la présence des modifications de catégorie appliquées.|Aucune| |
 
-## 4.4 Annotation des documents 
+## 4.4 Annotation des documents
 par Wisdom
 
 ### 4.4.1.1 Objet du test
@@ -773,7 +1306,7 @@ L'utilisateur doit pouvoir sélectionner un fichier à annoter si ce fichier fai
 ### 4.4.1.2 Références à l’inventaire des tests
 TS[4.1]
 
-### 4.4.1.3 Scénario de test 
+### 4.4.1.3 Scénario de test
 |Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
 |------|------|------|------|------|
 1|Non|Parcourir la liste des fichiers de texte|Aucune| |
@@ -809,7 +1342,7 @@ TS[4.4]
 4|Oui|Confirmation de la suppression de l’annotation|Aucune| |
 5|Oui|Suppression et enregistrement|Aucune| |
 
-## 4.5  Consultation et téléchargement des documents 
+## 4.5  Consultation et téléchargement des documents
 par Mélanie
 
 ### 4.5.1.1 Objet du test
@@ -818,7 +1351,7 @@ Un lecteur doit pouvoir consulter un corpus ou un texte.
 ### 4.5.1.2 Références à l’inventaire des tests
 TS[5.1]
 
-### 4.5.1.3 Scénario de test 
+### 4.5.1.3 Scénario de test
 |Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
 |------|------|------|------|------|
 |1|Oui|Cliquer sur le corpus cible|Aucune|L’interface corpus|
@@ -831,7 +1364,7 @@ Un lecteur doit pouvoir télécharger un texte annoté sur la machine locale.
 ### 4.5.2.2 Références à l’inventaire des tests
 TS[5.2]
 
-### 4.5.2.3 Scénario de test 
+### 4.5.2.3 Scénario de test
 |Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
 |------|------|------|------|------|
 1|Non|Ouverture du corpus cible|Double clique sur le corpus cible|Double clique sur le corpus cible|Ouverture du corpus cible|
@@ -846,7 +1379,7 @@ Un lecteur doit pouvoir télécharger un corpus sur la machine locale.
 ### 4.5.3.2 Références à l’inventaire des tests
 TS[5.2]
 
-### 4.5.3.3 Scénario de test 
+### 4.5.3.3 Scénario de test
 |Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
 |------|------|------|------|------|
 1|Non|Sélection du corpus cible|Clique sur le corpus cible|Interface de téléchargement|
@@ -854,7 +1387,7 @@ TS[5.2]
 3|Oui|Télécharger|Cliquer sur le bouton “Télécharger”|Fichier cible (corpus) avec tous ses sous-fichiers (textes) apparaissant sur la machine locale.|
 4|Oui|Vérification de la présence du fichier et de ses documents téléversé sur la machine cible|Aucune|Interface de téléchargement|
 
-## 4.6 Sécurité 
+## 4.6 Sécurité
 par Abdias
 
 ### 4.6.1.1 Objet du test
@@ -863,7 +1396,7 @@ Le système doit permettre à un utilisateur de créer un compte utilisateur ave
 ### 4.6.1.2 Références à l’inventaire des tests
 TS[6.1]
 
-### 4.6.1.3 Scénario de test 
+### 4.6.1.3 Scénario de test
 |Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
 |------|------|------|------|------|
 1|Non|Ouvrir la page d'accueil|l’URL de l’application|La page d’accueil avec les champs de connexion|
@@ -876,7 +1409,7 @@ L’application doit permettre de gérer les accès et les restrictions aux proj
 ### 4.6.2.2 Références à l’inventaire des tests
 TS[6.2]
 
-### 4.6.2.3 Scénario de test 
+### 4.6.2.3 Scénario de test
 |Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
 |------|------|------|------|------|
 1|Oui|Accéder à son compte|Vérification des documents disponibles|Visualiser le document sélectionné|
@@ -891,7 +1424,7 @@ L’avancement du projet et de l’élaboration des tests, au moment de la réda
 * [QUnit](https://qunitjs.com/)
 * [Apache JMeter](http://jmeter.apache.org/)
 
-# 6. Jalons du projet / Agenda pour les tests 
+# 6. Jalons du projet / Agenda pour les tests
 
 |Activité|Effort|Début|Fin|
 |------|------|------|------|
@@ -930,7 +1463,3 @@ Rapport d’anomalies initial|Équipe 1|Prof. Iglewski, équipe 1|27 octobre 201
 
 
 -->
-
-
-
-
