@@ -922,6 +922,7 @@ L'utilisateur à ajouter a déjà un compte.
     <td>L'annotation est retirée du mot ou de la phrase. La couleur est retirée. Le but est de vérifier la modification de la base de données</td>
   </tr>
 </table>
+
 ## 5. Lecteur
 
 ## 6. Sécurité
