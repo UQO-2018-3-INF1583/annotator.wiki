@@ -19,6 +19,8 @@
     </ol>
     <li><a href="#interfaces">Interfaces</a></li>
     <li><a href="#brat">Brat</a></li>
+    <li><a href="#projets">Gestion de projet</a></li>
+    <li><a href="#historique">Historique</a></li>
   </ol>
   <li><a href="#exigences">Spécification des exigences</a></li>  
   <li><a href="#glossaire">Glossaire</a></li>
@@ -81,7 +83,7 @@ Il doit pouvoir...
 
 Il doit pouvoir...
 
-* Se connecter au système et avoir une identité unique. 
+* Se connecter au système et avoir une identité unique.
 
   * Se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
 
@@ -91,7 +93,7 @@ Il doit pouvoir...
 
 * sélectionner un fichier à annoter si ce fichier fait partie de son projet.
 
-  * Visualiser les annotations existantes et les textes correspondants. 
+  * Visualiser les annotations existantes et les textes correspondants.
 
   * Supprimer une annotation existante.
 
@@ -137,7 +139,7 @@ Il doit pouvoir...
 
 ### **3.1.** Authentification des utilisateurs <a name="3.1"></a>
 
-<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentification par courriel ou grâce aux différents réseaux sociaux. De plus c'est ici qu'un utilisateur peut demander à réinitialiser son mot de passe. 
+<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentification par courriel ou grâce aux différents réseaux sociaux. De plus c'est ici qu'un utilisateur peut demander à réinitialiser son mot de passe.
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur aura lorsque sa session est commencée.
 
@@ -340,7 +342,7 @@ Changer la relation.
 ##### Relation
 
 ```json
-{ 
+{
     "relation_types": [
         {
             "type": "Anaphora",
@@ -368,12 +370,12 @@ Changer la relation.
             "borderColor": "darken",
             "arcs": [
                 {
-                  "type": "Victim", 
+                  "type": "Victim",
                   "labels": [ "Victim", "Vict" ]
                 },
                 {
-                  "type": "Perpetrator", 
-                  "labels": [ "Perpetrator", "Perp" ], 
+                  "type": "Perpetrator",
+                  "labels": [ "Perpetrator", "Perp" ],
                   "color": "green"
                 }
             ]
@@ -422,9 +424,9 @@ Au haut de l'interface deux champs, _Projet_ et _Description_ permettrons respec
 
 ### 5.2 Corpus
 
-Cette section permettrons à l'administrateur de projet d'ajouter de nouveau fichiers ainsi qu'aux annotateurs de modifier ces derniers. 
+Cette section permettrons à l'administrateur de projet d'ajouter de nouveau fichiers ainsi qu'aux annotateurs de modifier ces derniers.
 
-5.2.1. En haut de la liste de fichier, un bouton permettra l'ajout de nouveau fichier, ce qui ouvrira une dialogue avec un champ pour inscrire le nom du fichier, ainsi qu'un endroit où l'utilisateur pourra déposer le fichier à télécharger. 
+5.2.1. En haut de la liste de fichier, un bouton permettra l'ajout de nouveau fichier, ce qui ouvrira une dialogue avec un champ pour inscrire le nom du fichier, ainsi qu'un endroit où l'utilisateur pourra déposer le fichier à télécharger.
 
 5.2.2. La liste de fichier affichera un bouton supprimer pour les administrateurs, qui supprimera le fichier de la liste.
 
@@ -488,10 +490,39 @@ Cette section permet aux administrateurs de système de déterminer quels utilis
 
 5.7.3 un bouton sur chaque ligne permettra de supprimmer un utilisateur de la liste.
 
+### 6.0 Historique
+#### 6.1 Annotations
+L'application doit être en mesure de maintenir un historique de toutes modifications apportés apportées à un fichier d'annotation.
+
+6.1.1 Un entrée à l'historique devra comprendre les informations suivantes
+
+- Date et heure de la modification
+- Identifiant unique de l'annotation
+- Nom de l'utilisateur
+- Action apportée (exemple: ajout, supprime, modifie)
+
+Exemple
+
+|Date et heure|AnnotationID|User|Action|
+|-------|-------|-------|-------|
+|2018-10-08 19:24:24|bc32hk|slaroche|modified|
+
+6.1.2 À chaque fois qu'une annotation est ajouté, supprimé ou modifié, une nouvelle entrée doit être créé dans l'historique.
+
+6.1.3 L'historique devra être sauvegardé dans la base de données.
+
+6.1.4 L'historique ne peut pas être modifié par aucun utilisateur.
+
+#### 6.2 Audit
+6.2.1 Grâce à une option, l'interface peut afficher à côté de chaque annotation dans le texte le nom de l'utilisateur l'ayant créé.
+
+6.2.2 L'application permet de consulter l'historique complet des annotations pour un texte dans un format détaillé. Peut être affiché dans la même page que le texte.
+
+
 # III Glossaire <a name="glossaire"></a>
 
 * Administrateur de projet
-  
+
   > Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
 
 * Administrateur de système
@@ -507,11 +538,11 @@ Cette section permet aux administrateurs de système de déterminer quels utilis
     > Une annotation est l’information ajoutée au texte qui amène plus de précision et fait des liens avec des concepts sans changer le contenu du texte initial.
 
   * <mark>Entité</mark>
-  
+
       > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composée de mots qui a un début et une fin, qui peut être référencée par d’autre annotation.
 
   * <mark>Type</mark>
-  
+
       > Un type est un nom qu'on donne à une entité pour la catégoriser (ex. personne, pays).
 
   * Relation
@@ -519,23 +550,23 @@ Cette section permet aux administrateurs de système de déterminer quels utilis
       > Permet une liaison binaire entre entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble. La relation peut être unilatérale et bilatérale.
 
   * <mark>Attribut</mark>
-  
+
       > Permet l'ajout d'informations sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elles est célèbre, on y ajouterait l'attribut "Célèbre". Elle peut aussi avoir une valeur.
 
   * Événement
-  
+
       > Définit une relation n-aire entre des annotations (entité ou événement) où chaque relation est accompagnée d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
 
 * Corpus
-  
+
   > L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même projet.
 
 * Lecteur
-  
+
   > Un utilisateur quelconque qui accède à la partie publique de l’application via le web.
 
 * Projet
-  
+
   > Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet.
 
 * Texte de corpus
