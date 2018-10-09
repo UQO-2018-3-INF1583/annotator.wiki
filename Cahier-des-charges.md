@@ -562,11 +562,11 @@ Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxi�
 #### 8.2.1 Utilisateur primaire
 
 - L'utilisateur ayant pris contrôle du document en premier restera en contrôle.
-- Une notification apparaitra pour lui mentionner qu'un autre utilisateur désire modifier le document.
+- Une notification apparaîtra pour lui mentionner qu'un autre utilisateur désire modifier le document.
 
 #### 8.2.2 Utilisateur secondaire
 
-- L'utilisateur ne pourra pas modifier le document tant que l'utlisateur primaire ne l'archive pas.
+- L'utilisateur ne pourra pas modifier le document tant que l'utilisateur primaire ne l'archive pas.
 - L'utilisateur se verra donner l'option d'ouvrir le document en mode read-only.
 
 # III Glossaire <a name="glossaire"></a>
