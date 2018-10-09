@@ -452,7 +452,7 @@ Cette section permettra aux administrateurs de déterminer les catégories dispo
 
 5.3.1. La liste affichera les catégories du projet, en affichant la couleur choisi pour la catégorie en arrière plan de la ligne.
 
-5.3.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle catégorie. Lorsque le bouton est cliqué, une dialogue apparaitra permettant le choix du nom et de la couleur de la catégorie.
+5.3.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle catégorie. Lorsque le bouton est cliqué, une dialogue apparaîtra permettant le choix du nom et de la couleur de la catégorie.
 
 5.3.3. Un bouton sur chaque ligne permettra la suppression de la catégorie.
 
@@ -464,7 +464,7 @@ Cette section permettra aux administrateurs de déterminer les attributs disponi
 
 5.4.1. La liste affichera les attributs du projet.
 
-5.4.2. Un bouton en haut de la liste permettra d'ajouter un nouvel attribut. Lorsque le bouton est cliqué, une dialogue apparaitra permettant le choix du nom et du symbole représentant l'attrbut, ainsi qu'un menu déroulant permettant le choix de la catégorie auqel il sera appliqué.
+5.4.2. Un bouton en haut de la liste permettra d'ajouter un nouvel attribut. Lorsque le bouton est cliqué, une dialogue apparaîtra permettant le choix du nom et du symbole représentant l'attrbut, ainsi qu'un menu déroulant permettant le choix de la catégorie auqel il sera appliqué.
 
 5.4.3. Un bouton sur chaque ligne permettra la suppression de l'attribut.
 
@@ -476,7 +476,7 @@ Cette section permettra aux administrateurs de déterminer les relations disponi
 
 5.5.1. La liste affichera les relations du projet.
 
-5.5.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle relations. Lorsque le bouton est cliqué, une dialogue apparaitra permettant le choix du nom de la couleur de la relations, ainsi que deux menus déroulants permettant le choix des catégories auxqel elle sera appliquée.
+5.5.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle relations. Lorsque le bouton est cliqué, une dialogue apparaîtra permettant le choix du nom de la couleur de la relations, ainsi que deux menus déroulants permettant le choix des catégories auxqel elle sera appliquée.
 
 5.5.3. Un bouton sur chaque ligne permettra la suppression de la relation.
 
@@ -488,7 +488,7 @@ Cette section permettra aux administrateurs de déterminer les catégories dispo
 
 5.6.1. La liste affichera les événements du projet, en affichant la couleur choisi pour la l'événement en arrière plan de la ligne.
 
-5.6.2. Un bouton en haut de la liste permettra d'ajouter un nouvel événement. Lorsque le bouton est cliqué, une dialogue apparaitra permettant le choix du nom et de la couleur de la événement, ainsi que deux menu déroulant permettant le choix des catégories associées.
+5.6.2. Un bouton en haut de la liste permettra d'ajouter un nouvel événement. Lorsque le bouton est cliqué, une dialogue apparaîtra permettant le choix du nom et de la couleur de la événement, ainsi que deux menu déroulant permettant le choix des catégories associées.
 
 5.6.3. Un bouton sur chaque ligne permettra la suppression de l'événement.
 
