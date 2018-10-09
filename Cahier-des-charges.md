@@ -19,7 +19,7 @@
     </ol>
     <li><a href="#interfaces">Interfaces</a></li>
     <li><a href="#brat">Brat</a></li>
-    <li><a href="#projets">Gestion de projet</a></li>
+    <li><a href="#gestiondeprojets">Gestion de projet</a></li>
     <li><a href="#historique">Historique</a></li>
 	<li><a href="#annotationp">Gestion des pages d'annotation</a></li>
 	<li><a href="#annotateurs">Annotateurs unique ou multiple</a></li>
@@ -424,7 +424,7 @@ Changer la relation.
 }
 ```
 
-## 5. Gestion de projet
+## 5. Gestion de projet <a name="gestiondeprojets"></a>
 
 Cette section des spécifications se concentrera sur l'interface de gestion de projet, où l'administrateur de projet aura la possibilté de fournir les données de collection du projet.
 
@@ -503,7 +503,7 @@ Cette section permet aux administrateurs de système de déterminer quels utilis
 
 5.7.3 un bouton sur chaque ligne permettra de supprimmer un utilisateur de la liste.
 
-### 6.0 Historique
+### 6.0 Historique <a name="historique"></a>
 #### 6.1 Annotations
 L'application doit être en mesure de maintenir un historique de toutes modifications apportés apportées à un fichier d'annotation.
 
