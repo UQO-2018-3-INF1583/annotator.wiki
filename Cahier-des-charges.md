@@ -428,7 +428,7 @@ Changer la relation.
 
 Cette section des spécifications se concentrera sur l'interface de gestion de projet, où l'administrateur de projet aura la possibilté de fournir les données de collection du projet.
 
-![Mockup de l'interface de gestion de projet](https://imgur.com/U9EagfF.png "Mockup de l'interface de gestion de projet")
+![Mockup de l'interface de gestion de projet](https://imgur.com/a/pNaH86a "Mockup de l'interface de gestion de projet")
 <p>Mockup de l'interface de gestion de projet.</p>
 
 ### 5.1 Données de base du projet
