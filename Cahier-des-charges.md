@@ -22,6 +22,8 @@
     <li><a href="#projets">Gestion de projet</a></li>
     <li><a href="#historique">Historique</a></li>
 	<li><a href="#annotationp">Gestion des pages d'annotation</a></li>
+	<li><a href="#annotateurs">Annotateurs unique ou multiple</a></li>
+    
   </ol>
   <li><a href="#exigences">Spécification des exigences</a></li>  
   <li><a href="#glossaire">Glossaire</a></li>
@@ -545,7 +547,27 @@ Positionnée sous la section de création, une liste des pages d'annotation exis
 
 Les annotations ajoutées à un projet par l'annotateur devront être sauvegardées automatiquement dans un fichier séparé du texte annoté. Ce fichier doit être nommé et classé de manière à identifier le projet auquel il est attaché.
 
+## 8. Annotateurs unique ou multiple
 
+L'application doit être en mesure de gérer les différents cas lorsqu'un ou plusieurs annotateurs décident de travailler sur le même texte. 
+
+### 8.1 Annotateur unique 
+
+Lorsqu'un annotateur sélectionne un texte spécifique, ce dernier est désormais en contrôle (check out) du document et lui seul peut ajouter des annotations. Lorsque l'annotateur quitte le document, celui-ci est archivé (check in) et de nouveau disponible pour tous les autres utilisateurs.
+
+### 8.2 Annotateurs multiples
+
+Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxième utilisateur désire ajouter des annotations sur le même document, l'application doit agir d'une certaine façon. L'utilisateur primaire, ayant pris contrôle du document en premier et l'utilisateur secondaire, ayant demandé accès au document, auront tous les deux une vue différente.
+
+#### 8.2.1 Utilisateur primaire
+
+- L'utilisateur ayant pris contrôle du document en premier restera en contrôle.
+- Une notification apparaitra pour lui mentionner qu'un autre utilisateur désire modifier le document.
+
+#### 8.2.2 Utilisateur secondaire
+
+- L'utilisateur ne pourra pas modifier le document tant que l'utlisateur primaire ne l'archive pas.
+- L'utilisateur se verra donner l'option d'ouvrir le document en mode read-only.
 
 # III Glossaire <a name="glossaire"></a>
 
