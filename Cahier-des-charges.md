@@ -21,8 +21,8 @@
     <li><a href="#brat">Brat</a></li>
     <li><a href="#gestiondeprojets">Gestion de projet</a></li>
     <li><a href="#historique">Historique</a></li>
-	<li><a href="#annotationp">Gestion des pages d'annotation</a></li>
-	<li><a href="#annotateurs">Annotateurs unique ou multiple</a></li>
+    <li><a href="#annotationp">Gestion des pages d'annotation</a></li>
+    <li><a href="#annotateurs">Annotateurs unique ou multiple</a></li>
     
   </ol>
   <li><a href="#exigences">Spécification des exigences</a></li>  
@@ -547,7 +547,7 @@ Positionnée sous la section de création, une liste des pages d'annotation exis
 
 Les annotations ajoutées à un projet par l'annotateur devront être sauvegardées automatiquement dans un fichier séparé du texte annoté. Ce fichier doit être nommé et classé de manière à identifier le projet auquel il est attaché.
 
-## 8. Annotateurs unique ou multiple
+## 8. Annotateurs unique ou multiple <a name="annotateurs">
 
 L'application doit être en mesure de gérer les différents cas lorsqu'un ou plusieurs annotateurs décident de travailler sur le même texte. 
 
@@ -555,7 +555,7 @@ L'application doit être en mesure de gérer les différents cas lorsqu'un ou pl
 
 Lorsqu'un annotateur sélectionne un texte spécifique, ce dernier est désormais en contrôle (check out) du document et lui seul peut ajouter des annotations. Lorsque l'annotateur quitte le document, celui-ci est archivé (check in) et de nouveau disponible pour tous les autres utilisateurs.
 
-### 8.2 Annotateurs multiples
+### 8.2 Annotateurs multiples 
 
 Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxième utilisateur désire ajouter des annotations sur le même document, l'application doit agir d'une certaine façon. L'utilisateur primaire, ayant pris contrôle du document en premier et l'utilisateur secondaire, ayant demandé accès au document, auront tous les deux une vue différente.
 
