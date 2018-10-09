@@ -21,6 +21,7 @@
     <li><a href="#brat">Brat</a></li>
     <li><a href="#projets">Gestion de projet</a></li>
     <li><a href="#historique">Historique</a></li>
+	<li><a href="#annotationp">Gestion des pages d'annotation</a></li>
   </ol>
   <li><a href="#exigences">Spécification des exigences</a></li>  
   <li><a href="#glossaire">Glossaire</a></li>
@@ -92,6 +93,10 @@ Il doit pouvoir...
 * Restaurer le mot de passe en cas de perte.
 
 * sélectionner un fichier à annoter si ce fichier fait partie de son projet.
+
+* Créer une nouvelle page d'annotation.
+
+* Sélectionner une page d'annotation existante. 
 
   * Visualiser les annotations existantes et les textes correspondants.
 
@@ -172,6 +177,12 @@ Il doit pouvoir...
 <u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets, certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
 
 <u>Relation avec les autres interfaces</u> : Cette interface interagit avec la plupart des autres interfaces.
+
+### **3.7.** Sélection d'une page d'annotation <a name="3.2"></a>
+
+<u>Interactions</u> : Cette interface permet la création d'une nouvelle page d'annotation ou la sélection d'une page déjà existante.
+
+<u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera sauvegardé dans l’interface [**3.4**](#3.4).
 
 ## 4. <mark>Brat <a name="brat"></a></mark>
 
@@ -517,6 +528,23 @@ Exemple
 6.2.1 Grâce à une option, l'interface peut afficher à côté de chaque annotation dans le texte le nom de l'utilisateur l'ayant créé.
 
 6.2.2 L'application permet de consulter l'historique complet des annotations pour un texte dans un format détaillé. Peut être affiché dans la même page que le texte.
+
+## 7. Gestion des pages d'annotation<a name="annotationp"></a>
+
+Cette section des spécifications se concentrera sur l'interface de gestion des pages d'annotation, où les annotateurs auront la possibilité de créer ou de sélectionner une page d'annotation. L'annotateur sera alors dirigé vers le projet à annoter.
+
+###	 7.1. Création de nouvelles pages d'annotation
+
+En haut de l'interface, un champ _Nom du fichier_ permettra de spécifier le nom d'un nouveau page d'annotation et un bouton présent sous le champ permettra de confirmer la création du nouveau fichier.
+
+### 7.2. Sélection d'une page d'annotation
+
+Positionnée sous la section de création, une liste des pages d'annotation existantes sera affichée, où l'annotateur pourra sélectionner une page avant de cliquer un bouton placé sous la liste pour confirmer l'ouverture de la page d'annotation sélectionné.
+
+### 7.3. Sauvegarde des pages d'annotation
+
+Les annotations ajoutées à un projet par l'annotateur devront être sauvegardées automatiquement dans un fichier séparé du texte annoté. Ce fichier doit être nommé et classé de manière à identifier le projet auquel il est attaché.
+
 
 
 # III Glossaire <a name="glossaire"></a>
