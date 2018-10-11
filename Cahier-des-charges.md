@@ -590,7 +590,7 @@ Une fois qu’un dossier a été créé, l’administrateur du projet peut fourn
 >Contient toutes les autorisations disponibles (autorisation par défaut).
 <mark>Modifier</mark>  
 
->Ajouter, modifier et supprimer. Afficher, ajouter, mettre à jour et supprimer des éléments du document d’annotation et des documents. 
+>Afficher, ajouter, mettre à jour et supprimer des éléments du document d’annotation et des documents. 
 
 <mark>Accès limité</mark>  
 
@@ -611,14 +611,14 @@ Les niveaux d’autorisation peuvent aussi fonctionner en utilisant des groupes.
 <mark> Visiteurs (lecture)</mark>  
 
 >Ce niveau inclut les autorisations suivantes :
-•	Ouvrir
-•	Afficher les éléments, les versions, les pages et les pages des applications
-•	Parcourir les informations d’utilisateurs
+- Ouvrir
+- Afficher les éléments, les versions, les pages et les pages des applications
+- Parcourir les informations d’utilisateurs
 
 <mark>Annotateur(trice)s (modifier)</mark>  
 >Ce niveau inclut toutes les autorisations Lecture, plus les suivantes :
-•	Afficher, ajouter, mettre à jour et supprimer des éléments
-•	Ajouter, modifier et supprimer des éléments
+- Afficher, ajouter, mettre à jour et supprimer des éléments
+- Ajouter, modifier et supprimer des éléments
 
 
 <mark>Administrateur(trice)s du projet (Contrôle tota)</mark>  
