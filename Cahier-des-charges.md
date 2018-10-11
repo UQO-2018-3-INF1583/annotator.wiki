@@ -579,6 +579,52 @@ Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxi�
 - L'utilisateur ne pourra pas modifier le document tant que l'utilisateur primaire ne l'archive pas.
 - L'utilisateur se verra donner l'option d'ouvrir le document en mode read-only.
 
+## 9. Permission
+
+Une fois qu’un dossier a été créé, l’administrateur du projet peut fournir ou restreindre l’accès des utilisateurs ou à son contenu. Par exemple, celui-ci peut fournir l’accès au site aux seuls membres de son équipe, ou à tout le monde (qui est par défaut), mais en restreindre la modification pour certains. Pour utiliser les autorisations, la méthode la plus simple consiste à utiliser les groupes et niveaux d’autorisations par défaut, qui couvrent les scénarios les plus fréquents. Si l’administrateur du projet le souhaite, il peut définir des autorisations affinées en plus des niveaux par défaut.
+
+### 9.1 Les différents niveaux d'autorisations
+
+<mark>Contrôle total</mark>  
+
+>Contient toutes les autorisations disponibles (autorisation par défaut).
+<mark>Modifier</mark>  
+
+>Ajouter, modifier et supprimer. Afficher, ajouter, mettre à jour et supprimer des éléments du document d’annotation et des documents. 
+
+<mark>Accès limité</mark>  
+
+>Permet à un utilisateur ou à un groupe de parcourir une page ou un dossier pour accéder à un document de contenu spécifique lorsqu’il ne dispose pas des autorisations nécessaires pour ouvrir ou modifier d’autres éléments du site ou du dossier.	
+
+<mark>Lecture</mark>  
+
+>Afficher des pages, des documents et des dossiers de documents existantes, et télécharger des documents.	
+
+<mark>Lecture seule</mark> 
+
+>Afficher des pages, des éléments et des documents. Mais il ne peut pas être téléchargé. 
+
+### 9.2 Les groupes
+
+Les niveaux d’autorisation peuvent aussi fonctionner en utilisant des groupes. Un groupe est un ensemble d’utilisateurs qui disposent tous du même niveau d’autorisation. Les différents groupes sont:
+
+<mark> Visiteurs (lecture)</mark>  
+
+>Ce niveau inclut les autorisations suivantes :
+•	Ouvrir
+•	Afficher les éléments, les versions, les pages et les pages des applications
+•	Parcourir les informations d’utilisateurs
+
+<mark>Annotateur(trice)s (modifier)</mark>  
+>Ce niveau inclut toutes les autorisations Lecture, plus les suivantes :
+•	Afficher, ajouter, mettre à jour et supprimer des éléments
+•	Ajouter, modifier et supprimer des éléments
+
+
+<mark>Administrateur(trice)s du projet (Contrôle tota)</mark>  
+
+>Ce niveau inclut toutes les autorisations.
+
 # III Glossaire <a name="glossaire"></a>
 
 * Administrateur de projet
