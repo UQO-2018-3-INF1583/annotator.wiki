@@ -175,11 +175,12 @@ Il doit pouvoir...
 
 <u>Relation avec les autres interfaces</u> : Cette interface interagit avec l'interface [**3.4**](#3.4) en y ajoutant des annotations.
 
-### **3.5.1** Gestion de relation entre des annotations
+#### **3.5.1** Gestion de relation entre des annotations
 <u>Relation entre deux entités</u>
 1.	La relation peut se faire de l’entité A vers l’entité B et vice et versa.
 2.	On doit choisir un et un seul type de relation pour chaque direction A --> B ou B-->A par exemple, non pas le même type dans la liste de type de relation
 3.	Être capable de faire des relations entre différentes type d’entité entre eux
+![Gestion de relation entre annotations](https://i.imgur.com/IyZsE7z.png "Gestion de relation entre annotations")
 
 
 ### **3.6.** Administration du système <a name="3.6"></a>
