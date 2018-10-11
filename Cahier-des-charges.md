@@ -658,3 +658,9 @@ Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxi�
 # V Évolution de l'application <a name="evolution"></a>
 
 * Traitement des situations où deux annotateurs ne sont pas en accord (e.g. niveau de certitude).
+* Implémenter un système qui donne la possibilité d’insert une image et de l'annoter soit dans un corpus seul ou dans le même corpus.
+* Implémente un ensemble complet de fonctions de recherche d’un mot ou d’une phrase dans tous les corpus ou dans un seul. 
+* Implémenter un système qui donne plus d’information sur l’annotation. Des informations supplémentaires rechercher dans le net.
+                                       ![bratinfo](https://preview.ibb.co/hrNMR9/brat.jpg)
+              
+           Popup montrant des informations supplémentaires de Wikipedia pour une annotation 
