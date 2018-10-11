@@ -175,6 +175,13 @@ Il doit pouvoir...
 
 <u>Relation avec les autres interfaces</u> : Cette interface interagit avec l'interface [**3.4**](#3.4) en y ajoutant des annotations.
 
+### **3.5.1** Gestion de relation entre des annotations
+<u>Relation entre deux entités</u>
+1.	La relation peut se faire de l’entité A vers l’entité B et vice et versa.
+2.	On doit choisir un et un seul type de relation pour chaque direction A --> B ou B-->A par exemple, non pas le même type dans la liste de type de relation
+3.	Être capable de faire des relations entre différentes type d’entité entre eux
+
+
 ### **3.6.** Administration du système <a name="3.6"></a>
 
 <u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets, certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
@@ -223,10 +230,11 @@ Il doit pouvoir...
 
 ##### Relation
 
-1. Sélectionner une entité déjà créée.
-2. Cliquer sur l'entité, garder enfoncé et déplacer le curseur sur une autre entité.
-3. Choisir le type de relation.
-4. Appuyer sur "OK".
+1.  Cibler les entités qu’on veut mettre en relation
+2.	Cliquer sur la 1ere l'entité, garder enfoncé et déplacer le curseur sur l’autre entité. 
+3.	Choisir le type de relation. 
+4.	Appuyer sur "ok"
+
 
 ![Ajouter une relation](https://i.imgur.com/wzupzIS.png "Ajouter une relation")
 <p>Image: Ajouter une relation</p>
