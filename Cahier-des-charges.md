@@ -231,7 +231,7 @@ Il doit pouvoir...
 
 ##### Relation
 
-1.  Cibler les entités qu’on veut mettre en relation
+1.  Cibler les entités qu’on veut mettre en relation.
 2.	Cliquer sur la 1ere l'entité, garder enfoncé et déplacer le curseur sur l’autre entité. 
 3.	Choisir le type de relation. 
 4.	Appuyer sur "ok"
@@ -436,7 +436,7 @@ Changer la relation.
 
 ## 5. Gestion de projet <a name="gestiondeprojets"></a>
 
-Cette section des spécifications se concentrera sur l'interface de gestion de projet, où l'administrateur de projet aura la possibilté de fournir les données de collection du projet.
+Cette section des spécifications se concentrera sur l'interface de gestion de projet, où l'administrateur de projet aura la possibilité de fournir les données de collection du projet.
 
 ![Mockup de l'interface de gestion de projet](https://i.imgur.com/DPqkhYU.png "Mockup de l'interface de gestion de projet")
 <p>Mockup de l'interface de gestion de projet.</p>
@@ -447,21 +447,21 @@ Au haut de l'interface deux champs, _Projet_ et _Description_ permettrons respec
 
 ### 5.2 Corpus
 
-Cette section permettrons à l'administrateur de projet d'ajouter de nouveau fichiers ainsi qu'aux annotateurs de modifier ces derniers.
+Cette section permettrons à l'administrateur de projet d'ajouter de nouveaux fichiers ainsi qu'aux annotateurs de modifier ces derniers.
 
-5.2.1. En haut de la liste de fichier, un bouton permettra l'ajout de nouveau fichier, ce qui ouvrira une dialogue avec un champ pour inscrire le nom du fichier, ainsi qu'un endroit où l'utilisateur pourra déposer le fichier à télécharger.
+5.2.1. En haut de la liste de fichier, un bouton permettra l'ajout de nouveau fichier, ce qui ouvrira un dialogue avec un champ pour inscrire le nom du fichier, ainsi qu'un endroit où l'utilisateur pourra déposer le fichier à télécharger.
 
-5.2.2. La liste de fichier affichera un bouton supprimer pour les administrateurs, qui supprimera le fichier de la liste.
+5.2.2. La liste de fichier affichera un bouton supprimé pour les administrateurs, qui supprimera le fichier de la liste.
 
-5.2.3. Si un annotateur clique sur le nom d'un des fichers, il sera redirigé vers la page d'annotation de ce document.
+5.2.3. Si un annotateur clique sur le nom d'un des fichiers, il sera redirigé vers la page d'annotation de ce document.
 
 ### 5.3 Catégories
 
 Cette section permettra aux administrateurs de déterminer les catégories disponibles pour un projet.
 
-5.3.1. La liste affichera les catégories du projet, en affichant la couleur choisi pour la catégorie en arrière plan de la ligne.
+5.3.1. La liste affichera les catégories du projet, en affichant la couleur choisie pour la catégorie en arrière-plan de la ligne.
 
-5.3.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle catégorie. Lorsque le bouton est cliqué, une dialogue apparaîtra permettant le choix du nom et de la couleur de la catégorie.
+5.3.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle catégorie. Lorsque le bouton est cliqué, un dialogue apparaîtra permettant le choix du nom et de la couleur de la catégorie.
 
 5.3.3. Un bouton sur chaque ligne permettra la suppression de la catégorie.
 
@@ -473,11 +473,11 @@ Cette section permettra aux administrateurs de déterminer les attributs disponi
 
 5.4.1. La liste affichera les attributs du projet.
 
-5.4.2. Un bouton en haut de la liste permettra d'ajouter un nouvel attribut. Lorsque le bouton est cliqué, une dialogue apparaîtra permettant le choix du nom et du symbole représentant l'attrbut, ainsi qu'un menu déroulant permettant le choix de la catégorie auqel il sera appliqué.
+5.4.2. Un bouton en haut de la liste permettra d'ajouter un nouvel attribut. Lorsque le bouton est cliqué, un dialogue apparaîtra permettant le choix du nom et du symbole représentant l'attribut, ainsi qu'un menu déroulant permettant le choix de la catégorie à laquelle il sera appliqué.
 
 5.4.3. Un bouton sur chaque ligne permettra la suppression de l'attribut.
 
-5.4.4. Les attribut dans la liste seront disponibles dans l'interface de Brat comme _attributs_ sur l'_entity_ correspondant à la catégorie associée.
+5.4.4. Les attributs dans la liste seront disponibles dans l'interface de Brat comme _attributs_ sur l'_entity_ correspondant à la catégorie associée.
 
 ### 5.5 Relations
 
@@ -485,19 +485,19 @@ Cette section permettra aux administrateurs de déterminer les relations disponi
 
 5.5.1. La liste affichera les relations du projet.
 
-5.5.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle relations. Lorsque le bouton est cliqué, une dialogue apparaîtra permettant le choix du nom de la couleur de la relations, ainsi que deux menus déroulants permettant le choix des catégories auxqel elle sera appliquée.
+5.5.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle relation. Lorsque le bouton est cliqué, un dialogue apparaîtra permettant le choix du nom de la couleur de la relation, ainsi que deux menus déroulants permettant le choix des catégories auxquelles elle sera appliquée.
 
 5.5.3. Un bouton sur chaque ligne permettra la suppression de la relation.
 
-5.5.4. Les relations dans la liste seront disponibles dans l'interface de Brat comme _relations_ sur les _entity_ correspondants aux la catégories associées.
+5.5.4. Les relations dans la liste seront disponibles dans l'interface de Brat comme _relations_ sur les _entity_ correspondants aux catégories associées.
 
 ### 5.6 Catégories
 
 Cette section permettra aux administrateurs de déterminer les catégories disponibles pour un projet.
 
-5.6.1. La liste affichera les événements du projet, en affichant la couleur choisi pour la l'événement en arrière plan de la ligne.
+5.6.1. La liste affichera les événements du projet, en affichant la couleur choisie pour la l'événement en arrière-plan de la ligne.
 
-5.6.2. Un bouton en haut de la liste permettra d'ajouter un nouvel événement. Lorsque le bouton est cliqué, une dialogue apparaîtra permettant le choix du nom et de la couleur de la événement, ainsi que deux menu déroulant permettant le choix des catégories associées.
+5.6.2. Un bouton en haut de la liste permettra d'ajouter un nouvel événement. Lorsque le bouton est cliqué, un dialogue apparaîtra permettant le choix du nom et de la couleur de l’événement, ainsi que deux menus déroulants permettant le choix des catégories associées.
 
 5.6.3. Un bouton sur chaque ligne permettra la suppression de l'événement.
 
@@ -505,19 +505,19 @@ Cette section permettra aux administrateurs de déterminer les catégories dispo
 
 ### 5.7 Annotateurs et Administrateurs
 
-Cette section permet aux administrateurs de système de déterminer quels utilisateurs remplissent les rôles d'annotateurs et d'aministrateurs pour ce projet.
+Cette section permet aux administrateurs de système de déterminer quels utilisateurs remplissent les rôles d'annotateurs et d'administrateurs pour ce projet.
 
-5.7.1 Les liste afficheront les noms d'utilisateurs des annotateurs et Administrateurs respectivements
+5.7.1 Les listes afficheront les noms d'utilisateurs des annotateurs et Administrateurs respectivement
 
-5.7.2 en haut des deux liste un bouton permettra l'ajout d'un utilisateur à la liste. Cliquer sur le bouton fera apparaitre une dialogue contenant une liste de tous les utilisateurs du système, permettant de choisir l'utilisateur à ajouter en cliquant sur son nom.
+5.7.2 en haut des deux listes, un bouton permettra l'ajout d'un utilisateur à la liste. Cliquer sur le bouton fera apparaître un dialogue contenant une liste de tous les utilisateurs du système, permettant de choisir l'utilisateur à ajouter en cliquant sur son nom.
 
-5.7.3 un bouton sur chaque ligne permettra de supprimmer un utilisateur de la liste.
+5.7.3 un bouton sur chaque ligne permettra de supprimer un utilisateur de la liste.
 
 ### 6.0 Historique <a name="historique"></a>
 #### 6.1 Annotations
-L'application doit être en mesure de maintenir un historique de toutes modifications apportés apportées à un fichier d'annotation.
+L'application doit être en mesure de maintenir un historique de toutes modifications apportées apportées à un fichier d'annotation.
 
-6.1.1 Un entrée à l'historique devra comprendre les informations suivantes
+6.1.1 Une entrée à l'historique devra comprendre les informations suivantes
 
 - Date et heure de la modification
 - Identifiant unique de l'annotation
@@ -530,7 +530,7 @@ Exemple
 |-------|-------|-------|-------|
 |2018-10-08 19:24:24|bc32hk|slaroche|modified|
 
-6.1.2 À chaque fois qu'une annotation est ajouté, supprimé ou modifié, une nouvelle entrée doit être créé dans l'historique.
+6.1.2 À chaque fois qu'une annotation est ajoutée, supprimée ou modifiée, une nouvelle entrée doit être créée dans l'historique.
 
 6.1.3 L'historique devra être sauvegardé dans la base de données.
 
@@ -547,11 +547,11 @@ Cette section des spécifications se concentrera sur l'interface de gestion des 
 
 ###	 7.1. Création de nouvelles pages d'annotation
 
-En haut de l'interface, un champ _Nom du fichier_ permettra de spécifier le nom d'un nouveau page d'annotation et un bouton présent sous le champ permettra de confirmer la création du nouveau fichier.
+En haut de l'interface, un champ _Nom du fichier_ permettra de spécifier le nom d'une nouvelle page d'annotation et un bouton présent sous le champ permettra de confirmer la création du nouveau fichier.
 
 ### 7.2. Sélection d'une page d'annotation
 
-Positionnée sous la section de création, une liste des pages d'annotation existantes sera affichée, où l'annotateur pourra sélectionner une page avant de cliquer un bouton placé sous la liste pour confirmer l'ouverture de la page d'annotation sélectionné.
+Positionnée sous la section de création, une liste des pages d'annotation existantes sera affichée, où l'annotateur pourra sélectionner une page avant de cliquer un bouton placé sous la liste pour confirmer l'ouverture de la page d'annotation sélectionnée.
 
 ### 7.3. Sauvegarde des pages d'annotation
 
@@ -598,7 +598,7 @@ Une fois qu’un dossier a été créé, l’administrateur du projet peut fourn
 
 <mark>Lecture</mark>  
 
->Afficher des pages, des documents et des dossiers de documents existantes, et télécharger des documents.	
+>Afficher des pages, des documents et des dossiers de documents existants, et télécharger des documents.	
 
 <mark>Lecture seule</mark> 
 
@@ -618,7 +618,7 @@ Les niveaux d’autorisation peuvent aussi fonctionner en utilisant des groupes.
 <mark>Annotateur(trice)s (modifier)</mark>  
 >Ce niveau inclut toutes les autorisations Lecture, plus les suivantes :
 - Afficher, ajouter, mettre à jour et supprimer des éléments
-- Ajouter, modifier et supprimer des éléments
+- Ajouter, modifiez et supprimez des éléments
 
 
 <mark>Administrateur(trice)s du projet (Contrôle tota)</mark>  
@@ -706,7 +706,7 @@ Les niveaux d’autorisation peuvent aussi fonctionner en utilisant des groupes.
 * Traitement des situations où deux annotateurs ne sont pas en accord (e.g. niveau de certitude).
 * Implémenter un système qui donne la possibilité d’insert une image et de l'annoter soit dans un corpus seul ou dans le même corpus.
 * Implémente un ensemble complet de fonctions de recherche d’un mot ou d’une phrase dans tous les corpus ou dans un seul. 
-* Implémenter un système qui donne plus d’information sur l’annotation. Des informations supplémentaires rechercher dans le net.
+* Implémenter un système qui donne plus d’information sur l’annotation. Des informations supplémentaires recherchées dans le net.
                                        ![bratinfo](https://preview.ibb.co/hrNMR9/brat.jpg)
               
            Popup montrant des informations supplémentaires de Wikipedia pour une annotation 
