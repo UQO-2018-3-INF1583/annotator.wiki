@@ -1,9 +1,9 @@
 # Historique des modifications
-|Date|Version|Description|Auteurs|
-|-------|-------|-------|-------|
-2017-12-21|1.0|Création du document|Étudiants du cours INF1583 Aut 2017 à l'Université du Québec en Outaouais|
-2018-09-18|2.0|Modification de l'intégration de brat|Étudiants de l'équipe #1 du cours INF1583 Aut 2018 à l'UQO|
-2018-10-10|2.1|L'ajout de la gestion de l'ensemble des données de collection|Étudiants de l'équipe #2 du cours INF1583 Aut 2018 à l'UQO|
+| Date       | Version | Description                                                   | Auteurs                                                                   |
+| ---------- | ------- | ------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| 2017-12-21 | 1.0     | Création du document                                          | Étudiants du cours INF1583 Aut 2017 à l'Université du Québec en Outaouais |
+| 2018-09-18 | 2.0     | Modification de l'intégration de brat                         | Étudiants de l'équipe #1 du cours INF1583 Aut 2018 à l'UQO                |
+| 2018-10-10 | 2.1     | L'ajout de la gestion de l'ensemble des données de collection | Étudiants de l'équipe #2 du cours INF1583 Aut 2018 à l'UQO                |
 
 # Table des matières
 
@@ -20,12 +20,61 @@
         <li><a href="#system">Administrateur du système</a></li>
     </ol>
     <li><a href="#interfaces">Interfaces</a></li>
+    <ol>
+        <li><a href="#Authentification">Authentification des utilisateurs</a></li>
+        <li><a href="#SelecProjet">Sélection du projet</a></li>
+        <li><a href="#Adminduprojet">Administration de projet</a></li>
+        <li><a href="#Manipulationdeprojet">Manipulation de projets</a></li>
+        <li><a href="#gestiondesannotations">Gestion des annotations</a></li>
+        <ol>
+        <li><a href="#gestionderel">Gestion de relation entre des annotations</a></li>
+        </ol>
+        <li><a href="#admindusystem">Administration du système</a></li>
+        <li><a href="#selecdunepage">Sélection d'une page d'annotation</a></li>
+    </ol>
     <li><a href="#brat">Brat</a></li>
+        <ol>
+        <li><a href="#actions">Actions</a></li>
+        <ol>
+        <li><a href="#ajouteruneannotation">Ajouter une annotation</a></li>
+        <li><a href="#modifieruneannotation">Modifier une annotation</a></li>
+        <li><a href="#supprimeruneannotation">Supprimer une annotation</a></li>
+        </ol>
+        <li><a href="#donnee"s>Donnees</a></li>
+        </ol>
     <li><a href="#gestiondeprojets">Gestion de projet</a></li>
+        <ol>
+        <li><a href="#donnesdebaseduprojet">Données de base du projet</a></li>
+        <li><a href="#corpus">Corpus</a></li>
+        <li><a href="#categories">Catégories</a></li>
+        <li><a href="#attributs">Attributs</a></li>
+        <li><a href="#relaltions">Relations</a></li>
+        </ol>
     <li><a href="#historique">Historique</a></li>
+        <ol>
+        <li><a href="#annotations">Annotations</a></li>
+        <li><a href="#audit">Audit</a></li>
+        </ol>
     <li><a href="#annotationp">Gestion des pages d'annotation</a></li>
+        <ol>
+        <li><a href="#creationdenouvelle">Création de nouvelles pages d'annotation</a></li>
+        <li><a href="#selecdunepage">Sélection d'une nouvelles page d'annotation</a></li>
+        <li><a href="#sauvdunepage">Sauvegarde des pages d'annotation</a></li>
+        </ol>
     <li><a href="#annotateurs">Annotateurs unique ou multiple</a></li>
-    
+    <ol>
+    <li><a href="#annotateurunique">Annotateur Unique</a></li>
+    <li><a href="#selecdunepage">Annotateurs multiples</a></li>
+    <ol>
+    <li><a href="#utilisateurprimaire">Utilisateur primaire</a></li>
+    <li><a href="#utilisaeursecondaire">Utilisateur secondaire</a></li>
+    </ol>
+    </ol>
+    <li><a href="#">Permission</a></li>
+    <ol>
+    <li><a href="#">Les différents niveaux d'autorisations</a></li>
+    <li><a href="#">Les groupes</a></li>
+    </ol>
   </ol>
   
   <li><a href="#glossaire">Glossaire</a></li>
@@ -63,7 +112,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 
 ## 2. Utilisateurs <a name="utilisateurs"></a>
 
-### 2.1. Type
+### 2.1 Type
 
 | | Utilisateurs* | Fonctions |
 | - | - | - |
@@ -76,7 +125,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 
 <p align="center">Table: Rôles des utilisateurs</p>
 
-#### 2.1.1. Lecteur <a name="lecteur"></a>
+#### 2.1.1 Lecteur <a name="lecteur"></a>
 
 Il doit pouvoir...
 
@@ -84,7 +133,7 @@ Il doit pouvoir...
 
 * Télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
-#### 2.1.2. Annotateur <a name="annotateur"></a>
+#### 2.1.2 Annotateur <a name="annotateur"></a>
 
 Il doit pouvoir...
 
@@ -116,7 +165,7 @@ Il doit pouvoir...
 
 * Contacter son administrateur de projet ou les autres annotateurs au besoin.
 
-#### 2.1.3. Administrateur de projet <a name="projet"></a>
+#### 2.1.3 Administrateur de projet <a name="projet"></a>
 
 Il doit pouvoir...
 
@@ -134,7 +183,7 @@ Il doit pouvoir...
 
 * Contacter un administrateur de système au besoin.
 
-#### 2.1.4. Administrateur du système <a name="system"></a>
+#### 2.1.4 Administrateur du système <a name="system"></a>
 
 Il doit pouvoir...
 
@@ -146,31 +195,31 @@ Il doit pouvoir...
 
 ## 3. Interfaces <a name="interfaces"></a>
 
-### **3.1.** Authentification des utilisateurs <a name="3.1"></a>
+### **3.1** Authentification des utilisateurs <a name="3.1"></a>
 
 <u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentification par courriel ou grâce aux différents réseaux sociaux. De plus c'est ici qu'un utilisateur peut demander à réinitialiser son mot de passe.
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur aura lorsque sa session est commencée.
 
-### **3.2.** Sélection du projet <a name="3.2"></a>
+### **3.2** Sélection du projet <a name="3.2"></a>
 
 <u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte et de voir les différentes annotations disponibles dans celui-ci.
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera ouvert dans l’interface [**3.4**](#3.4).
 
-### **3.3.** Administration de projet <a name="3.3"></a>
+### **3.3** Administration de projet <a name="3.3"></a>
 
 <u>Interactions</u> : Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.
 
 <u>Relation avec les autres interfaces</u> : Cette interface en affectera plusieurs, mais surtout l’interface [**3.4**](#3.4).
 
- ### **3.4.** Manipulation de projets <a name="3.4"></a>
+ ### **3.4** Manipulation de projets <a name="3.4"></a>
 
 <u>Interactions</u> : Cette interface permet à un utilisateur de visualiser le fichier, sélectionner et de lui appliquer des annotations qui ont été définies.
 
 <u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface [**3.5**](#3.5) et choisie dans d'interface [**3.2**](#3.2).
 
-### **3.5.** Gestion des annotations <a name="3.5"></a>
+### **3.5** Gestion des annotations <a name="3.5"></a>
 
 <u>Interactions</u> : Cette interface permet de modifier les annotations disponibles sur un projet spécifique.
 
@@ -184,13 +233,13 @@ Il doit pouvoir...
 ![Gestion de relation entre annotations](https://i.imgur.com/IyZsE7z.png "Gestion de relation entre annotations")
 
 
-### **3.6.** Administration du système <a name="3.6"></a>
+### **3.6** Administration du système <a name="3.6"></a>
 
 <u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets, certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
 
 <u>Relation avec les autres interfaces</u> : Cette interface interagit avec la plupart des autres interfaces.
 
-### **3.7.** Sélection d'une page d'annotation <a name="3.2"></a>
+### **3.7** Sélection d'une page d'annotation <a name="3.2"></a>
 
 <u>Interactions</u> : Cette interface permet la création d'une nouvelle page d'annotation ou la sélection d'une page déjà existante.
 
@@ -198,7 +247,7 @@ Il doit pouvoir...
 
 ## 4. <mark>Brat <a name="brat"></a></mark>
 
-### 4.1. Actions
+### 4.1 Actions
 
 <i>(?) : Actions facultatives.</i><br />
 <i>(X) : Actions peuvent être fait à répétition.</i>
@@ -328,7 +377,7 @@ Changer la relation.
 1. Double-cliquer sur une annotation.
 2. Appuyer sur "Delete".
 
-#### 4.2. <mark>Donnees</mark>
+### 4.2 <mark>Donnees</mark>
 
 [Reference](http://brat.nlplab.org/embed.html)
 
@@ -492,27 +541,15 @@ Cette section permettra aux administrateurs de déterminer les relations disponi
 
 5.5.4. Les relations dans la liste seront disponibles dans l'interface de Brat comme _relations_ sur les _entity_ correspondants aux catégories associées.
 
-### 5.6 Catégories
-
-Cette section permettra aux administrateurs de déterminer les catégories disponibles pour un projet.
-
-5.6.1. La liste affichera les événements du projet, en affichant la couleur choisie pour la l'événement en arrière-plan de la ligne.
-
-5.6.2. Un bouton en haut de la liste permettra d'ajouter un nouvel événement. Lorsque le bouton est cliqué, un dialogue apparaîtra permettant le choix du nom et de la couleur de l’événement, ainsi que deux menus déroulants permettant le choix des catégories associées.
-
-5.6.3. Un bouton sur chaque ligne permettra la suppression de l'événement.
-
-5.6.4. Les événements dans la liste seront disponibles dans l'interface de Brat comme _events_
-
-### 5.7 Annotateurs et Administrateurs
+### 5.6 Annotateurs et Administrateurs
 
 Cette section permet aux administrateurs de système de déterminer quels utilisateurs remplissent les rôles d'annotateurs et d'administrateurs pour ce projet.
 
-5.7.1 Les listes afficheront les noms d'utilisateurs des annotateurs et Administrateurs respectivement
+5.6.1 Les listes afficheront les noms d'utilisateurs des annotateurs et Administrateurs respectivement
 
-5.7.2 en haut des deux listes, un bouton permettra l'ajout d'un utilisateur à la liste. Cliquer sur le bouton fera apparaître un dialogue contenant une liste de tous les utilisateurs du système, permettant de choisir l'utilisateur à ajouter en cliquant sur son nom.
+5.6.2 en haut des deux listes, un bouton permettra l'ajout d'un utilisateur à la liste. Cliquer sur le bouton fera apparaître un dialogue contenant une liste de tous les utilisateurs du système, permettant de choisir l'utilisateur à ajouter en cliquant sur son nom.
 
-5.7.3 un bouton sur chaque ligne permettra de supprimer un utilisateur de la liste.
+5.6.3 un bouton sur chaque ligne permettra de supprimer un utilisateur de la liste.
 
 ### 6.0 Historique <a name="historique"></a>
 #### 6.1 Annotations
@@ -527,9 +564,9 @@ L'application doit être en mesure de maintenir un historique de toutes modifica
 
 Exemple
 
-|Date et heure|AnnotationID|User|Action|
-|-------|-------|-------|-------|
-|2018-10-08 19:24:24|bc32hk|slaroche|modified|
+| Date et heure       | AnnotationID | User     | Action   |
+| ------------------- | ------------ | -------- | -------- |
+| 2018-10-08 19:24:24 | bc32hk       | slaroche | modified |
 
 6.1.2 À chaque fois qu'une annotation est ajoutée, supprimée ou modifiée, une nouvelle entrée doit être créée dans l'historique.
 
@@ -550,11 +587,11 @@ Cette section des spécifications se concentrera sur l'interface de gestion des 
 
 En haut de l'interface, un champ _Nom du fichier_ permettra de spécifier le nom d'une nouvelle page d'annotation et un bouton présent sous le champ permettra de confirmer la création du nouveau fichier.
 
-### 7.2. Sélection d'une page d'annotation
+### 7.2 Sélection d'une page d'annotation
 
 Positionnée sous la section de création, une liste des pages d'annotation existantes sera affichée, où l'annotateur pourra sélectionner une page avant de cliquer un bouton placé sous la liste pour confirmer l'ouverture de la page d'annotation sélectionnée.
 
-### 7.3. Sauvegarde des pages d'annotation
+### 7.3 Sauvegarde des pages d'annotation
 
 Les annotations ajoutées à un projet par l'annotateur devront être sauvegardées automatiquement dans un fichier séparé du texte annoté. Ce fichier doit être nommé et classé de manière à identifier le projet auquel il est attaché.
 
@@ -690,17 +727,17 @@ Les niveaux d’autorisation peuvent aussi fonctionner en utilisant des groupes.
 
 ## 1. Version des packages npm principaux utilisés par l'application : <a name="packageNpm"></a>
 
-|Nom|Version|
-|------|------|
-|Angular|5.2.9|
-|Angular Material| 5.2.4|
-|ng-bootstrap|1.0.0|
-|AngularFire2|5.0.0-rc.4|
-|Firebase|4.10.1|
-|ngx-file-drop|2.0.5|
-|rxjs|5.5.2|
-|tslint|5.9.1|
-|Typescript|2.4.2 < 2.7|
+| Nom              | Version     |
+| ---------------- | ----------- |
+| Angular          | 5.2.9       |
+| Angular Material | 5.2.4       |
+| ng-bootstrap     | 1.0.0       |
+| AngularFire2     | 5.0.0-rc.4  |
+| Firebase         | 4.10.1      |
+| ngx-file-drop    | 2.0.5       |
+| rxjs             | 5.5.2       |
+| tslint           | 5.9.1       |
+| Typescript       | 2.4.2 < 2.7 |
 
 # V Évolution de l'application <a name="evolution"></a>
 
