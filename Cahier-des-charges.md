@@ -9,6 +9,7 @@
 
 <ol type="I">
   <li><a href="#introduction">Introduction</a></li>
+  <li><a href="#exigences">Spécification des exigences</a></li>  
   <ol>
     <li><a href="#fonctionnement">Fonctionnement général</a></li>
     <li><a href="#utilisateurs">Utilisateurs</a></li>
@@ -26,7 +27,7 @@
     <li><a href="#annotateurs">Annotateurs unique ou multiple</a></li>
     
   </ol>
-  <li><a href="#exigences">Spécification des exigences</a></li>  
+  
   <li><a href="#glossaire">Glossaire</a></li>
   <li><a href="#contraintes">Contraintes d’ordre général</a></li>
     <ol>
