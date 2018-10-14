@@ -21,16 +21,16 @@
     </ol>
     <li><a href="#interfaces">Interfaces</a></li>
     <ol>
-        <li><a href="#3.1">Authentification des utilisateurs</a></li>
-        <li><a href="#3.2">Sélection du projet</a></li>
-        <li><a href="#3.3">Administration de projet</a></li>
-        <li><a href="#3.4">Manipulation de projets</a></li>
-        <li><a href="#3.5">Gestion des annotations</a></li>
+        <li type="1"><a href="#3.1">Authentification des utilisateurs</a></li>
+        <li type="1"><a href="#3.2">Sélection du projet</a></li>
+        <li type="1"><a href="#3.3">Administration de projet</a></li>
+        <li type="1"><a href="#3.4">Manipulation de projets</a></li>
+        <li type="1"><a href="#3.5">Gestion des annotations</a></li>
         <ol>
         <li><a href="#gestionderel">Gestion de relation entre des annotations</a></li>
         </ol>
-        <li><a href="#admindusystem">Administration du système</a></li>
-        <li><a href="#selecdunepage">Sélection d'une page d'annotation</a></li>
+        <li type="1"><a href="#admindusystem">Administration du système</a></li>
+        <li type="1"><a href="#selecdunepage">Sélection d'une page d'annotation</a></li>
     </ol>
     <li><a href="#brat">Brat</a></li>
         <ol>
