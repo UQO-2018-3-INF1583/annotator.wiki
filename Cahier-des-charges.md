@@ -27,7 +27,7 @@
         <li type="1"><a href="#3.4">Manipulation de projets</a></li>
         <li type="1"><a href="#3.5">Gestion des annotations</a></li>
         <ol>
-        <li><a href="#gestionderel">Gestion de relation entre des annotations</a></li>
+        <li type="1"><a href="#gestionderel">Gestion de relation entre des annotations</a></li>
         </ol>
         <li type="1"><a href="#admindusystem">Administration du système</a></li>
         <li type="1"><a href="#selecdunepage">Sélection d'une page d'annotation</a></li>
@@ -36,9 +36,9 @@
         <ol>
         <li type="1"><a href="#actions">Actions</a></li>
         <ol>
-        <li><a href="#ajouteruneannotation">Ajouter une annotation</a></li>
-        <li><a href="#modifieruneannotation">Modifier une annotation</a></li>
-        <li><a href="#supprimeruneannotation">Supprimer une annotation</a></li>
+        <li type="1"><a href="#ajouteruneannotation">Ajouter une annotation</a></li>
+        <li type="1"><a href="#modifieruneannotation">Modifier une annotation</a></li>
+        <li type="1"><a href="#supprimeruneannotation">Supprimer une annotation</a></li>
         </ol>
         <li type="1"><a href="#donnees"s>Donnees</a></li>
         </ol>
@@ -67,8 +67,8 @@
     <li type="1"><a href="#annotateurunique">Annotateur Unique</a></li>
     <li type="1"><a href="#annotateurmul">Annotateurs multiples</a></li>
     <ol>
-    <li><a href="#utilisateurprimaire">Utilisateur primaire</a></li>
-    <li><a href="#utilisateursecondaire">Utilisateur secondaire</a></li>
+    <li type="1"><a href="#utilisateurprimaire">Utilisateur primaire</a></li>
+    <li type="1"><a href="#utilisateursecondaire">Utilisateur secondaire</a></li>
     </ol>
     </ol>
     <li><a href="#permiss">Permission</a></li>
