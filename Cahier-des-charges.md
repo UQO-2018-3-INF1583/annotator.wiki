@@ -34,38 +34,38 @@
     </ol>
     <li><a href="#brat">Brat</a></li>
         <ol>
-        <li><a href="#actions">Actions</a></li>
+        <li type="1"><a href="#actions">Actions</a></li>
         <ol>
         <li><a href="#ajouteruneannotation">Ajouter une annotation</a></li>
         <li><a href="#modifieruneannotation">Modifier une annotation</a></li>
         <li><a href="#supprimeruneannotation">Supprimer une annotation</a></li>
         </ol>
-        <li><a href="#donnees"s>Donnees</a></li>
+        <li type="1"><a href="#donnees"s>Donnees</a></li>
         </ol>
     <li><a href="#gestiondeprojets">Gestion de projet</a></li>
         <ol>
-        <li><a href="#5.1">Données de base du projet</a></li>
-        <li><a href="#5.2">Corpus</a></li>
-        <li><a href="#5.3">Catégories</a></li>
-        <li><a href="#5.4">Attributs</a></li>
-        <li><a href="#5.5">Relations</a></li>
-        <li><a href="#5.6">Annotateurs et Administrateur</a></li>
+        <li type="1"><a href="#5.1">Données de base du projet</a></li>
+        <li type="1"><a href="#5.2">Corpus</a></li>
+        <li type="1"><a href="#5.3">Catégories</a></li>
+        <li type="1"><a href="#5.4">Attributs</a></li>
+        <li type="1"><a href="#5.5">Relations</a></li>
+        <li type="1"><a href="#5.6">Annotateurs et Administrateur</a></li>
         </ol>
     <li><a href="#historique">Historique</a></li>
         <ol>
-        <li><a href="#annotations">Annotations</a></li>
-        <li><a href="#audit">Audit</a></li>
+        <li type="1"><a href="#annotations">Annotations</a></li>
+        <li type="1"><a href="#audit">Audit</a></li>
         </ol>
     <li><a href="#annotationp">Gestion des pages d'annotation</a></li>
         <ol>
-        <li><a href="#creationdenouvelle">Création de nouvelles pages d'annotation</a></li>
-        <li><a href="#selecdunepage">Sélection d'une nouvelles page d'annotation</a></li>
-        <li><a href="#sauvdunepage">Sauvegarde des pages d'annotation</a></li>
+        <li type="1"><a href="#creationdenouvelle">Création de nouvelles pages d'annotation</a></li>
+        <li type="1"><a href="#selecdunepage">Sélection d'une nouvelles page d'annotation</a></li>
+        <li type="1"><a href="#sauvdunepage">Sauvegarde des pages d'annotation</a></li>
         </ol>
     <li><a href="#annotateurs">Annotateurs unique ou multiple</a></li>
     <ol>
-    <li><a href="#annotateurunique">Annotateur Unique</a></li>
-    <li><a href="#annotateurmul">Annotateurs multiples</a></li>
+    <li type="1"><a href="#annotateurunique">Annotateur Unique</a></li>
+    <li type="1"><a href="#annotateurmul">Annotateurs multiples</a></li>
     <ol>
     <li><a href="#utilisateurprimaire">Utilisateur primaire</a></li>
     <li><a href="#utilisateursecondaire">Utilisateur secondaire</a></li>
@@ -73,8 +73,8 @@
     </ol>
     <li><a href="#permiss">Permission</a></li>
     <ol>
-    <li><a href="diffniveau">Les différents niveaux d'autorisations</a></li>
-    <li><a href="lesgroupes">Les groupes</a></li>
+    <li type="1"><a href="#diffniveau">Les différents niveaux d'autorisations</a></li>
+    <li type="1"><a href="#lesgroupes">Les groupes</a></li>
     </ol>
   </ol>
   
