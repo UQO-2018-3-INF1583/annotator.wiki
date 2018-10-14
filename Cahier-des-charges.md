@@ -618,7 +618,7 @@ Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxi�
 - L'utilisateur ne pourra pas modifier le document tant que l'utilisateur primaire ne l'archive pas.
 - L'utilisateur se verra donner l'option d'ouvrir le document en mode read-only.
 
-## 9. Permission <a name="permission"></a>
+## 9. Permission <a name="permission">
 
 Une fois qu’un dossier a été créé, l’administrateur du projet peut fournir ou restreindre l’accès des utilisateurs ou à son contenu. Par exemple, celui-ci peut fournir l’accès au site aux seuls membres de son équipe, ou à tout le monde (qui est par défaut), mais en restreindre la modification pour certains. Pour utiliser les autorisations, la méthode la plus simple consiste à utiliser les groupes et niveaux d’autorisations par défaut, qui couvrent les scénarios les plus fréquents. Si l’administrateur du projet le souhaite, il peut définir des autorisations affinées en plus des niveaux par défaut.
 
