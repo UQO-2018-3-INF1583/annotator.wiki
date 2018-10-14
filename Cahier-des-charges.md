@@ -13,11 +13,11 @@
   <ol>
     <li><a href="#fonctionnement">Fonctionnement général</a></li>
     <li><a href="#utilisateurs">Utilisateurs</a></li>
-    <ol type="1">
-        <li><a href="#lecteur">Lecteur</a></li>
-        <li><a href="#annotateur">Annotateur</a></li>
-        <li><a href="#projet">Administrateur du projet</a></li>
-        <li><a href="#system">Administrateur du système</a></li>
+    <ol>
+        <li type="1"><a href="#lecteur">Lecteur</a></li>
+        <li type="1"><a href="#annotateur">Annotateur</a></li>
+        <li type="1"><a href="#projet">Administrateur du projet</a></li>
+        <li type="1"><a href="#system">Administrateur du système</a></li>
     </ol>
     <li><a href="#interfaces">Interfaces</a></li>
     <ol>
