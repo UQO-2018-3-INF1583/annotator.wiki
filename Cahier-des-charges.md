@@ -71,7 +71,7 @@
     <li><a href="#utilisateursecondaire">Utilisateur secondaire</a></li>
     </ol>
     </ol>
-    <li><a href="permiss">Permission</a></li>
+    <li><a href="#permiss">Permission</a></li>
     <ol>
     <li><a href="diffniveau">Les différents niveaux d'autorisations</a></li>
     <li><a href="lesgroupes">Les groupes</a></li>
