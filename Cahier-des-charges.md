@@ -21,11 +21,11 @@
     </ol>
     <li><a href="#interfaces">Interfaces</a></li>
     <ol>
-        <li><a href="#Authentification">Authentification des utilisateurs</a></li>
-        <li><a href="#SelecProjet">Sélection du projet</a></li>
-        <li><a href="#Adminduprojet">Administration de projet</a></li>
-        <li><a href="#Manipulationdeprojet">Manipulation de projets</a></li>
-        <li><a href="#gestiondesannotations">Gestion des annotations</a></li>
+        <li><a href="#3.1">Authentification des utilisateurs</a></li>
+        <li><a href="#3.2">Sélection du projet</a></li>
+        <li><a href="#3.3">Administration de projet</a></li>
+        <li><a href="#3.4">Manipulation de projets</a></li>
+        <li><a href="#3.5">Gestion des annotations</a></li>
         <ol>
         <li><a href="#gestionderel">Gestion de relation entre des annotations</a></li>
         </ol>
@@ -40,15 +40,16 @@
         <li><a href="#modifieruneannotation">Modifier une annotation</a></li>
         <li><a href="#supprimeruneannotation">Supprimer une annotation</a></li>
         </ol>
-        <li><a href="#donnee"s>Donnees</a></li>
+        <li><a href="#donnees"s>Donnees</a></li>
         </ol>
     <li><a href="#gestiondeprojets">Gestion de projet</a></li>
         <ol>
-        <li><a href="#donnesdebaseduprojet">Données de base du projet</a></li>
-        <li><a href="#corpus">Corpus</a></li>
-        <li><a href="#categories">Catégories</a></li>
-        <li><a href="#attributs">Attributs</a></li>
-        <li><a href="#relaltions">Relations</a></li>
+        <li><a href="#5.1">Données de base du projet</a></li>
+        <li><a href="#5.2">Corpus</a></li>
+        <li><a href="#5.3">Catégories</a></li>
+        <li><a href="#5.4">Attributs</a></li>
+        <li><a href="#5.5">Relations</a></li>
+        <li><a href="#5.6">Annotateurs et Administrateur</a></li>
         </ol>
     <li><a href="#historique">Historique</a></li>
         <ol>
@@ -64,16 +65,16 @@
     <li><a href="#annotateurs">Annotateurs unique ou multiple</a></li>
     <ol>
     <li><a href="#annotateurunique">Annotateur Unique</a></li>
-    <li><a href="#selecdunepage">Annotateurs multiples</a></li>
+    <li><a href="#annotateurmul">Annotateurs multiples</a></li>
     <ol>
     <li><a href="#utilisateurprimaire">Utilisateur primaire</a></li>
-    <li><a href="#utilisaeursecondaire">Utilisateur secondaire</a></li>
+    <li><a href="#utilisateursecondaire">Utilisateur secondaire</a></li>
     </ol>
     </ol>
-    <li><a href="#">Permission</a></li>
+    <li><a href="permission">Permission</a></li>
     <ol>
-    <li><a href="#">Les différents niveaux d'autorisations</a></li>
-    <li><a href="#">Les groupes</a></li>
+    <li><a href="diffniveau">Les différents niveaux d'autorisations</a></li>
+    <li><a href="lesgroupes">Les groupes</a></li>
     </ol>
   </ol>
   
@@ -225,7 +226,7 @@ Il doit pouvoir...
 
 <u>Relation avec les autres interfaces</u> : Cette interface interagit avec l'interface [**3.4**](#3.4) en y ajoutant des annotations.
 
-#### **3.5.1** Gestion de relation entre des annotations
+#### **3.5.1** Gestion de relation entre des annotations <a name="gestionderel"></a>
 <u>Relation entre deux entités</u>
 1.	La relation peut se faire de l’entité A vers l’entité B et vice et versa.
 2.	On doit choisir un et un seul type de relation pour chaque direction A --> B ou B-->A par exemple, non pas le même type dans la liste de type de relation
@@ -233,28 +234,28 @@ Il doit pouvoir...
 ![Gestion de relation entre annotations](https://i.imgur.com/IyZsE7z.png "Gestion de relation entre annotations")
 
 
-### **3.6** Administration du système <a name="3.6"></a>
+### **3.6** Administration du système <a name="adminsusystem"></a>
 
 <u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets, certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
 
 <u>Relation avec les autres interfaces</u> : Cette interface interagit avec la plupart des autres interfaces.
 
-### **3.7** Sélection d'une page d'annotation <a name="3.2"></a>
+### **3.7** Sélection d'une page d'annotation <a name="selecdunepage"></a>
 
 <u>Interactions</u> : Cette interface permet la création d'une nouvelle page d'annotation ou la sélection d'une page déjà existante.
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera sauvegardé dans l’interface [**3.4**](#3.4).
 
-## 4. <mark>Brat <a name="brat"></a></mark>
+## 4. <mark>Brat <a name="brat"></a></mark></a>
 
-### 4.1 Actions
+### 4.1 Actions <a name="actions"></a>
 
 <i>(?) : Actions facultatives.</i><br />
 <i>(X) : Actions peuvent être fait à répétition.</i>
 
 <i>*Une action peut toujours être annulée avant la sauvegarde avec le bouton "Cancel"</i>
 
-#### 4.1.1 Ajouter une annotation
+#### 4.1.1 Ajouter une annotation <a name="ajouteruneannotation"></a>
 
 ##### <mark>Entité</mark>
 
@@ -290,7 +291,7 @@ Il doit pouvoir...
 ![Ajouter une relation](https://i.imgur.com/wzupzIS.png "Ajouter une relation")
 <p>Image: Ajouter une relation</p>
 
-#### 4.1.2 Modifier une annotation
+#### 4.1.2 Modifier une annotation <a name="modisieruneannotation"></a>
 
 ##### <mark>Entité</mark>
 
@@ -372,12 +373,12 @@ Changer la relation.
 ![Modifier une relation](https://i.imgur.com/DRfIfNx.png "Modifier une relation")
 <p>Image: Modifier une relation</p>
 
-#### 4.1.3 Supprimer une annotation
+#### 4.1.3 Supprimer une annotation <a name="supprimeruneannotation"></a>
 
 1. Double-cliquer sur une annotation.
 2. Appuyer sur "Delete".
 
-### 4.2 <mark>Donnees</mark>
+### 4.2 <mark>Donnees<a name="donnees"></a></mark>
 
 [Reference](http://brat.nlplab.org/embed.html)
 
@@ -491,11 +492,11 @@ Cette section des spécifications se concentrera sur l'interface de gestion de p
 ![Mockup de l'interface de gestion de projet](https://i.imgur.com/DPqkhYU.png "Mockup de l'interface de gestion de projet")
 <p>Mockup de l'interface de gestion de projet.</p>
 
-### 5.1 Données de base du projet
+### 5.1 Données de base du projet <a name="5.1"></a>
 
 Au haut de l'interface deux champs, _Projet_ et _Description_ permettrons respectivement de spécifier le nom du projet et sa description.
 
-### 5.2 Corpus
+### 5.2 Corpus <a name="5.2"></a>
 
 Cette section permettrons à l'administrateur de projet d'ajouter de nouveaux fichiers ainsi qu'aux annotateurs de modifier ces derniers.
 
@@ -505,7 +506,7 @@ Cette section permettrons à l'administrateur de projet d'ajouter de nouveaux fi
 
 5.2.3. Si un annotateur clique sur le nom d'un des fichiers, il sera redirigé vers la page d'annotation de ce document.
 
-### 5.3 Catégories
+### 5.3 Catégories <a name="5.3"></a>
 
 Cette section permettra aux administrateurs de déterminer les catégories disponibles pour un projet.
 
@@ -517,7 +518,7 @@ Cette section permettra aux administrateurs de déterminer les catégories dispo
 
 5.3.4. Les catégories dans la liste seront disponibles dans l'interface de Brat comme _entity_
 
-### 5.4 Attributs
+### 5.4 Attributs <a name="5.4"></a>
 
 Cette section permettra aux administrateurs de déterminer les attributs disponibles pour un projet.
 
@@ -529,7 +530,7 @@ Cette section permettra aux administrateurs de déterminer les attributs disponi
 
 5.4.4. Les attributs dans la liste seront disponibles dans l'interface de Brat comme _attributs_ sur l'_entity_ correspondant à la catégorie associée.
 
-### 5.5 Relations
+### 5.5 Relations <a name="5.5"></a>
 
 Cette section permettra aux administrateurs de déterminer les relations disponibles pour un projet.
 
@@ -541,7 +542,7 @@ Cette section permettra aux administrateurs de déterminer les relations disponi
 
 5.5.4. Les relations dans la liste seront disponibles dans l'interface de Brat comme _relations_ sur les _entity_ correspondants aux catégories associées.
 
-### 5.6 Annotateurs et Administrateurs
+### 5.6 Annotateurs et Administrateurs <a name="5.6"></a>
 
 Cette section permet aux administrateurs de système de déterminer quels utilisateurs remplissent les rôles d'annotateurs et d'administrateurs pour ce projet.
 
@@ -552,7 +553,7 @@ Cette section permet aux administrateurs de système de déterminer quels utilis
 5.6.3 un bouton sur chaque ligne permettra de supprimer un utilisateur de la liste.
 
 ### 6.0 Historique <a name="historique"></a>
-#### 6.1 Annotations
+#### 6.1 Annotations <a name="annotarions"></a>
 L'application doit être en mesure de maintenir un historique de toutes modifications apportées apportées à un fichier d'annotation.
 
 6.1.1 Une entrée à l'historique devra comprendre les informations suivantes
@@ -574,7 +575,7 @@ Exemple
 
 6.1.4 L'historique ne peut pas être modifié par aucun utilisateur.
 
-#### 6.2 Audit
+#### 6.2 Audit <a name="audit"></a>
 6.2.1 Grâce à une option, l'interface peut afficher à côté de chaque annotation dans le texte le nom de l'utilisateur l'ayant créé.
 
 6.2.2 L'application permet de consulter l'historique complet des annotations pour un texte dans un format détaillé. Peut être affiché dans la même page que le texte.
@@ -583,15 +584,15 @@ Exemple
 
 Cette section des spécifications se concentrera sur l'interface de gestion des pages d'annotation, où les annotateurs auront la possibilité de créer ou de sélectionner une page d'annotation. L'annotateur sera alors dirigé vers le projet à annoter.
 
-###	 7.1. Création de nouvelles pages d'annotation
+###	 7.1. Création de nouvelles pages d'annotation <a name="creationdenouvelle"></a>
 
 En haut de l'interface, un champ _Nom du fichier_ permettra de spécifier le nom d'une nouvelle page d'annotation et un bouton présent sous le champ permettra de confirmer la création du nouveau fichier.
 
-### 7.2 Sélection d'une page d'annotation
+### 7.2 Sélection d'une page d'annotation <a name="selecdunepage"></a>
 
 Positionnée sous la section de création, une liste des pages d'annotation existantes sera affichée, où l'annotateur pourra sélectionner une page avant de cliquer un bouton placé sous la liste pour confirmer l'ouverture de la page d'annotation sélectionnée.
 
-### 7.3 Sauvegarde des pages d'annotation
+### 7.3 Sauvegarde des pages d'annotation <a name="sauvdunepage"></a>
 
 Les annotations ajoutées à un projet par l'annotateur devront être sauvegardées automatiquement dans un fichier séparé du texte annoté. Ce fichier doit être nommé et classé de manière à identifier le projet auquel il est attaché.
 
@@ -599,29 +600,29 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 
 L'application doit être en mesure de gérer les différents cas lorsqu'un ou plusieurs annotateurs décident de travailler sur le même texte. 
 
-### 8.1 Annotateur unique 
+### 8.1 Annotateur unique <a name="annotateurunique"></a>
 
 Lorsqu'un annotateur sélectionne un texte spécifique, ce dernier est désormais en contrôle (check out) du document et lui seul peut ajouter des annotations. Lorsque l'annotateur quitte le document, celui-ci est archivé (check in) et de nouveau disponible pour tous les autres utilisateurs.
 
-### 8.2 Annotateurs multiples 
+### 8.2 Annotateurs multiples  <a name="annotateurmul"></a>
 
 Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxième utilisateur désire ajouter des annotations sur le même document, l'application doit agir d'une certaine façon. L'utilisateur primaire, ayant pris contrôle du document en premier et l'utilisateur secondaire, ayant demandé accès au document, auront tous les deux une vue différente.
 
-#### 8.2.1 Utilisateur primaire
+#### 8.2.1 Utilisateur primaire <a name="utilisateurprimaire"></a>
 
 - L'utilisateur ayant pris contrôle du document en premier restera en contrôle.
 - Une notification apparaîtra pour lui mentionner qu'un autre utilisateur désire modifier le document.
 
-#### 8.2.2 Utilisateur secondaire
+#### 8.2.2 Utilisateur secondaire <a name="utilisateursecondaire"></a>
 
 - L'utilisateur ne pourra pas modifier le document tant que l'utilisateur primaire ne l'archive pas.
 - L'utilisateur se verra donner l'option d'ouvrir le document en mode read-only.
 
-## 9. Permission
+## 9. Permission <a name="permission"></a>
 
 Une fois qu’un dossier a été créé, l’administrateur du projet peut fournir ou restreindre l’accès des utilisateurs ou à son contenu. Par exemple, celui-ci peut fournir l’accès au site aux seuls membres de son équipe, ou à tout le monde (qui est par défaut), mais en restreindre la modification pour certains. Pour utiliser les autorisations, la méthode la plus simple consiste à utiliser les groupes et niveaux d’autorisations par défaut, qui couvrent les scénarios les plus fréquents. Si l’administrateur du projet le souhaite, il peut définir des autorisations affinées en plus des niveaux par défaut.
 
-### 9.1 Les différents niveaux d'autorisations
+### 9.1 Les différents niveaux d'autorisations <a name="diffniveau"></a>
 
 <mark>Contrôle total</mark>  
 
@@ -642,7 +643,7 @@ Une fois qu’un dossier a été créé, l’administrateur du projet peut fourn
 
 >Afficher des pages, des éléments et des documents. Mais il ne peut pas être téléchargé. 
 
-### 9.2 Les groupes
+### 9.2 Les groupes <a name="lesgroupes"></a>
 
 Les niveaux d’autorisation peuvent aussi fonctionner en utilisant des groupes. Un groupe est un ensemble d’utilisateurs qui disposent tous du même niveau d’autorisation. Les différents groupes sont:
 
