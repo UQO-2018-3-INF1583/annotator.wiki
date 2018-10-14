@@ -9,25 +9,24 @@
 
 <ol type="I">
   <li><a href="#introduction">Introduction</a></li>
-  <li><a href="#exigences">Spécification des exigences</a></li>  
-  <ul>
-    <li><a href="#fonctionnement">II-1 Fonctionnement général</a></li>
-    <li><a href="#utilisateurs">II-2 Utilisateurs</a></li>
-    <ul>
+  <ol>
+    <li><a href="#fonctionnement">Fonctionnement général</a></li>
+    <li><a href="#utilisateurs">Utilisateurs</a></li>
+    <ol>
         <li><a href="#lecteur">Lecteur</a></li>
         <li><a href="#annotateur">Annotateur</a></li>
         <li><a href="#projet">Administrateur du projet</a></li>
         <li><a href="#system">Administrateur du système</a></li>
-    </ul>
-    <li><a href="#interfaces">II-3 Interfaces</a></li>
-    <li><a href="#brat">II-4 Brat</a></li>
-    <li><a href="#gestiondeprojets">II-5 Gestion de projet</a></li>
-    <li><a href="#historique">II-6 Historique</a></li>
-    <li><a href="#annotationp">II-7 Gestion des pages d'annotation</a></li>
-    <li><a href="#annotateurs">II-8 Annotateurs unique ou multiple</a></li>
+    </ol>
+    <li><a href="#interfaces">Interfaces</a></li>
+    <li><a href="#brat">Brat</a></li>
+    <li><a href="#gestiondeprojets">Gestion de projet</a></li>
+    <li><a href="#historique">Historique</a></li>
+    <li><a href="#annotationp">Gestion des pages d'annotation</a></li>
+    <li><a href="#annotateurs">Annotateurs unique ou multiple</a></li>
     
-  </ul>
-  
+  </ol>
+  <li><a href="#exigences">Spécification des exigences</a></li>  
   <li><a href="#glossaire">Glossaire</a></li>
   <li><a href="#contraintes">Contraintes d’ordre général</a></li>
     <ol>
