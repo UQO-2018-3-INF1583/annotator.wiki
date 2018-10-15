@@ -584,7 +584,7 @@ Exemple
 
 ## 7. Gestion des pages d'annotation<a name="annotationp"></a>
 
-Cette section des spécifications se concentrera sur l'interface de gestion des pages d'annotation, où les annotateurs auront la possibilité de créer ou de sélectionner une page d'annotation. L'annotateur sera alors dirigé vers le projet à annoter.
+Cette section se concentrera sur l'interface de gestion des pages d'annotation, où les annotateurs auront la possibilité de créer ou de sélectionner une page d'annotation. L'annotateur sera alors dirigé vers le projet à annoter.
 
 ###	 7.1. Création de nouvelles pages d'annotation <a name="creationdenouvelle"></a>
 
@@ -592,7 +592,7 @@ En haut de l'interface, un champ _Nom du fichier_ permettra de spécifier le nom
 
 ### 7.2 Sélection d'une page d'annotation <a name="selecdunepage"></a>
 
-Positionnée sous la section de création, une liste des pages d'annotation existantes sera affichée, où l'annotateur pourra sélectionner une page avant de cliquer un bouton placé sous la liste pour confirmer l'ouverture de la page d'annotation sélectionnée.
+Positionnée sous la section de création, une liste des pages d'annotation existantes sera affichée, où l'annotateur pourra sélectionner une page, avant de cliquer sur un bouton placé sous la liste, pour confirmer l'ouverture de la page d'annotation sélectionnée.
 
 ### 7.3 Sauvegarde des pages d'annotation <a name="sauvdunepage"></a>
 
@@ -600,29 +600,29 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 
 ## 8. Annotateurs unique ou multiple <a name="annotateurs">
 
-L'application doit être en mesure de gérer les différents cas lorsqu'un ou plusieurs annotateurs décident de travailler sur le même texte. 
+L'application doit être en mesure de gérer les cas où un ou plusieurs annotateurs décident de travailler sur le même texte. 
 
 ### 8.1 Annotateur unique <a name="annotateurunique"></a>
 
-Lorsqu'un annotateur sélectionne un texte spécifique, ce dernier est désormais en contrôle (check out) du document et lui seul peut ajouter des annotations. Lorsque l'annotateur quitte le document, celui-ci est archivé (check in) et de nouveau disponible pour tous les autres utilisateurs.
+Lorsqu'un annotateur sélectionne un texte spécifique, ce dernier est désormais en contrôle (check-out) du document et lui seul peut ajouter des annotations. Lorsque l'annotateur quitte le document, celui-ci est archivé (check-in) et de nouveau disponible pour tous les autres utilisateurs.
 
 ### 8.2 Annotateurs multiples  <a name="annotateurmul"></a>
 
-Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxième utilisateur désire ajouter des annotations sur le même document, l'application doit agir d'une certaine façon. L'utilisateur primaire, ayant pris contrôle du document en premier et l'utilisateur secondaire, ayant demandé accès au document, auront tous les deux une vue différente.
+Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxième utilisateur désire ajouter des annotations sur le même document, l'application doit agir d'une certaine façon. Lorsqu'un premier utilisateur prend le contrôle d'un document et que le deuxième y demande l'accès, tous les deux auront une vue différente.
 
 #### 8.2.1 Utilisateur primaire <a name="utilisateurprimaire"></a>
 
-- L'utilisateur ayant pris contrôle du document en premier restera en contrôle.
+- L'utilisateur ayant pris le contrôle du document en premier le gardera.
 - Une notification apparaîtra pour lui mentionner qu'un autre utilisateur désire modifier le document.
 
 #### 8.2.2 Utilisateur secondaire <a name="utilisateursecondaire"></a>
 
 - L'utilisateur ne pourra pas modifier le document tant que l'utilisateur primaire ne l'archive pas.
-- L'utilisateur se verra donner l'option d'ouvrir le document en mode read-only.
+- L'utilisateur se verra donner l'option d'ouvrir le document en mode lecture seule (read-only).
 
 ## 9. Permission <a name="permiss">
 
-Une fois qu’un dossier a été créé, l’administrateur du projet peut fournir ou restreindre l’accès des utilisateurs ou à son contenu. Par exemple, celui-ci peut fournir l’accès au site aux seuls membres de son équipe, ou à tout le monde (qui est par défaut), mais en restreindre la modification pour certains. Pour utiliser les autorisations, la méthode la plus simple consiste à utiliser les groupes et niveaux d’autorisations par défaut, qui couvrent les scénarios les plus fréquents. Si l’administrateur du projet le souhaite, il peut définir des autorisations affinées en plus des niveaux par défaut.
+Une fois qu’un dossier sera créé, l’administrateur du projet pourrait fournir ou restreindre l’accès aux utilisateurs à son contenu. Par exemple, celui-ci peut fournir l’accès au site aux seuls membres de son équipe, à tout le monde (par défaut) ou le restreindre à certains. Pour utiliser les autorisations, la méthode la plus simple consiste à utiliser les groupes et niveaux d’autorisations par défaut, qui couvrent les scénarios les plus fréquents. Si l’administrateur du projet le souhaite, il peut définir des autorisations affinées en plus des niveaux par défaut.
 
 ### 9.1 Les différents niveaux d'autorisations <a name="diffniveau"></a>
 
@@ -635,31 +635,34 @@ Une fois qu’un dossier a été créé, l’administrateur du projet peut fourn
 
 <mark>Accès limité</mark>  
 
->Permet à un utilisateur ou à un groupe de parcourir une page ou un dossier pour accéder à un document de contenu spécifique lorsqu’il ne dispose pas des autorisations nécessaires pour ouvrir ou modifier d’autres éléments du site ou du dossier.	
+>Permet à un utilisateur ou à un groupe de parcourir une page ou un dossier, pour accéder à un document de contenu spécifique, lorsqu’il ne dispose pas d'autorisations nécessaires pour ouvrir ou modifier d’autres éléments du site ou du dossier.	
 
 <mark>Lecture</mark>  
 
->Afficher des pages, des documents et des dossiers de documents existants, et télécharger des documents.	
+>Afficher des pages, des documents et des dossiers de documents existants et télécharger des documents.	
 
 <mark>Lecture seule</mark> 
 
->Afficher des pages, des éléments et des documents. Mais il ne peut pas être téléchargé. 
+>Afficher des pages, des éléments ou des documents.
+Ces derniers ne peuvent être ni téléchargés ni modifiés. 
 
 ### 9.2 Les groupes <a name="lesgroupes"></a>
 
-Les niveaux d’autorisation peuvent aussi fonctionner en utilisant des groupes. Un groupe est un ensemble d’utilisateurs qui disposent tous du même niveau d’autorisation. Les différents groupes sont:
+Les niveaux d’autorisation peuvent aussi fonctionner en utilisant des groupes.
+Un groupe est un ensemble d’utilisateurs qui disposent tous du même niveau d’autorisation. 
+Les différents groupes sont:
 
 <mark> Visiteurs (lecture)</mark>  
 
 >Ce niveau inclut les autorisations suivantes :
-- Ouvrir
-- Afficher les éléments, les versions, les pages et les pages des applications
-- Parcourir les informations d’utilisateurs
+- Ouvrir.
+- Afficher les éléments, les versions et les pages des applications.
+- Parcourir les informations concernant les utilisateurs.
 
 <mark>Annotateur(trice)s (modifier)</mark>  
 >Ce niveau inclut toutes les autorisations Lecture, plus les suivantes :
-- Afficher, ajouter, mettre à jour et supprimer des éléments
-- Ajouter, modifiez et supprimez des éléments
+- Afficher, ajouter, mettre à jour et supprimer des éléments.
+- Ajouter, modifier et supprimer des éléments.
 
 
 <mark>Administrateur(trice)s du projet (Contrôle tota)</mark>  
