@@ -608,7 +608,7 @@ Lorsqu'un annotateur sélectionne un texte spécifique, ce dernier est désormai
 
 ### 8.2 Annotateurs multiples  <a name="annotateurmul"></a>
 
-Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxième utilisateur désire ajouter des annotations sur le même document, l'application doit agir d'une certaine façon. Lorsqu'un premier utilisateur prend le contrôle d'un document et que le deuxième y demande l'accès, tous les deux auront une vue différente.
+Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxième utilisateur désire ajouter des annotations sur le même document, l'application doit agir d'une certaine façon. Lorsqu'un premier utilisateur prend le contrôle d'un document et qu'un deuxième demande y avoir accès, tous les deux auront une vue différente.
 
 #### 8.2.1 Utilisateur primaire <a name="utilisateurprimaire"></a>
 
