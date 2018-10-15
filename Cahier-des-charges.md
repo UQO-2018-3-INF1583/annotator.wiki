@@ -3,7 +3,7 @@
 | ---------- | ------- | ------------------------------------------------------------- | ------------------------------------------------------------------------- |
 | 2017-12-21 | 1.0     | Création du document                                          | Étudiants du cours INF1583 Aut 2017 à l'Université du Québec en Outaouais |
 | 2018-09-18 | 2.0     | Modification de l'intégration de brat                         | Étudiants de l'équipe #1 du cours INF1583 Aut 2018 à l'UQO                |
-| 2018-10-10 | 2.1     | L'ajout de la gestion de l'ensemble des données de collection | Étudiants de l'équipe #2 du cours INF1583 Aut 2018 à l'UQO                |
+| 2018-10-10 | 2.1     | L'ajout de la gestion de l'ensemble des données de collection | Étudiants de l'équipe #2 du cours INF1583 Aut 2018 à l'UQO |               |
 
 # Table des matières
 
@@ -56,7 +56,7 @@
         <li type="1"><a href="#annotations">Annotations</a></li>
         <li type="1"><a href="#audit">Audit</a></li>
         </ol>
-    <li><a href="#annotationp">Gestion des pages d'annotation</a></li>
+    <li><a href="#Gestiondespages">Gestion des pages d'annotation</a></li>
         <ol>
         <li type="1"><a href="#creationdenouvelle">Création de nouvelles pages d'annotation</a></li>
         <li type="1"><a href="#selecdunepage">Sélection d'une nouvelles page d'annotation</a></li>
@@ -71,7 +71,7 @@
     <li type="1"><a href="#utilisateursecondaire">Utilisateur secondaire</a></li>
     </ol>
     </ol>
-    <li><a href="#permiss">Permission</a></li>
+    <li><a href="#permission">Permission</a></li>
     <ol>
     <li type="1"><a href="#diffniveau">Les différents niveaux d'autorisations</a></li>
     <li type="1"><a href="#lesgroupes">Les groupes</a></li>
@@ -582,7 +582,7 @@ Exemple
 
 6.2.2 L'application permet de consulter l'historique complet des annotations pour un texte dans un format détaillé. Peut être affiché dans la même page que le texte.
 
-## 7. Gestion des pages d'annotation<a name="annotationp"></a>
+## 7. Gestion des pages d'annotation<a name="Gestiondespages"></a>
 
 Cette section se concentrera sur l'interface de gestion des pages d'annotation, où les annotateurs auront la possibilité de créer ou de sélectionner une page d'annotation. L'annotateur sera alors dirigé vers le projet à annoter.
 
@@ -620,7 +620,7 @@ Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxi�
 - L'utilisateur ne pourra pas modifier le document tant que l'utilisateur primaire ne l'archive pas.
 - L'utilisateur se verra donner l'option d'ouvrir le document en mode lecture seule (read-only).
 
-## 9. Permission <a name="permiss">
+## 9. Permission <a name="permission">
 
 Une fois qu’un dossier sera créé, l’administrateur du projet pourrait fournir ou restreindre l’accès aux utilisateurs à son contenu. Par exemple, celui-ci peut fournir l’accès au site aux seuls membres de son équipe, à tout le monde (par défaut) ou le restreindre à certains. Pour utiliser les autorisations, la méthode la plus simple consiste à utiliser les groupes et niveaux d’autorisations par défaut, qui couvrent les scénarios les plus fréquents. Si l’administrateur du projet le souhaite, il peut définir des autorisations affinées en plus des niveaux par défaut.
 
