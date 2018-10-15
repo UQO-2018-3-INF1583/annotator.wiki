@@ -665,7 +665,7 @@ Les différents groupes sont:
 - Ajouter, modifier et supprimer des éléments.
 
 
-<mark>Administrateur(trice)s du projet (Contrôle tota)</mark>  
+<mark>Administrateur(trice)s du projet (Contrôle total)</mark>  
 
 >Ce niveau inclut toutes les autorisations.
 
