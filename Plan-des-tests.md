@@ -1012,7 +1012,7 @@ L'utilisateur à ajouter a déjà un compte.
 </tr>
 </table>
 
-##### Scénario de test
+##### Scénarios de test
 
 <table>
 <tr>
