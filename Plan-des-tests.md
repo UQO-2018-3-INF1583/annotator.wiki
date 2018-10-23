@@ -38,7 +38,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |5|Non|L’utilisateur 1 sélectionne un document à annoter|||
 |6|Oui|L’utilisateur 2 sélectionne le même  document que l'utilisateur 1||L'application signale que le document est déjà utilisé.|
 
-### Test 1.4.a Accès aux statistiques sur les documents annotés.
+### Test 1.4.a Accès aux statistiques sur les documents annotés
 
 **Objectif** : Vérifier l'accès aux statistiques sur les documents annotés.  
 **Références**: 1.4  
@@ -260,7 +260,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 **Critère de succès**: Connexion établie  
 **Considérations particulières**: Ne pas utiliser de vrais utilisateurs.
 
-### Scénario de test 6.1.1.a
+##### Scénario de test 6.1.1.a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
@@ -276,7 +276,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 **Critère de succès**: Connexion refusée.  
 **Considérations particulières**: Ne pas utiliser de vrais utilisateurs.
 
-#### Scénarios de test 6.1.1.b
+##### Scénarios de test 6.1.1.b
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
@@ -291,7 +291,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 **Critère de succès**: L’utilisateur a reçu le courriel contenant le lien de réinitialisation du mot de passe à l’adresse spécifiée. L’utilisateur parvient à se connecter avec son nouveau mot de passe une fois celui-ci réinitialisé; il est redirigé sur la page d’accueil du programme, avec son nom d’utilisateur visible  
 **Considérations particulières**: Ne pas utiliser de vrais utilisateurs. L’utilisateur (peu importe le type) doit posséder un compte actif.
 
-#### Scénario de test 6.1.2.a
+##### Scénario de test 6.1.2.a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
