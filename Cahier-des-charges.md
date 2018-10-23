@@ -49,7 +49,8 @@
         <li type="1"><a href="#5.3">Catégories</a></li>
         <li type="1"><a href="#5.4">Attributs</a></li>
         <li type="1"><a href="#5.5">Relations</a></li>
-        <li type="1"><a href="#5.6">Annotateurs et Administrateur</a></li>
+        <li type="1"><a href="#5.6">Événements</a></li>
+        <li type="1"><a href="#5.7">Annotateurs et Administrateur</a></li>
         </ol>
     <li><a href="#historique">Historique</a></li>
         <ol>
@@ -544,15 +545,27 @@ Cette section permettra aux administrateurs de déterminer les relations disponi
 
 5.5.4. Les relations dans la liste seront disponibles dans l'interface de Brat comme _relations_ sur les _entity_ correspondants aux catégories associées.
 
-### 5.6 Annotateurs et Administrateurs <a name="5.6"></a>
+### 5.6 Événements <a name="5.6"></a>
 
-Cette section permet aux administrateurs système de déterminer quels utilisateurs remplissent les rôles d'annotateurs et d'administrateurs pour ce projet.
+Cette section permettra aux administrateurs de déterminer les événements disponibles pour un projet.
 
-5.6.1 Les listes afficheront les noms d'utilisateurs des annotateurs et Administrateurs respectivement
+5.6.1. La liste affichera les événements du projet, en affichant la couleur choisie pour la l'événement en arrière-plan de la ligne.
 
-5.6.2 En haut des deux listes, un bouton permettra l'ajout d'un utilisateur à la liste. En cliquant sur le bouton, une boite de dialogue contenant une liste de tous les utilisateurs du système apparaîtra, permettant de choisir l'utilisateur à ajouter en cliquant sur son nom.
+5.6.2. Un bouton en haut de la liste permettra d'ajouter un nouvel événement. Lorsque le bouton est cliqué, un dialogue apparaîtra permettant le choix du nom et de la couleur de l’événement, ainsi que deux menus déroulants permettant le choix des catégories associées.
 
-5.6.3 Un bouton sur chaque ligne permettra de supprimer un utilisateur de la liste.
+5.6.3. Un bouton sur chaque ligne permettra la suppression de l'événement.
+
+5.6.4. Les événements dans la liste seront disponibles dans l'interface de Brat comme _events_
+
+### 5.7 Annotateurs et Administrateurs <a name="5.7"></a>
+
+Cette section permet aux administrateurs de système de déterminer quels utilisateurs remplissent les rôles d'annotateurs et d'administrateurs pour ce projet.
+
+5.7.1 Les listes afficheront les noms d'utilisateurs des annotateurs et Administrateurs respectivement
+
+5.7.2 en haut des deux listes, un bouton permettra l'ajout d'un utilisateur à la liste. Cliquer sur le bouton fera apparaître un dialogue contenant une liste de tous les utilisateurs du système, permettant de choisir l'utilisateur à ajouter en cliquant sur son nom.
+
+5.7.3 un bouton sur chaque ligne permettra de supprimer un utilisateur de la liste.
 
 ### 6.0 Historique <a name="historique"></a>
 #### 6.1 Annotations <a name="annotarions"></a>
