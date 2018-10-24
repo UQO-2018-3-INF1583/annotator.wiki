@@ -106,7 +106,6 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |3|Non|Cliquer sur "Ajouter une catégorie"|||
 |4|Non|Entrer une valeur pour le titre de la catégorie|"'%éàa||
 |5|Non|Choisir une couleur|Rouge||
-|5|Non|Choisir une couleur|Rouge||
 |6|Non|Cliquer sur Soumettre|||
 |7|Oui|Cliquer sur "Gérer les catégories"||Le titre est "'%éàa. La couleur est rouge.|
 |8|Oui|Aller modifier un texte, et créer une entité||La catégorie '%éàa. Est dans la liste de gauche.|
@@ -295,9 +294,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|Oui|Sélectionner l’option pour restaurer le mot de passe||Affichage du formulaire de restauration de mot
-passe|
-|2|Oui|Entrer l'adresse courriel et envoyer le formulaire|L'adresse courriel de l'utilisateur|Réception d'un courriel contenant un lien pour réinitialiser le mot de
-passe envoyé à l’adresse courriel entrée|
+|1|Oui|Sélectionner l’option pour restaurer le mot de passe||Affichage du formulaire de restauration de mot passe|
+|2|Oui|Entrer l'adresse courriel et envoyer le formulaire|L'adresse courriel de l'utilisateur|Réception d'un courriel contenant un lien pour réinitialiser le mot de passe envoyé à l’adresse courriel entrée|
 |3|Oui|Sélectionner le formulaire indiqué dans le courriel||Affichage du formulaire de saisie de mot passe|
 |4|Oui|Entrer le mot de passe et envoyer le formulaire|Le nouveau mot de passe|Affichage de la page bienvenue de l'application.|
