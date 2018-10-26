@@ -245,150 +245,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |2|Oui|Sélectionner l'annotation et la supprimer||L'annotation est retirée du mot ou de la phrase. La couleur est retirée.|
 |3|Oui|Recharger le document annoté||L'annotation est retirée du mot ou de la phrase. La couleur est retirée. Le but est de vérifier la modification de la base de données|
 
-## 5. Historique
-#### _Test 5.1 Accès aux historiques sur les documents annotés._
-
-<table>
-<tr>
-<td>Objectif:</td>
-<td>Vérifier l'accès aux historique sur les documents annotés.</td>
-</tr>
-<tr>
-<td>Références:</td>
-<td>6.1</td>
-</tr>
-<tr>
-<td>Technique:</td>
-<td>En utilisant des mocks.</td>
-</tr>
-<tr>
-<td>Critère de succès:</td>
-<td>Affichage des historiques.</td>
-</tr>
-<tr>
-<td>Considérations particulières:</td>
-<td>Ne pas utiliser de vrais utilisateurs.</td>
-</tr>
-</table>
-
-##### Scénario de test
-
-<table>
-<tr>
-<th>Étape</th>
-<th>Point de contrôle?</th>
-<th>Action</th>
-<th>Valeurs à saisir</th>
-<th>Valeurs attendues</th>
-</tr>
-<tr>
-<td> 1 </td>
-<td> Non</td>
-<td>Un utilisateur lecteur  sélectionne un projet</td>
-<td>L'identifiant de projet</td>
-<td></td>
-</tr>
-<tr>
-<td>2</td>
-<td> Non</td>
-<td>Le même utilisateur sélectionne un document de ce projet</td>
-<td>L'identifiant de document</td>
-<td></td>
-</tr>
-<tr>
-<td>3</td>
-<td>Oui</td>
-<td>L’utilisateur clique sur le bouton historique</td>
-<td></td>
-<td>Page HTML avec l'historique</td>
-</tr>
-</table>
-
-##### Test 5.2 Audit.
-<table>
-<tr>
-<td>Objectif:</td>
-<td>Vérifier l'accès aux historiques pour chaque texte annotés.</td>
-</tr>
-<tr>
-<td>Références:</td>
-<td>6.2</td>
-</tr>
-<tr>
-<td>Technique:</td>
-<td>En utilisant des mocks.</td>
-</tr>
-<tr>
-<td>Critère de succès:</td>
-<td>Affichage des historiques.</td>
-</tr>
-<tr>
-<td>Considérations particulières:</td>
-<td>Ne pas utiliser de vrais utilisateurs.</td>
-</tr>
-</table>
-
-## 6. Sécurité
-
-### 6.1. Connexion et authentification
-
-##### Test 6.1.1.a Connexion au serveur_
-
-<table>
-<tr>
-<td>Objectif:</td>
-<td>Tester le mécanisme d’authentification des utilisateurs avec données valides.</td>
-</tr>
-<tr>
-<td>Références:</td>
-<td>6.1.1</td>
-</tr>
-<tr>
-<td>Technique:</td>
-<td>En utilisant des mocks.</td>
-</tr>
-<tr>
-<td>Critère de succès:</td>
-<td>Connexion établie</td>
-</tr>
-<tr>
-<td>Considérations particulières:</td>
-<td>Ne pas utiliser de vrais utilisateurs.</td>
-</tr>
-</table>
-
-##### Scénario de test
-
-<table>
-<tr>
-<th>Étape</th>
-<th>Point de contrôle?</th>
-<th>Action</th>
-<th>Valeurs à saisir</th>
-<th>Valeurs attendues</th>
-</tr>
-<tr>
-<td> 1 </td>
-<td> Oui </td>
-<td>Initier la connexion au serveur</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td> 2 </td>
-<td> Oui </td>
-<td> Authentifier l'utilisateur</td>
-<td> Identifiant et mot de passe valides.</td>
-<td>Confirmation que l'utilisateur est connecté.</td>
-</tr>
-<tr>
-<td> 3 </td>
-<td> Oui </td>
-<td> Fermer la session </td>
-<td></td>
-<td>Confirmation que l'utilisateur est disconnecté.</td>
-</tr>
-</table>
+## 5. Lecteur
 
 ## 6. Sécurité
 
@@ -673,9 +530,27 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 ### 6. Historique
 
-#### 6.1 Annotations
+#### Test 6.1 Accès aux historiques sur les documents annotés
 
-#### 6.2 Audit
+**Objectif** : Vérifier l'accès aux historique sur les documents annotés.
+**Références**: 6.1  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Affichage des historiques.  
+**Considérations particulières**: Ne pas utiliser de vrais utilisateurs.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Un utilisateur lecteur  sélectionne un projet|L'identifiant de projet||
+|2|Non|Le même utilisateur sélectionne un document de ce projet|L'identifiant de document||
+|3|Oui|L’utilisateur clique sur le bouton historique||Page HTML avec l'historique|
+
+#### Test 6.2 Audit
+
+**Objectif** : Vérifier l'accès aux historiques pour chaque texte annotés.
+**Références**: 6.2  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Affichage des historiques.  
+**Considérations particulières**: Ne pas utiliser de vrais utilisateurs.
 
 ### 7. Gestion des pages d'annotation
 
