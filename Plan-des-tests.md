@@ -298,3 +298,98 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |2|Oui|Entrer l'adresse courriel et envoyer le formulaire|L'adresse courriel de l'utilisateur|Réception d'un courriel contenant un lien pour réinitialiser le mot de passe envoyé à l’adresse courriel entrée|
 |3|Oui|Sélectionner le formulaire indiqué dans le courriel||Affichage du formulaire de saisie de mot passe|
 |4|Oui|Entrer le mot de passe et envoyer le formulaire|Le nouveau mot de passe|Affichage de la page bienvenue de l'application.|
+
+## Itération 2
+
+<!--
+
+### Test 1.1.a Accès à l’application
+
+**Objectif** : Vérifier l'accès à l’application sur le Web.  
+**Références**: 1.1  
+**Technique**: En utilisant la commande curl.  
+**Critère de succès**: Succès si la commande curl retourne le code HTML de l’application.  
+**Considérations particulières**: La machine d’où est effectué le test doit avoir accès à internet.
+
+#### Scénario de test 1.1.a
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|curl www.domaine.application|Identifiant et mot de passe valides.||
+|2|Oui|L’utilisateur 2 se connecte également à l’application||Le code HTML de la page d’accueil de l’application|
+
+ -->
+
+### 5. Gestion de projet
+
+#### 5.2 Corpus
+
+##### Test 5.2.1 Ajout de fichier
+
+**Objectif** : Vérifier s'il est possible d'ajouter un fichier.  
+**Références**: 5.2.1  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si un fichier est ajouter à la liste de corpus.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Appuyer sur le boutton d'ajout|||
+|2|Non|Entrer le nom du ficher|Le nom||
+|3|Non|Choisir le fichier|Le fichier||
+|4|Oui|Apputer sur OK||Pas d'erreur|
+|5|Oui|Vérifier la liste||Le nouveau fichier est présent dans la liste|
+
+##### Test 5.2.2 Supprimer un fichier
+
+**Objectif** : Vérifier s'il est possible de supprimer un fichier du corpus.  
+**Références**: 5.2.2  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si un fichier est supprimer de la liste de corpus.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants. Avoir un fichier déjà ajouté.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Appuyer sur le boutton de suppression|||
+|2|Non|Accepter le dialogue de suppression|||
+|3|Oui|Vérifier la liste de fichier||Le fichier supprimer n'est plus présent|
+
+##### Test 5.2.3 Ouvrir un fichier
+
+**Objectif** : Vérifier s'il est possible d'ouvrir un fichier du corpus.  
+**Références**: 5.2.3  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si un fichier est ajouter à la liste de corpus.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants. Avoir un fichier déjà ajouté.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Oui|Appuyer sur le fichie à ouvrir|Ouverture du fichier|
+
+#### 5.3 Catégories
+
+#### 5.4 Attributs
+
+#### 5.5 Relations
+
+#### 5.6 Événements
+
+#### 5.7 Annotateurs et Administrateurs
+
+### 6. Historique
+
+#### 6.1 Annotations
+
+#### 6.2 Audit
+
+### 7. Gestion des pages d'annotation
+
+#### 7.1. Création de nouvelles pages d'annotation
+
+#### 7.2 Sélection d'une page d'annotation
+
+#### 7.3 Sauvegarde des pages d'annotation
+
+### 8. Annotateurs unique ou multiple
+
+### 9. Permission
