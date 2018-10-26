@@ -322,9 +322,9 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 ### 5. Gestion de projet
 
-#### 5.2 Corpus
+#### 5.1 Corpus
 
-##### Test 5.2.1 Ajout de fichier
+##### Test 5.1.1 Ajout de fichier
 
 **Objectif** : Vérifier s'il est possible d'ajouter un fichier.  
 **Références**: 5.2.1  
@@ -336,11 +336,11 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |--- |--- |--- |--- |--- |
 |1|Non|Appuyer sur le boutton d'ajout|||
 |2|Non|Entrer le nom du ficher|Le nom||
-|3|Non|Choisir le fichier|Le fichier||
+|3|Non|Choisir le fichier|Le fichier|Un dialogue de choix de fichier|
 |4|Oui|Apputer sur OK||Pas d'erreur|
 |5|Oui|Vérifier la liste||Le nouveau fichier est présent dans la liste|
 
-##### Test 5.2.2 Supprimer un fichier
+##### Test 5.1.2 Supprimer un fichier
 
 **Objectif** : Vérifier s'il est possible de supprimer un fichier du corpus.  
 **Références**: 5.2.2  
@@ -352,9 +352,9 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |--- |--- |--- |--- |--- |
 |1|Non|Appuyer sur le boutton de suppression|||
 |2|Non|Accepter le dialogue de suppression|||
-|3|Oui|Vérifier la liste de fichier||Le fichier supprimer n'est plus présent|
+|3|Oui|Vérifier la liste de fichiers||Le fichier supprimé n'est plus présent|
 
-##### Test 5.2.3 Ouvrir un fichier
+##### Test 5.1.3 Ouvrir un fichier
 
 **Objectif** : Vérifier s'il est possible d'ouvrir un fichier du corpus.  
 **Références**: 5.2.3  
@@ -364,17 +364,169 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|Oui|Appuyer sur le fichie à ouvrir|Ouverture du fichier|
+|1|Oui|Appuyer sur le fichie à ouvrir||Ouverture du fichier
 
-#### 5.3 Catégories
+#### 5.2 Catégories
 
-#### 5.4 Attributs
+##### 5.2.1 Ajouté catégorie
 
-#### 5.5 Relations
+**Objectif** : Vérifier s'il est possible d'ajouter une catégotrie.  
+**Références**: 5.3.2  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si une catégotrie est ajouté à la liste.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants.
 
-#### 5.6 Événements
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Appuyer sur le boutton d'ajout|||
+|2|Non|Entrer le nom de la catégorie|Le nom||
+|3|Non|Choisir la couleur de la catégorie|La couleur||
+|4|Oui|Apputer sur OK||Pas d'erreur|
+|5|Oui|Vérifier la liste||La nouvelle catégorie est présente dans la liste|
 
-#### 5.7 Annotateurs et Administrateurs
+##### 5.2.2 Supprimer catégorie
+
+**Objectif** : Vérifier s'il est possible de supprimer une catégotrie.  
+**Références**: 5.3.3  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si une catégotrie est supprier de la liste.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Appuyer sur le boutton de suppression|||
+|2|Non|Accepter le dialogue de suppression|||
+|3|Oui|Vérifier la liste de catégories||La catégotrie supprimé n'est plus présente|
+
+#### 5.3 Attributs
+
+##### 5.3.1 Ajouter attribut
+
+**Objectif** : Vérifier s'il est possible d'ajouter un attribut.  
+**Références**: 5.3.2  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si un attribut est ajouté à la liste.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Appuyer sur le boutton d'ajout|||
+|2|Non|Entrer le nom de l'attribut|Le nom||
+|3|Non|Choisir le signe de l'attribut|Le signe||
+|4|Non|Choisir les catégories qui peuvent recevoir cet attribut|Des catégorie||
+|5|Oui|Apputer sur OK||Pas d'erreur|
+|6|Oui|Vérifier la liste||Le nouvel attribut est présente dans la liste|
+
+##### 5.3.2 Supprimer attribut
+
+**Objectif** : Vérifier s'il est possible de supprimer un attribut.  
+**Références**: 5.3.3  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si un attribut est supprier de la liste.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Appuyer sur le boutton de suppression|||
+|2|Non|Accepter le dialogue de suppression|||
+|3|Oui|Vérifier la liste d'attributs||L'attribut supprimé n'est plus présente|
+
+#### 5.4 Relations
+
+##### 5.4.1. Ajouter relation
+
+**Objectif** : Vérifier s'il est possible de supprimer une relation.  
+**Références**: 5.5.3  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si une relation est supprier de la liste.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Appuyer sur le boutton d'ajout|||
+|2|Non|Entrer le nom de la relation|Le nom||
+|3|Non|Choisir la couleur de la relation|La couleur||
+|4|Non|Choisir deux catégories à relier avec la relation|Deux catégorie||
+|5|Oui|Apputer sur OK||Pas d'erreur|
+|6|Oui|Vérifier la liste||La nouvelle relation est présente dans la liste|
+
+##### 5.4.2. Supprimer relation
+
+**Objectif** : Vérifier s'il est possible de supprimer une relation.  
+**Références**: 5.5.3  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si une relation est supprier de la liste.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Appuyer sur le boutton de suppression|||
+|2|Non|Accepter le dialogue de suppression|||
+|3|Oui|Vérifier la liste de relations||La relation supprimé n'est plus présente|
+
+#### 5.5 Événements
+
+##### 5.5.1. Ajouter événement
+
+**Objectif** : Vérifier s'il est possible d'ajouter un événement.  
+**Références**: 5.6.2  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si un événement est ajouté à la liste.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Appuyer sur le boutton d'ajout|||
+|2|Non|Entrer le nom de l'événement|Le nom||
+|3|Non|Choisir la couleur de l'événement|La couleur||
+|4|Non|Choisir deux catégories à relier avec l'événement|Deux catégorie||
+|5|Oui|Apputer sur OK||Pas d'erreur|
+|6|Oui|Vérifier la liste||Le nouvel événement est présente dans la liste|
+
+##### 5.5.2. Supprimer événement
+
+**Objectif** : Vérifier s'il est possible de supprimer un événement.  
+**Références**: 5.6.3  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si un événement est supprier de la liste.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Appuyer sur le boutton de suppression|||
+|2|Non|Accepter le dialogue de suppression|||
+|3|Oui|Vérifier la liste d'événements||L'événement supprimé n'est plus présente|
+
+#### 5.6 Annotateurs et Administrateurs
+
+##### 5.6.1 Ajouter utilisateur
+
+**Objectif** : Vérifier s'il est possible d'ajouter un utilisateur.  
+**Références**: 5.7.2  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si un utilisateur est ajouté à la liste.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Appuyer sur le boutton d'ajout|||
+|2|Non|Choisir un utilisateur|Un utilisateur||
+|3|Oui|Apputer sur OK||Pas d'erreur|
+|4|Oui|Vérifier la liste||Le nouvel utilisateur est présente dans la liste|
+
+##### 5.6.2 Supprimer utilisateur
+
+**Objectif** : Vérifier s'il est possible de supprimer un utilisateur.  
+**Références**: 5.7.3  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Succès si un utilisateur est supprier de la liste.  
+**Considérations particulières**: Être un utilisateur ayant des droits suffisants.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Appuyer sur le boutton de suppression|||
+|2|Non|Accepter le dialogue de suppression|||
+|3|Oui|Vérifier la liste d'utilisateurs||L'utilisateur supprimé n'est plus présente|
 
 ### 6. Historique
 
