@@ -301,25 +301,6 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 ## Itération 2
 
-<!--
-
-### Test 1.1.a Accès à l’application
-
-**Objectif** : Vérifier l'accès à l’application sur le Web.  
-**Références**: 1.1  
-**Technique**: En utilisant la commande curl.  
-**Critère de succès**: Succès si la commande curl retourne le code HTML de l’application.  
-**Considérations particulières**: La machine d’où est effectué le test doit avoir accès à internet.
-
-#### Scénario de test 1.1.a
-
-|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
-|--- |--- |--- |--- |--- |
-|1|Non|curl www.domaine.application|Identifiant et mot de passe valides.||
-|2|Oui|L’utilisateur 2 se connecte également à l’application||Le code HTML de la page d’accueil de l’application|
-
- -->
-
 ### 5. Gestion de projet
 
 #### 5.1 Corpus
