@@ -530,7 +530,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 ### 6. Historique
 
-#### Test 6.1 Accès aux historiques sur les documents annotés
+#### 6.1 Accès aux historiques sur les documents annotés
 
 **Objectif** : Vérifier l'accès aux historique sur les documents annotés.
 **Références**: 6.1  
@@ -544,7 +544,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |2|Non|Le même utilisateur sélectionne un document de ce projet|L'identifiant de document||
 |3|Oui|L’utilisateur clique sur le bouton historique||Page HTML avec l'historique|
 
-#### Test 6.2 Audit
+#### 6.2 Audit
 
 **Objectif** : Vérifier l'accès aux historiques pour chaque texte annotés.
 **Références**: 6.2  
