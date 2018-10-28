@@ -556,9 +556,52 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 #### 7.1. Création de nouvelles pages d'annotation
 
+**Objectif** : Création de nouvelles pages d'annotation
+**Références**: 7.1  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: La nouvelle page d'annotation a été crée.
+**Considérations particulières**: Ne pas utiliser de vrais utilisateurs. L'utilisateur doit etre un annotateur qui a été au préalable ajouter à ce projet par un administrateur.
+
+#### Scénario de test 7.1
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Oui|Saisir le nom du fichier d'annotation |L'annotateur saisit un nom de fichier| |
+passe|
+|2|Oui|Cliquer sur le bouton create pour confirmer|| la nouvelle page d'annotation a ététcrée avec succés.|
+
 #### 7.2 Sélection d'une page d'annotation
 
+**Objectif** : Sélection d'une page d'annotation
+**Références**: 7.2  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: La page d'annotation est sélectionnée.
+**Considérations particulières**: La page d'annotation doit exister au préalable
+
+#### Scénario de test 7.2
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Sélectionner une page d'annotation parmi la liste|L'annotateur choisit une page| |
+passe|
+|2|Oui|Cliquer sur le bouton Ouvrir||La page d'annotation sélectionné s'ouvre avec succés|
+
 #### 7.3 Sauvegarde des pages d'annotation
+
+**Objectif** : Sauvegarde des pages d'annotation
+**Références**: 7.3  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: La page d'annotation est sauvegardé dans le projet qui lui est associé.
+**Considérations particulières**: La page d'annotation doit exister au préalable.
+
+#### Scénario de test 7.3
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Sélectionner une page d'annotation parmi la liste|L'annotateur choisit une page| |
+passe|
+|2|Oui|Cliquer sur le bouton Ouvrir||La page d'annotation sélectionné s'ouvre avec succés|
+|3|Oui|Cliquer sur le bouton Sauvegarder||La page d'annotation est sauvegardée dans un fichier séparé mais relié au projet|
 
 ### 8. Annotateurs unique ou multiple
 
