@@ -533,6 +533,12 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 **Critère de succès**: Affichage des historiques.  
 **Considérations particulières**: Ne pas utiliser de vrais utilisateurs.
 
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Un utilisateur lecteur  sélectionne un projet|L'identifiant de projet||
+|2|Non|Le même utilisateur sélectionne un document annoté de ce projet  |L'identifiant de document||
+|3|Oui|L’utilisateur clique sur le bouton audit||Page HTML avec l'historique complet des annotations|
+
 ### 7. Gestion des pages d'annotation
 
 #### 7.1. Création de nouvelles pages d'annotation
@@ -582,5 +588,23 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |3|Oui|Cliquer sur le bouton Sauvegarder||La page d'annotation est sauvegardée dans un fichier séparé mais relié au projet|
 
 ### 8. Annotateurs unique ou multiple
+
+<!--
+#### 8.1 Annotateurs unique
+
+**Objectif** : L’application doit prendre en compte les différents problèmes d’accès concurrent au document à annoter.
+**Références**: 8.1  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Deux annotateurs ne peuvent pas annoter un document en même temp  
+**Considérations particulières**: Ne pas utiliser de vrais utilisateurs.
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|L’utilisateur 1 se connecte à l’application|Identifiant et mot de passe valides.||
+|2|Oui|L’utilisateur 2 se connecte également à l’application|Identifiant et mot de passe valides.|Confirmation que l'utilisateur 2 est connecté.|
+|3|Non|L’utilisateur 1 sélectionne un projet|||
+|4|Non|L’utilisateur 2 sélectionne le même projet|||
+|5|Non|L’utilisateur 1 sélectionne un document à annoter|||
+|6|Oui|L’utilisateur 2 sélectionne le même  document que l'utilisateur 1||L'application signale que le document est déjà utilisé.|
+-->
 
 ### 9. Permission
