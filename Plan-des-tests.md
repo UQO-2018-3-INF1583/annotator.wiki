@@ -513,7 +513,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 #### 6.1 Accès aux historiques sur les documents annotés
 
-**Objectif** : Vérifier l'accès aux historique sur les documents annotés.
+**Objectif** : Vérifier l'accès aux historique sur les documents annotés.  
 **Références**: 6.1  
 **Technique**: En utilisant des mocks.  
 **Critère de succès**: Affichage des historiques.  
@@ -527,7 +527,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 #### 6.2 Audit
 
-**Objectif** : Vérifier l'accès aux historiques pour chaque texte annotés.
+**Objectif** : Vérifier l'accès aux historiques pour chaque texte annotés.  
 **Références**: 6.2  
 **Technique**: En utilisant des mocks.  
 **Critère de succès**: Affichage des historiques.  
@@ -543,10 +543,10 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 #### 7.1. Création de nouvelles pages d'annotation
 
-**Objectif** : Création de nouvelles pages d'annotation
+**Objectif** : Création de nouvelles pages d'annotation  
 **Références**: 7.1  
 **Technique**: En utilisant des mocks.  
-**Critère de succès**: La nouvelle page d'annotation a été crée.
+**Critère de succès**: La nouvelle page d'annotation a été crée.  
 **Considérations particulières**: Ne pas utiliser de vrais utilisateurs. L'utilisateur doit etre un annotateur qui a été au préalable ajouter à ce projet par un administrateur.
 
 #### Scénario de test 7.1
@@ -558,10 +558,10 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 #### 7.2 Sélection d'une page d'annotation
 
-**Objectif** : Sélection d'une page d'annotation
+**Objectif** : Sélection d'une page d'annotation  
 **Références**: 7.2  
 **Technique**: En utilisant des mocks.  
-**Critère de succès**: La page d'annotation est sélectionnée.
+**Critère de succès**: La page d'annotation est sélectionnée.  
 **Considérations particulières**: La page d'annotation doit exister au préalable
 
 #### Scénario de test 7.2
@@ -573,10 +573,10 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 #### 7.3 Sauvegarde des pages d'annotation
 
-**Objectif** : Sauvegarde des pages d'annotation
+**Objectif** : Sauvegarde des pages d'annotation  
 **Références**: 7.3  
 **Technique**: En utilisant des mocks.  
-**Critère de succès**: La page d'annotation est sauvegardé dans le projet qui lui est associé.
+**Critère de succès**: La page d'annotation est sauvegardé dans le projet qui lui est associé.  
 **Considérations particulières**: La page d'annotation doit exister au préalable.
 
 #### Scénario de test 7.3
