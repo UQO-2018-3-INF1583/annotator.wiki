@@ -310,14 +310,14 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 **Objectif** : Vérifier s'il est possible d'ajouter un fichier.  
 **Références**: 5.2.1  
 **Technique**: En utilisant des mocks.  
-**Critère de succès**: Succès si un fichier est ajouter à la liste de corpus.  
+**Critère de succès**: Succès si un fichier est ajouté à la liste de corpus.  
 **Considérations particulières**: Être un utilisateur ayant des droits suffisants.
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
 |1|Non|Appuyer sur le boutton d'ajout|||
 |2|Non|Entrer le nom du ficher|Le nom||
-|3|Non|Choisir le fichier|Le fichier|Un dialogue de choix de fichier|
+|3|Non|Choisir le fichier|Le fichier|Un dialogue de choix de fichiers|
 |4|Oui|Apputer sur OK||Pas d'erreur|
 |5|Oui|Vérifier la liste||Le nouveau fichier est présent dans la liste|
 
@@ -326,7 +326,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 **Objectif** : Vérifier s'il est possible de supprimer un fichier du corpus.  
 **Références**: 5.2.2  
 **Technique**: En utilisant des mocks.  
-**Critère de succès**: Succès si un fichier est supprimer de la liste de corpus.  
+**Critère de succès**: Succès si un fichier est supprimé de la liste de corpus.  
 **Considérations particulières**: Être un utilisateur ayant des droits suffisants. Avoir un fichier déjà ajouté.
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
@@ -340,7 +340,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 **Objectif** : Vérifier s'il est possible d'ouvrir un fichier du corpus.  
 **Références**: 5.2.3  
 **Technique**: En utilisant des mocks.  
-**Critère de succès**: Succès si un fichier est ajouter à la liste de corpus.  
+**Critère de succès**: Succès si un fichier est ajouté à la liste de corpus.  
 **Considérations particulières**: Être un utilisateur ayant des droits suffisants. Avoir un fichier déjà ajouté.
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
@@ -354,7 +354,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 **Objectif** : Vérifier s'il est possible d'ajouter une catégotrie.  
 **Références**: 5.3.2  
 **Technique**: En utilisant des mocks.  
-**Critère de succès**: Succès si une catégotrie est ajouté à la liste.  
+**Critère de succès**: Succès si une catégotrie est ajoutée à la liste.  
 **Considérations particulières**: Être un utilisateur ayant des droits suffisants.
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
@@ -370,7 +370,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 **Objectif** : Vérifier s'il est possible de supprimer une catégotrie.  
 **Références**: 5.3.3  
 **Technique**: En utilisant des mocks.  
-**Critère de succès**: Succès si une catégotrie est supprier de la liste.  
+**Critère de succès**: Succès si une catégorie est supprimée de la liste.  
 **Considérations particulières**: Être un utilisateur ayant des droits suffisants.
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
@@ -394,32 +394,32 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |1|Non|Appuyer sur le boutton d'ajout|||
 |2|Non|Entrer le nom de l'attribut|Le nom||
 |3|Non|Choisir le signe de l'attribut|Le signe||
-|4|Non|Choisir les catégories qui peuvent recevoir cet attribut|Des catégorie||
+|4|Non|Choisir les catégories qui peuvent recevoir cet attribut|Des catégories||
 |5|Oui|Apputer sur OK||Pas d'erreur|
-|6|Oui|Vérifier la liste||Le nouvel attribut est présente dans la liste|
+|6|Oui|Vérifier la liste||Le nouvel attribut est présent dans la liste|
 
 ##### 5.3.2 Supprimer attribut
 
 **Objectif** : Vérifier s'il est possible de supprimer un attribut.  
 **Références**: 5.3.3  
 **Technique**: En utilisant des mocks.  
-**Critère de succès**: Succès si un attribut est supprier de la liste.  
+**Critère de succès**: Succès si un attribut est supprimé de la liste.  
 **Considérations particulières**: Être un utilisateur ayant des droits suffisants.
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
 |1|Non|Appuyer sur le boutton de suppression|||
 |2|Non|Accepter le dialogue de suppression|||
-|3|Oui|Vérifier la liste d'attributs||L'attribut supprimé n'est plus présente|
+|3|Oui|Vérifier la liste d'attributs||L'attribut supprimé n'est plus présent|
 
 #### 5.4 Relations
 
 ##### 5.4.1. Ajouter relation
 
-**Objectif** : Vérifier s'il est possible de supprimer une relation.  
-**Références**: 5.5.3  
+**Objectif** : Vérifier s'il est possible d'ajouter une relation.  
+**Références**: 5.5.2  
 **Technique**: En utilisant des mocks.  
-**Critère de succès**: Succès si une relation est supprier de la liste.  
+**Critère de succès**: Succès si une relation est ajoutée à la liste.  
 **Considérations particulières**: Être un utilisateur ayant des droits suffisants.
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
@@ -427,7 +427,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |1|Non|Appuyer sur le boutton d'ajout|||
 |2|Non|Entrer le nom de la relation|Le nom||
 |3|Non|Choisir la couleur de la relation|La couleur||
-|4|Non|Choisir deux catégories à relier avec la relation|Deux catégorie||
+|4|Non|Choisir deux catégories à relier avec la relation|Deux catégories||
 |5|Oui|Apputer sur OK||Pas d'erreur|
 |6|Oui|Vérifier la liste||La nouvelle relation est présente dans la liste|
 
@@ -443,7 +443,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |--- |--- |--- |--- |--- |
 |1|Non|Appuyer sur le boutton de suppression|||
 |2|Non|Accepter le dialogue de suppression|||
-|3|Oui|Vérifier la liste de relations||La relation supprimé n'est plus présente|
+|3|Oui|Vérifier la liste de relations||La relation supprimée n'est plus présente|
 
 #### 5.5 Événements
 
@@ -460,23 +460,23 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |1|Non|Appuyer sur le boutton d'ajout|||
 |2|Non|Entrer le nom de l'événement|Le nom||
 |3|Non|Choisir la couleur de l'événement|La couleur||
-|4|Non|Choisir deux catégories à relier avec l'événement|Deux catégorie||
+|4|Non|Choisir deux catégories à relier avec l'événement|Deux catégories||
 |5|Oui|Apputer sur OK||Pas d'erreur|
-|6|Oui|Vérifier la liste||Le nouvel événement est présente dans la liste|
+|6|Oui|Vérifier la liste||Le nouvel événement est présent dans la liste|
 
 ##### 5.5.2. Supprimer événement
 
 **Objectif** : Vérifier s'il est possible de supprimer un événement.  
 **Références**: 5.6.3  
 **Technique**: En utilisant des mocks.  
-**Critère de succès**: Succès si un événement est supprier de la liste.  
+**Critère de succès**: Succès si un événement est supprimé de la liste.  
 **Considérations particulières**: Être un utilisateur ayant des droits suffisants.
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
 |1|Non|Appuyer sur le boutton de suppression|||
 |2|Non|Accepter le dialogue de suppression|||
-|3|Oui|Vérifier la liste d'événements||L'événement supprimé n'est plus présente|
+|3|Oui|Vérifier la liste d'événements||L'événement supprimé n'est plus présent|
 
 #### 5.6 Annotateurs et Administrateurs
 
@@ -493,21 +493,21 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |1|Non|Appuyer sur le boutton d'ajout|||
 |2|Non|Choisir un utilisateur|Un utilisateur||
 |3|Oui|Apputer sur OK||Pas d'erreur|
-|4|Oui|Vérifier la liste||Le nouvel utilisateur est présente dans la liste|
+|4|Oui|Vérifier la liste||Le nouvel utilisateur est présent dans la liste|
 
 ##### 5.6.2 Supprimer utilisateur
 
 **Objectif** : Vérifier s'il est possible de supprimer un utilisateur.  
 **Références**: 5.7.3  
 **Technique**: En utilisant des mocks.  
-**Critère de succès**: Succès si un utilisateur est supprier de la liste.  
+**Critère de succès**: Succès si un utilisateur est supprimé de la liste.  
 **Considérations particulières**: Être un utilisateur ayant des droits suffisants.
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
 |1|Non|Appuyer sur le boutton de suppression|||
 |2|Non|Accepter le dialogue de suppression|||
-|3|Oui|Vérifier la liste d'utilisateurs||L'utilisateur supprimé n'est plus présente|
+|3|Oui|Vérifier la liste d'utilisateurs||L'utilisateur supprimé n'est plus présent|
 
 ### 6. Historique
 
@@ -521,7 +521,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|Non|Un utilisateur lecteur  sélectionne un projet|L'identifiant de projet||
+|1|Non|Un utilisateur lecteur sélectionne un projet|L'identifiant de projet||
 |2|Non|Le même utilisateur sélectionne un document de ce projet|L'identifiant de document||
 |3|Oui|L’utilisateur clique sur le bouton historique||Page HTML avec l'historique|
 
@@ -548,7 +548,6 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
 |1|Oui|Saisir le nom du fichier d'annotation |L'annotateur saisit un nom de fichier| |
-passe|
 |2|Oui|Cliquer sur le bouton create pour confirmer|| la nouvelle page d'annotation a ététcrée avec succés.|
 
 #### 7.2 Sélection d'une page d'annotation
@@ -564,7 +563,6 @@ passe|
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
 |1|Non|Sélectionner une page d'annotation parmi la liste|L'annotateur choisit une page| |
-passe|
 |2|Oui|Cliquer sur le bouton Ouvrir||La page d'annotation sélectionné s'ouvre avec succés|
 
 #### 7.3 Sauvegarde des pages d'annotation
@@ -579,8 +577,7 @@ passe|
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|Non|Sélectionner une page d'annotation parmi la liste|L'annotateur choisit une page| |
-passe|
+|1|Non|Sélectionner une page d'annotation parmi la liste|L'annotateur choisit une page||
 |2|Oui|Cliquer sur le bouton Ouvrir||La page d'annotation sélectionné s'ouvre avec succés|
 |3|Oui|Cliquer sur le bouton Sauvegarder||La page d'annotation est sauvegardée dans un fichier séparé mais relié au projet|
 
