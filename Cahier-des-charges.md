@@ -705,7 +705,7 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 
   Les méthodes à implanter sont les getters, les setters ainsi que des fonctions d'ajout et de retrait pour les différents types.
 
-  Il faut considérer une fonction "toJSON" afin de faciliter le passage de la structure comme paramètre à BRAT.
+  Il faut considérer une fonction "toJSON" afin de faciliter la transition en tant que paramètre de BRAT.
 
   La structure de donnée Project doit contenir une variable colData de type ColData.
 
