@@ -690,7 +690,7 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 
 ### 10.1. Structure de Colldata <a name="colldata"></a>
 
-  ```json
+  ```
 
     Class CollData {
       entites : Entity[]; //Remplace entity_types
