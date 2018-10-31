@@ -14,76 +14,82 @@
     <li><a href="#fonctionnement">Fonctionnement général</a></li>
     <li><a href="#utilisateurs">Utilisateurs</a></li>
     <ol>
-        <li type="1"><a href="#lecteur">Lecteur</a></li>
-        <li type="1"><a href="#annotateur">Annotateur</a></li>
-        <li type="1"><a href="#projet">Administrateur du projet</a></li>
-        <li type="1"><a href="#system">Administrateur du système</a></li>
+      <li type="1"><a href="#lecteur">Lecteur</a></li>
+      <li type="1"><a href="#annotateur">Annotateur</a></li>
+      <li type="1"><a href="#projet">Administrateur du projet</a></li>
+      <li type="1"><a href="#system">Administrateur du système</a></li>
     </ol>
     <li><a href="#interfaces">Interfaces</a></li>
     <ol>
-        <li type="1"><a href="#3.1">Authentification des utilisateurs</a></li>
-        <li type="1"><a href="#3.2">Sélection du projet</a></li>
-        <li type="1"><a href="#3.3">Administration de projet</a></li>
-        <li type="1"><a href="#3.4">Manipulation de projets</a></li>
-        <li type="1"><a href="#3.5">Gestion des annotations</a></li>
-        <ol>
+      <li type="1"><a href="#3.1">Authentification des utilisateurs</a></li>
+      <li type="1"><a href="#3.2">Sélection du projet</a></li>
+      <li type="1"><a href="#3.3">Administration de projet</a></li>
+      <li type="1"><a href="#3.4">Manipulation de projets</a></li>
+      <li type="1"><a href="#3.5">Gestion des annotations</a></li>
+      <ol>
         <li type="1"><a href="#gestionderel">Gestion de relation entre des annotations</a></li>
-        </ol>
-        <li type="1"><a href="#admindusystem">Administration du système</a></li>
-        <li type="1"><a href="#selecdunepage">Sélection d'une page d'annotation</a></li>
+      </ol>
+      <li type="1"><a href="#admindusystem">Administration du système</a></li>
+      <li type="1"><a href="#selecdunepage">Sélection d'une page d'annotation</a></li>
     </ol>
     <li><a href="#brat">Brat</a></li>
-        <ol>
-        <li type="1"><a href="#actions">Actions</a></li>
-        <ol>
+    <ol>
+      <li type="1"><a href="#actions">Actions</a></li>
+      <ol>
         <li type="1"><a href="#ajouteruneannotation">Ajouter une annotation</a></li>
         <li type="1"><a href="#modifieruneannotation">Modifier une annotation</a></li>
         <li type="1"><a href="#supprimeruneannotation">Supprimer une annotation</a></li>
+      </ol>
+      <li type="1"><a href="#donnees"s>Donnees</a></li>
+      <li type="1"><a href="#structures"s>Structures CollData et DocData</a></li>
+        <ol>
+          <li type="1"><a href="#colldata"s>Structure de CollData</a></li>
+          <li type="1"><a href="#docdata"s>Structure de DocData</a></li>
+          <li type="1"><a href="#docdata"s>Connections de la BDD à BRAT</a></li>
         </ol>
-        <li type="1"><a href="#donnees"s>Donnees</a></li>
-        </ol>
+    </ol>
     <li><a href="#gestiondeprojets">Gestion de projet</a></li>
-        <ol>
-        <li type="1"><a href="#5.1">Données de base du projet</a></li>
-        <li type="1"><a href="#5.2">Corpus</a></li>
-        <li type="1"><a href="#5.3">Catégories</a></li>
-        <li type="1"><a href="#5.4">Attributs</a></li>
-        <li type="1"><a href="#5.5">Relations</a></li>
-        <li type="1"><a href="#5.6">Événements</a></li>
-        <li type="1"><a href="#5.7">Annotateurs et Administrateur</a></li>
-        </ol>
+    <ol>
+      <li type="1"><a href="#5.1">Données de base du projet</a></li>
+      <li type="1"><a href="#5.2">Corpus</a></li>
+      <li type="1"><a href="#5.3">Catégories</a></li>
+      <li type="1"><a href="#5.4">Attributs</a></li>
+      <li type="1"><a href="#5.5">Relations</a></li>
+      <li type="1"><a href="#5.6">Événements</a></li>
+      <li type="1"><a href="#5.7">Annotateurs et Administrateur</a></li>
+    </ol>
     <li><a href="#historique">Historique</a></li>
-        <ol>
-        <li type="1"><a href="#annotations">Annotations</a></li>
-        <li type="1"><a href="#audit">Audit</a></li>
-        </ol>
+    <ol>
+      <li type="1"><a href="#annotations">Annotations</a></li>
+      <li type="1"><a href="#audit">Audit</a></li>
+    </ol>
     <li><a href="#Gestiondespages">Gestion des pages d'annotation</a></li>
-        <ol>
-        <li type="1"><a href="#creationdenouvelle">Création de nouvelles pages d'annotation</a></li>
-        <li type="1"><a href="#selecdunepage">Sélection d'une nouvelles page d'annotation</a></li>
-        <li type="1"><a href="#sauvdunepage">Sauvegarde des pages d'annotation</a></li>
-        </ol>
+    <ol>
+      <li type="1"><a href="#creationdenouvelle">Création de nouvelles pages d'annotation</a></li>
+      <li type="1"><a href="#selecdunepage">Sélection d'une nouvelles page d'annotation</a></li>
+      <li type="1"><a href="#sauvdunepage">Sauvegarde des pages d'annotation</a></li>
+    </ol>
     <li><a href="#annotateurs">Annotateurs unique ou multiple</a></li>
     <ol>
-    <li type="1"><a href="#annotateurunique">Annotateur Unique</a></li>
-    <li type="1"><a href="#annotateurmul">Annotateurs multiples</a></li>
-    <ol>
-    <li type="1"><a href="#utilisateurprimaire">Utilisateur primaire</a></li>
-    <li type="1"><a href="#utilisateursecondaire">Utilisateur secondaire</a></li>
-    </ol>
+      <li type="1"><a href="#annotateurunique">Annotateur Unique</a></li>
+      <li type="1"><a href="#annotateurmul">Annotateurs multiples</a></li>
+      <ol>
+        <li type="1"><a href="#utilisateurprimaire">Utilisateur primaire</a></li>
+        <li type="1"><a href="#utilisateursecondaire">Utilisateur secondaire</a></li>
+      </ol>
     </ol>
     <li><a href="#permission">Permission</a></li>
     <ol>
-    <li type="1"><a href="#diffniveau">Les différents niveaux d'autorisations</a></li>
-    <li type="1"><a href="#lesgroupes">Les groupes</a></li>
+      <li type="1"><a href="#diffniveau">Les différents niveaux d'autorisations</a></li>
+      <li type="1"><a href="#lesgroupes">Les groupes</a></li>
     </ol>
   </ol>
   
   <li><a href="#glossaire">Glossaire</a></li>
   <li><a href="#contraintes">Contraintes d’ordre général</a></li>
-    <ol>
-        <li><a href="#packageNpm">Version des packages npm principaux utilisés par l'application</a></li>
-    </ol>
+  <ol>
+    <li><a href="#packageNpm">Version des packages npm principaux utilisés par l'application</a></li>
+  </ol>
   <li><a href="#evolution">Évolution de l'application</a></li>
 </ol>
 
@@ -141,9 +147,9 @@ Il doit pouvoir...
 
 * Se connecter au système et avoir une identité unique.
 
-  * Se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
+* Se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
 
-  * Se connecter grâce à un compte d'un réseau social.
+* Se connecter grâce à un compte d'un réseau social.
 
 * Restaurer le mot de passe en cas de perte.
 
@@ -153,17 +159,17 @@ Il doit pouvoir...
 
 * Sélectionner une page d'annotation existante. 
 
-  * Visualiser les annotations existantes et les textes correspondants.
+* Visualiser les annotations existantes et les textes correspondants.
 
-  * Supprimer une annotation existante.
+* Supprimer une annotation existante.
 
-  * Ajouter une nouvelle annotation à partir d'un texte sélectionné.
+* Ajouter une nouvelle annotation à partir d'un texte sélectionné.
 
-  * Modifier une annotation à partir d'une annotation sélectionnée.
+* Modifier une annotation à partir d'une annotation sélectionnée.
 
-  * Associer plusieurs annotations au même texte.
+* Associer plusieurs annotations au même texte.
 
-  * Associer une annotation avec d'autres annotations.
+* Associer une annotation avec d'autres annotations.
 
 * Contacter son administrateur de projet ou les autres annotateurs au besoin.
 
@@ -173,11 +179,11 @@ Il doit pouvoir...
 
 * Définir le corpus à annoter (téléverser ses documents) qui contient :
 
-  * Un ou plusieurs fichiers qui définissent les types d'entités ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
+* Un ou plusieurs fichiers qui définissent les types d'entités ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
 
-  * Les fichiers texte .txt à annoter
+* Les fichiers texte .txt à annoter
 
-  * Les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi) qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
+* Les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi) qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
 
 * Modifier les annotations de ses projets.
 
@@ -215,7 +221,7 @@ Il doit pouvoir...
 
 <u>Relation avec les autres interfaces</u> : Cette interface en affectera plusieurs, mais surtout l’interface [**3.4**](#3.4).
 
- ### **3.4** Manipulation de projets <a name="3.4"></a>
+### **3.4** Manipulation de projets <a name="3.4"></a>
 
 <u>Interactions</u> : Cette interface permet à un utilisateur de visualiser le fichier, sélectionner et de lui appliquer des annotations qui ont été définies.
 
@@ -275,8 +281,8 @@ Il doit pouvoir...
 5. (?) Ajouter une note.
 6. Appuyer sur "OK".
 7. (X) Cliquer sur l'événement, garder enfoncé et déplacer le curseur sur une autre entité qui deviendra un de ses arguments.
-    1. Choisir le type.
-    2. Appuyer sur "OK".
+1. Choisir le type.
+2. Appuyer sur "OK".
 
 ![Ajouter une entité ou un événement](https://i.imgur.com/Hd9pbw2.png "Ajouter une entité ou un événement")
 <p>Image: Ajouter une entité ou un événement</p>
@@ -389,14 +395,14 @@ Changer la relation.
 
 ```json
 {
-    "entity_types": [
-        {
-            "type": "Person",
-            "labels": [ "Person", "Per" ],
-            "bgColor": "#7fa2ff",
-            "borderColor": "darken"
-        }
-    ]
+  "entity_types": [
+    {
+      "type": "Person",
+      "labels": [ "Person", "Per" ],
+      "bgColor": "#7fa2ff",
+      "borderColor": "darken"
+    }
+  ]
 }
 ```
 
@@ -404,13 +410,13 @@ Changer la relation.
 
 ```json
 {
-    "entity_attribute_types": [
-        {
-            "type": "Notorious",
-            "values": {"Notorious": { "glyph": "★" }},
-            "bool": "Notorious"
-        }
-    ]
+  "entity_attribute_types": [
+    {
+      "type": "Notorious",
+      "values": {"Notorious": { "glyph": "★" }},
+      "bool": "Notorious"
+    }
+  ]
 }
 ```
 
@@ -418,18 +424,18 @@ Changer la relation.
 
 ```json
 {
-    "relation_types": [
-        {
-            "type": "Anaphora",
-            "labels": [ "Anaphora", "Ana" ],
-            "dashArray": "3,3",
-            "color": "purple",
-            "args": [
-                {"role": "Anaphor", "targets": [ "Person" ]},
-                {"role": "Entity",  "targets": [ "Person" ]}
-            ]
-        }
-    ]
+  "relation_types": [
+    {
+      "type": "Anaphora",
+      "labels": [ "Anaphora", "Ana" ],
+      "dashArray": "3,3",
+      "color": "purple",
+      "args": [
+        {"role": "Anaphor", "targets": [ "Person" ]},
+        {"role": "Entity",  "targets": [ "Person" ]}
+      ]
+    }
+  ]
 }
 ```
 
@@ -437,25 +443,25 @@ Changer la relation.
 
 ```json
 {  
-    "event_types": [
+  "event_types": [
+    {
+      "type": "Assassination",
+      "labels": [ "Assassination", "Assas" ],
+      "bgColor": "lightgreen",
+      "borderColor": "darken",
+      "arcs": [
         {
-            "type": "Assassination",
-            "labels": [ "Assassination", "Assas" ],
-            "bgColor": "lightgreen",
-            "borderColor": "darken",
-            "arcs": [
-                {
-                  "type": "Victim",
-                  "labels": [ "Victim", "Vict" ]
-                },
-                {
-                  "type": "Perpetrator",
-                  "labels": [ "Perpetrator", "Perp" ],
-                  "color": "green"
-                }
-            ]
+          "type": "Victim",
+          "labels": [ "Victim", "Vict" ]
+        },
+        {
+          "type": "Perpetrator",
+          "labels": [ "Perpetrator", "Perp" ],
+          "color": "green"
         }
-    ]
+      ]
+    }
+  ]
 }
 ```
 
@@ -466,23 +472,23 @@ Changer la relation.
 
 ```json
 {
-   "text":"Ed O'Kelley was the man who shot the man who shot Jesse James.",
-   "entities":[
-      ["T1", "Person", [[0, 11]]],
-      ["T2", "Person", [[20, 23]]],
-      ["T3", "Person", [[37, 40]]],
-      ["T4", "Person", [[50, 61]]]
-   ],
-   "attributes":[["A1", "Notorious", "T4"]],
-   "relations":[["R1", "Anaphora", [["Anaphor", "T2"], ["Entity", "T1"]]]],
-   "triggers":[
-      ["T5", "Assassination", [[45, 49]]],
-      ["T6", "Assassination", [[28, 32]]]
-   ],
-   "events":[
-      ["E1", "T5", [["Perpetrator", "T3"], ["Victim", "T4"]]],
-      ["E2", "T6", [["Perpetrator", "T2"], ["Victim", "T3"]]]
-   ]
+ "text":"Ed O'Kelley was the man who shot the man who shot Jesse James.",
+ "entities":[
+  ["T1", "Person", [[0, 11]]],
+  ["T2", "Person", [[20, 23]]],
+  ["T3", "Person", [[37, 40]]],
+  ["T4", "Person", [[50, 61]]]
+],
+ "attributes":[["A1", "Notorious", "T4"]],
+ "relations":[["R1", "Anaphora", [["Anaphor", "T2"], ["Entity", "T1"]]]],
+ "triggers":[
+  ["T5", "Assassination", [[45, 49]]],
+  ["T6", "Assassination", [[28, 32]]]
+],
+ "events":[
+  ["E1", "T5", [["Perpetrator", "T3"], ["Victim", "T4"]]],
+  ["E2", "T6", [["Perpetrator", "T2"], ["Victim", "T3"]]]
+]
 }
 ```
 
@@ -500,8 +506,8 @@ En haut de l'interface, on trouvera deux champs, _Projet_ et _Description_, qui 
 ### 5.2 Corpus <a name="5.2"></a>
 
 Cette section permettra : 
- * À l'administrateur de projet d'ajouter de nouveaux fichiers.
- * Aux annotateurs de modifier ces derniers.
+* À l'administrateur de projet d'ajouter de nouveaux fichiers.
+* Aux annotateurs de modifier ces derniers.
 
 5.2.1. En haut de la liste de fichiers, un bouton permettra d'en ajouter des nouveaux, ce qui ouvrira une boite de dialogue avec un champ pour inscrire le nom du fichier, ainsi qu'un endroit où l'utilisateur pourra déposer le fichier à télécharger.
 
@@ -613,157 +619,194 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 
 ## 8. Annotateurs unique ou multiple <a name="annotateurs">
 
-L'application doit être en mesure de gérer les cas où un ou plusieurs annotateurs décident de travailler sur le même texte. 
+  L'application doit être en mesure de gérer les cas où un ou plusieurs annotateurs décident de travailler sur le même texte. 
 
-### 8.1 Annotateur unique <a name="annotateurunique"></a>
+  ### 8.1 Annotateur unique <a name="annotateurunique"></a>
 
-Lorsqu'un annotateur sélectionne un texte spécifique, ce dernier est désormais en contrôle (check-out) du document et lui seul peut ajouter des annotations. Lorsque l'annotateur quitte le document, celui-ci est archivé (check-in) et de nouveau disponible pour tous les autres utilisateurs.
+  Lorsqu'un annotateur sélectionne un texte spécifique, ce dernier est désormais en contrôle (check-out) du document et lui seul peut ajouter des annotations. Lorsque l'annotateur quitte le document, celui-ci est archivé (check-in) et de nouveau disponible pour tous les autres utilisateurs.
 
-### 8.2 Annotateurs multiples  <a name="annotateurmul"></a>
+  ### 8.2 Annotateurs multiples  <a name="annotateurmul"></a>
 
-Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxième utilisateur désire ajouter des annotations sur le même document, l'application doit agir d'une certaine façon. Lorsqu'un premier utilisateur prend le contrôle d'un document et qu'un deuxième demande y avoir accès, tous les deux auront une vue différente.
+  Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxième utilisateur désire ajouter des annotations sur le même document, l'application doit agir d'une certaine façon. Lorsqu'un premier utilisateur prend le contrôle d'un document et qu'un deuxième demande y avoir accès, tous les deux auront une vue différente.
 
-#### 8.2.1 Utilisateur primaire <a name="utilisateurprimaire"></a>
+  #### 8.2.1 Utilisateur primaire <a name="utilisateurprimaire"></a>
 
-- L'utilisateur ayant pris le contrôle du document en premier le gardera.
-- Une notification apparaîtra pour lui mentionner qu'un autre utilisateur désire modifier le document.
+  - L'utilisateur ayant pris le contrôle du document en premier le gardera.
+  - Une notification apparaîtra pour lui mentionner qu'un autre utilisateur désire modifier le document.
 
-#### 8.2.2 Utilisateur secondaire <a name="utilisateursecondaire"></a>
+  #### 8.2.2 Utilisateur secondaire <a name="utilisateursecondaire"></a>
 
-- L'utilisateur ne pourra pas modifier le document tant que l'utilisateur primaire ne l'archive pas.
-- L'utilisateur se verra donner l'option d'ouvrir le document en mode lecture seule (read-only).
+  - L'utilisateur ne pourra pas modifier le document tant que l'utilisateur primaire ne l'archive pas.
+  - L'utilisateur se verra donner l'option d'ouvrir le document en mode lecture seule (read-only).
 
-## 9. Permission <a name="permission"></a>
+  ## 9. Permission <a name="permission"></a>
 
-Une fois qu’un dossier sera créé, l’administrateur du projet pourrait fournir ou restreindre l’accès aux utilisateurs à son contenu. Par exemple, celui-ci peut fournir l’accès au site aux seuls membres de son équipe, à tout le monde (par défaut) ou le restreindre à certains. Pour utiliser les autorisations, la méthode la plus simple consiste à utiliser les groupes et niveaux d’autorisations par défaut, qui couvrent les scénarios les plus fréquents. Si l’administrateur du projet le souhaite, il peut définir des autorisations affinées en plus des niveaux par défaut.
+  Une fois qu’un dossier sera créé, l’administrateur du projet pourrait fournir ou restreindre l’accès aux utilisateurs à son contenu. Par exemple, celui-ci peut fournir l’accès au site aux seuls membres de son équipe, à tout le monde (par défaut) ou le restreindre à certains. Pour utiliser les autorisations, la méthode la plus simple consiste à utiliser les groupes et niveaux d’autorisations par défaut, qui couvrent les scénarios les plus fréquents. Si l’administrateur du projet le souhaite, il peut définir des autorisations affinées en plus des niveaux par défaut.
 
-### 9.1 Les différents niveaux d'autorisations <a name="diffniveau"></a>
+  ### 9.1 Les différents niveaux d'autorisations <a name="diffniveau"></a>
 
-<mark>Contrôle total</mark>  
+  <mark>Contrôle total</mark>  
 
->Contient toutes les autorisations disponibles (autorisation par défaut).
-<mark>Modifier</mark>  
+  >Contient toutes les autorisations disponibles (autorisation par défaut).
+  <mark>Modifier</mark>  
 
->Afficher, ajouter, mettre à jour et supprimer des éléments du document d’annotation et des documents. 
+  >Afficher, ajouter, mettre à jour et supprimer des éléments du document d’annotation et des documents. 
 
-<mark>Accès limité</mark>  
+  <mark>Accès limité</mark>  
 
->Permet à un utilisateur ou à un groupe de parcourir une page ou un dossier, pour accéder à un document de contenu spécifique, lorsqu’il ne dispose pas d'autorisations nécessaires pour ouvrir ou modifier d’autres éléments du site ou du dossier.	
+  >Permet à un utilisateur ou à un groupe de parcourir une page ou un dossier, pour accéder à un document de contenu spécifique, lorsqu’il ne dispose pas d'autorisations nécessaires pour ouvrir ou modifier d’autres éléments du site ou du dossier.	
 
-<mark>Lecture</mark>  
+  <mark>Lecture</mark>  
 
->Afficher des pages, des documents et des dossiers de documents existants et télécharger des documents.	
+  >Afficher des pages, des documents et des dossiers de documents existants et télécharger des documents.	
 
-<mark>Lecture seule</mark> 
+  <mark>Lecture seule</mark> 
 
->Afficher des pages, des éléments ou des documents.
-Ces derniers ne peuvent être ni téléchargés ni modifiés. 
+  >Afficher des pages, des éléments ou des documents.
+  Ces derniers ne peuvent être ni téléchargés ni modifiés. 
 
-### 9.2 Les groupes <a name="lesgroupes"></a>
+  ### 9.2 Les groupes <a name="lesgroupes"></a>
 
-Les niveaux d’autorisation peuvent aussi fonctionner en utilisant des groupes.
-Un groupe est un ensemble d’utilisateurs qui disposent tous du même niveau d’autorisation. 
-Les différents groupes sont:
+  Les niveaux d’autorisation peuvent aussi fonctionner en utilisant des groupes.
+  Un groupe est un ensemble d’utilisateurs qui disposent tous du même niveau d’autorisation. 
+  Les différents groupes sont:
 
-<mark> Visiteurs (lecture)</mark>  
+  <mark> Visiteurs (lecture)</mark>  
 
->Ce niveau inclut les autorisations suivantes :
-- Ouvrir.
-- Afficher les éléments, les versions et les pages des applications.
-- Parcourir les informations concernant les utilisateurs.
+  >Ce niveau inclut les autorisations suivantes :
+  - Ouvrir.
+  - Afficher les éléments, les versions et les pages des applications.
+  - Parcourir les informations concernant les utilisateurs.
 
-<mark>Annotateur(trice)s (modifier)</mark>  
->Ce niveau inclut toutes les autorisations Lecture, plus les suivantes :
-- Afficher, ajouter, mettre à jour et supprimer des éléments.
-- Ajouter, modifier et supprimer des éléments.
+  <mark>Annotateur(trice)s (modifier)</mark>  
+  >Ce niveau inclut toutes les autorisations Lecture, plus les suivantes :
+  - Afficher, ajouter, mettre à jour et supprimer des éléments.
+  - Ajouter, modifier et supprimer des éléments.
+
+## 10. Identification des structures CollData et DocData <a name="structures"></a>
+
+  Dans cette section, nous identifions précisément les strutures CollData et DocData. Ces 
+  structures peuvent êtres considérés commme complexes. L'objectif est d'implémenter les classes en typescript.
+
+### 10.1. Structure de Colldata <a name="colldata"></a>
+
+  ```json
+
+    Class CollData {
+      entites : Entity[]; //Remplace entity_types
+      relations : Relation[] //Remplace relation_types
+      events : Event[] //Remplace event_types
+      entityAttributes : Attribute[] // Remplace entity_attribute_types
+      eventAttributes : Attribute[] //Remplace event_attribute_types
+      relationAttribute : Attribute[] //Remplace relation_attribute_types
+    }
+
+  ```
+
+  Les méthodes à implanter sont les getters, les setters ainsi que des fonctions d'ajout et de retrait pour les différents types.
+
+  Il faut considérer une fonction "toJSON" afin de faciliter le passage de la structure comme paramètre à BRAT.
+
+  La structure de donnée Project doit contenir une variable colData de type ColData.
 
 
-<mark>Administrateur(trice)s du projet (Contrôle total)</mark>  
+### 10.2. Struture de DocData <a name="docdata"></a>
 
->Ce niveau inclut toutes les autorisations.
+  Dû à la complexité de DocData, nous allons éviter de créer une classe Typescript. Nous pouvons
+  sauvegarder l'objet DocData en utilisant JSON.stringify et l'insérer l'objet Projet.
 
-# III Glossaire <a name="glossaire"></a>
 
-* Administrateur de projet
+### 10.3. Connections <a name="connection"></a>
+
+  Finalement, lorsque Annotateur est mis en action, il faut que celui-ci charge BRAT avec colData et docData sauvegardés dans le projet. Ceci met fin aux tâches proposés de la section 10.
+
+
+  <mark>Administrateur(trice)s du projet (Contrôle total)</mark>  
+
+  >Ce niveau inclut toutes les autorisations.
+
+  # III Glossaire <a name="glossaire"></a>
+
+  * Administrateur de projet
 
   > Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
 
-* Administrateur de système
+  * Administrateur de système
 
   > Celui-ci peut ajouter des administrateurs de projet et il est responsable des considérations techniques du système (p. ex. régler les problèmes de connexion, etc.)
 
-* Annotateur
+  * Annotateur
 
   > Un utilisateur ayant les droits d’accès à un corpus qui ajoute des annotations aux documents du corpus selon les catégories d’annotations appartenant au projet. Tous les privilèges accordés aux lecteurs sont étendus aux annotateurs.
 
-* <mark>Annotation </mark>
+  * <mark>Annotation </mark>
 
-    > Une annotation est l’information ajoutée au texte qui amène plus de précision et fait des liens avec des concepts sans changer le contenu du texte initial.
+  > Une annotation est l’information ajoutée au texte qui amène plus de précision et fait des liens avec des concepts sans changer le contenu du texte initial.
 
   * <mark>Entité</mark>
 
-      > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composée de mots qui a un début et une fin, qui peut être référencée par d’autre annotation.
+  > Représente une abstraction que l'on considère comme une réalité. Une entité est une section de texte composée de mots qui a un début et une fin, qui peut être référencée par d’autre annotation.
 
   * <mark>Type</mark>
 
-      > Un type est un nom qu'on donne à une entité pour la catégoriser (ex. personne, pays).
+  > Un type est un nom qu'on donne à une entité pour la catégoriser (ex. personne, pays).
 
   * Relation
 
-      > Permet une liaison binaire entre entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble. La relation peut être unilatérale et bilatérale.
+  > Permet une liaison binaire entre entités pour représenter une influence, une dépendance ou de l’information sur le lien qui unit plusieurs entités ensemble. La relation peut être unilatérale et bilatérale.
 
   * <mark>Attribut</mark>
 
-      > Permet l'ajout d'informations sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elles est célèbre, on y ajouterait l'attribut "Célèbre". Elle peut aussi avoir une valeur.
+  > Permet l'ajout d'informations sur une entité. Par exemple, on pourrait avoir un texte contenant trois instances de l'entité "Personne". Si l'une d'entre elles est célèbre, on y ajouterait l'attribut "Célèbre". Elle peut aussi avoir une valeur.
 
   * Événement
 
-      > Définit une relation n-aire entre des annotations (entité ou événement) où chaque relation est accompagnée d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
+  > Définit une relation n-aire entre des annotations (entité ou événement) où chaque relation est accompagnée d'un type. Un événement sert à marquer des choses qui se sont produites dans un texte.
 
-* Corpus
+  * Corpus
 
   > L’ensemble des utilisateurs (administrateur, annotateurs), des catégories d’annotation et des textes qui sont associés au même projet.
 
-* Lecteur
+  * Lecteur
 
   > Un utilisateur quelconque qui accède à la partie publique de l’application via le web.
 
-* Projet
+  * Projet
 
   > Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet.
 
-* Texte de corpus
+  * Texte de corpus
 
   > Le fichier texte ou le fichier du format UIMA.
 
-# IV Contraintes d’ordre général <a name="contraintes"></a>
+  # IV Contraintes d’ordre général <a name="contraintes"></a>
 
-* Tout le cheminement (cahier de charges, plan de tests, code, ...) doit être partagé sur GitHub.
+  * Tout le cheminement (cahier de charges, plan de tests, code, ...) doit être partagé sur GitHub.
 
-* L'application doit fonctionner au moins sur les navigateurs Chrome et Firefox.
+  * L'application doit fonctionner au moins sur les navigateurs Chrome et Firefox.
 
-* L'application sera développée en utilisant la plateforme de développement Firebase.
+  * L'application sera développée en utilisant la plateforme de développement Firebase.
 
-## 1. Version des packages npm principaux utilisés par l'application : <a name="packageNpm"></a>
+  ## 1. Version des packages npm principaux utilisés par l'application : <a name="packageNpm"></a>
 
-| Nom              | Version     |
-| ---------------- | ----------- |
-| Angular          | 5.2.9       |
-| Angular Material | 5.2.4       |
-| ng-bootstrap     | 1.0.0       |
-| AngularFire2     | 5.0.0-rc.4  |
-| Firebase         | 4.10.1      |
-| ngx-file-drop    | 2.0.5       |
-| rxjs             | 5.5.2       |
-| tslint           | 5.9.1       |
-| Typescript       | 2.4.2 < 2.7 |
+  | Nom              | Version     |
+  | ---------------- | ----------- |
+  | Angular          | 5.2.9       |
+  | Angular Material | 5.2.4       |
+  | ng-bootstrap     | 1.0.0       |
+  | AngularFire2     | 5.0.0-rc.4  |
+  | Firebase         | 4.10.1      |
+  | ngx-file-drop    | 2.0.5       |
+  | rxjs             | 5.5.2       |
+  | tslint           | 5.9.1       |
+  | Typescript       | 2.4.2 < 2.7 |
 
-# V Évolution de l'application <a name="evolution"></a>
+  # V Évolution de l'application <a name="evolution"></a>
 
-* Traitement des situations où deux annotateurs ne sont pas en accord (e.g. niveau de certitude).
-* Implémenter un système qui donne la possibilité d’insert une image et de l'annoter soit dans un corpus seul ou dans le même corpus.
-* Implémente un ensemble complet de fonctions de recherche d’un mot ou d’une phrase dans tous les corpus ou dans un seul. 
-* Implémenter un système qui donne plus d’information sur l’annotation. Des informations supplémentaires recherchées dans le net.
-                                       ![bratinfo](https://preview.ibb.co/hrNMR9/brat.jpg)
-              
-           Popup montrant des informations supplémentaires de Wikipedia pour une annotation 
+  * Traitement des situations où deux annotateurs ne sont pas en accord (e.g. niveau de certitude).
+  * Implémenter un système qui donne la possibilité d’insert une image et de l'annoter soit dans un corpus seul ou dans le même corpus.
+  * Implémente un ensemble complet de fonctions de recherche d’un mot ou d’une phrase dans tous les corpus ou dans un seul. 
+  * Implémenter un système qui donne plus d’information sur l’annotation. Des informations supplémentaires recherchées dans le net.
+  ![bratinfo](https://preview.ibb.co/hrNMR9/brat.jpg)
+
+  Popup montrant des informations supplémentaires de Wikipedia pour une annotation 
