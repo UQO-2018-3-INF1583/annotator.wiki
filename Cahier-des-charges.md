@@ -492,6 +492,22 @@ Changer la relation.
 }
 ```
 
+### 4.3 Filtrer des annotations <a name="4.3"></a>
+
+Cette section spécifie le fonctionnement des filtres disponibles dans l'interface d'édition d'un document.
+Afin de faciliter la revue et le visionnement des annotations, des options de filtrage devront être offertes aux annotateurs et lecteurs.
+
+#### 4.3.1 Éléments de l'interface graphique <a name="4.3.1"></a>
+
+- À droite dans l'écran se trouvent les filtres offerte pour le document ouvert, soit les entités, les relations et les événements.
+- À chaque filtre, une case est cochée par défaut, indiquant que les annotations de ce genre sont affichées.
+- En décochant une case, les annotations de ce genre deviennent entièrement masquées.
+
+#### 4.3.2 Logique de sélection <a name="4.3.2"></a>
+
+La logique entre les cases cochées est AND pour les relations. Si on a un élément deux éléments de types A et B de relation Y, on doit choisir d'afficher les types A, B et la relation Y pour voir l'annotation de la relation.
+
+
 ## 5. Gestion de projet <a name="gestiondeprojets"></a>
 
 Cette section des spécifications se concentrera sur l'interface de gestion de projet, où l'administrateur de projet aura la possibilité de fournir les données de collection du projet.
