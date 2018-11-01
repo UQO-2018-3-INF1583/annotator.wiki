@@ -737,7 +737,7 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 ### 10.2. Struture de DocData <a name="docdata"></a>
 
   Dû à la complexité de DocData, nous allons éviter de créer une classe Typescript. Nous pouvons
-  sauvegarder l'objet DocData en utilisant JSON.stringify et l'insérer l'objet Projet.
+  sauvegarder l'objet DocData en utilisant JSON.stringify et l'insérer dans l'objet Projet.
 
 
 ### 10.3. Connections <a name="connection"></a>
