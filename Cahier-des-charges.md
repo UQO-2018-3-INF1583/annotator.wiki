@@ -39,6 +39,7 @@
         <li type="1"><a href="#ajouteruneannotation">Ajouter une annotation</a></li>
         <li type="1"><a href="#modifieruneannotation">Modifier une annotation</a></li>
         <li type="1"><a href="#supprimeruneannotation">Supprimer une annotation</a></li>
+        <li type="1"><a href="#43-filtrer-des-annotations-">Filtrer des annotations</a></li>
       </ol>
       <li type="1"><a href="#donnees"s>Donnees</a></li>
       <li type="1"><a href="#structures"s>Structures CollData et DocData</a></li>
@@ -494,6 +495,7 @@ Changer la relation.
 
 ### 4.3 Filtrer des annotations <a name="4.3"></a>
 
+
 Cette section spécifie le fonctionnement des filtres disponibles dans l'interface d'édition d'un document.
 Afin de faciliter la revue et le visionnement des annotations, des options de filtrage devront être offertes aux annotateurs et lecteurs.
 
@@ -502,6 +504,8 @@ Afin de faciliter la revue et le visionnement des annotations, des options de fi
 - À droite dans l'écran se trouvent les filtres offerte pour le document ouvert, soit les entités, les relations et les événements.
 - À chaque filtre, une case est cochée par défaut, indiquant que les annotations de ce genre sont affichées.
 - En décochant une case, les annotations de ce genre deviennent entièrement masquées.
+
+![Implémentation des filtres dans l'interface](https://i.imgur.com/OOq8bqs.jpg)
 
 #### 4.3.2 Logique de sélection <a name="4.3.2"></a>
 
