@@ -703,10 +703,14 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
   - Afficher, ajouter, mettre à jour et supprimer des éléments.
   - Ajouter, modifier et supprimer des éléments.
 
+ <mark>Administrateur(trice)s du projet (Contrôle total)</mark>  
+
+  >Ce niveau inclut toutes les autorisations.
+
 ## 10. Identification des structures CollData et DocData <a name="structures"></a>
 
   Dans cette section, nous identifions précisément les strutures CollData et DocData. Ces 
-  structures peuvent êtres considérés commme complexes. L'objectif est d'implémenter les classes en typescript.
+  structures peuvent êtres considérés comme complexes. L'objectif est d'implémenter les classes en typescript.
 
 ### 10.1. Structure de Colldata <a name="colldata"></a>
 
@@ -740,10 +744,6 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 
   Finalement, lorsque Annotateur est mis en action, il faut que celui-ci charge BRAT avec colData et docData sauvegardés dans le projet. Ceci met fin aux tâches proposés de la section 10.
 
-
-  <mark>Administrateur(trice)s du projet (Contrôle total)</mark>  
-
-  >Ce niveau inclut toutes les autorisations.
 
   # III Glossaire <a name="glossaire"></a>
 
