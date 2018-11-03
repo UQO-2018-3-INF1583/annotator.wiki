@@ -190,6 +190,8 @@ Il doit pouvoir...
 
 * Ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
+* Modifier les informations des utilisateurs actuels (annotateurs) de projet.
+
 * Contacter un administrateur de système au besoin.
 
 #### 2.1.4 Administrateur du système <a name="system"></a>
@@ -545,7 +547,9 @@ Cette section permettra aux administrateurs de déterminer les catégories dispo
 
 5.3.3. Un bouton sur chaque ligne permettra la suppression de la catégorie.
 
-5.3.4. Les catégories dans la liste seront disponibles dans l'interface de Brat comme _entity_
+5.3.4. Un bouton sur chaque ligne permettra la modification de la catégorie.
+
+5.3.5. Les catégories dans la liste seront disponibles dans l'interface de Brat comme _entity_
 
 ### 5.4 Attributs <a name="5.4"></a>
 
@@ -557,7 +561,9 @@ Cette section permettra aux administrateurs de déterminer les attributs disponi
 
 5.4.3. Un bouton sur chaque ligne permettra la suppression de l'attribut.
 
-5.4.4. La liste des attributs sera disponible dans l'interface de Brat comme _attributs_ sur l'_entity_ correspondant à la catégorie associée.
+5.4.4. Un bouton sur chaque ligne permettra la modification de l'attribut.
+
+5.4.5. La liste des attributs sera disponible dans l'interface de Brat comme _attributs_ sur l'_entity_ correspondant à la catégorie associée.
 
 ### 5.5 Relations <a name="5.5"></a>
 
