@@ -632,6 +632,7 @@ Exemple
 6.2.1 Grâce à une option, l'interface peut afficher à côté de chaque annotation dans le texte le nom de l'utilisateur l'ayant créé.
 
 ![options : nom d'utilisateur](https://i.imgur.com/8NII2qh.jpg)
+Mock-up : affichage du nom de l'utilisateur ayant créé l'annotation.
 
 6.2.2 L'application permet de consulter l'historique complet des annotations pour un texte dans un format détaillé. Peut être affiché dans la même page que le texte.
 
