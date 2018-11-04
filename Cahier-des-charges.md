@@ -547,7 +547,7 @@ Cette section permettra aux administrateurs de déterminer les catégories dispo
 
 5.3.3. Un bouton sur chaque ligne permettra la suppression de la catégorie.
 
-5.3.4. Un bouton sur chaque ligne permettra la modification de la catégorie.
+5.3.4. Un bouton sur chaque ligne permettra la modification de la catégorie (nom, couleur ou catégorie).
 
 5.3.5. Les catégories dans la liste seront disponibles dans l'interface de Brat comme _entity_
 
@@ -561,7 +561,7 @@ Cette section permettra aux administrateurs de déterminer les attributs disponi
 
 5.4.3. Un bouton sur chaque ligne permettra la suppression de l'attribut.
 
-5.4.4. Un bouton sur chaque ligne permettra la modification de l'attribut.
+5.4.4. Un bouton sur chaque ligne permettra la modification de l'attribut (nom, symbole ou catégorie).
 
 5.4.5. La liste des attributs sera disponible dans l'interface de Brat comme _attributs_ sur l'_entity_ correspondant à la catégorie associée.
 
@@ -575,7 +575,9 @@ Cette section permettra aux administrateurs de déterminer les relations disponi
 
 5.5.3. Un bouton sur chaque ligne permettra la suppression de la relation.
 
-5.5.4. Les relations dans la liste seront disponibles dans l'interface de Brat comme _relations_ sur les _entity_ correspondants aux catégories associées.
+5.5.4. Un bouton sur chaque ligne permettra la modification de la relation (nom, couleur ou catégories).
+
+5.5.5. Les relations dans la liste seront disponibles dans l'interface de Brat comme _relations_ sur les _entity_ correspondants aux catégories associées.
 
 ### 5.6 Événements <a name="5.6"></a>
 
@@ -587,7 +589,9 @@ Cette section permettra aux administrateurs de déterminer les événements disp
 
 5.6.3. Un bouton sur chaque ligne permettra la suppression de l'événement.
 
-5.6.4. Les événements dans la liste seront disponibles dans l'interface de Brat comme _events_
+5.6.4. Un bouton sur chaque ligne permettra la modification de l'événement (nom, couleur ou catégories).
+
+5.6.5. Les événements dans la liste seront disponibles dans l'interface de Brat comme _events_
 
 ### 5.7 Annotateurs et Administrateurs <a name="5.7"></a>
 
