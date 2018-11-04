@@ -84,6 +84,7 @@
     <ol>
       <li type="1"><a href="#diffniveau">Les différents niveaux d'autorisations</a></li>
       <li type="1"><a href="#lesgroupes">Les groupes</a></li>
+      <li type="1"><a href="#assignations">Assignation</a></li>
     </ol>
   </ol>
   
@@ -719,6 +720,15 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
  <mark>Administrateur(trice)s du projet (Contrôle total)</mark>  
 
   >Ce niveau inclut toutes les autorisations.
+
+### 9.3 Assignation <a name="assignations"></a>
+
+La plateforme doit proposer un outil de gestion des groupes au sein des projets. Il doit ainsi être possible de créer, nommer et supprimer des groupes. Une fois créé, le niveau d’autorisation pour le groupe doit être défini (visiteur/annotateur/administrateur).
+Il est ensuite possible d’ajouter ou de supprimer des utilisateurs via leur adresse courriel.  
+
+Pour gérer plus finement les affectations d’autorisations, il est possible de gérer les utilisateurs au cas par cas. 
+Par défaut, les projets étant publics, il faut proposer un bouton dans la gestion des permissions pour restreindre totalement l’accès au projet. 
+Il est ensuite possible d’ajouter ou de supprimer des utilisateurs, en leur affectant un certain niveau de droit (contrôle total/accès limité/lecture/lecture seule). 
 
 ## 10. Identification des structures CollData et DocData <a name="structures"></a>
 
