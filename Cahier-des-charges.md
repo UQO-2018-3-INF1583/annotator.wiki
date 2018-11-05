@@ -639,6 +639,16 @@ Mock-up : affichage du nom de l'utilisateur ayant créé l'annotation.
 
 6.2.2 L'application permet de consulter l'historique complet des annotations pour un texte dans un format détaillé. Peut être affiché dans la même page que le texte.
 
+6.2.2.1 Il s’agit ici d’afficher l’ensemble des entrées (ajout, suppression ou modification) appliquées à toutes les annotations pour un texte donné.
+
+6.2.2.2 Un historique complet devra comprendre les informations suivantes.
+- Date et heure de la modification
+- Identifiant unique de l'annotation
+- Nom de l'utilisateur
+- Action apportée (exemple: ajout, supprime, modifie)
+- Nom de l'utilisateur l'ayant créé l’annotation
+- Le chemin du fichier log à la base de données
+
 ## 7. Gestion des pages d'annotation<a name="Gestiondespages"></a>
 
 Cette section se concentrera sur l'interface de gestion des pages d'annotation, où les annotateurs auront la possibilité de créer ou de sélectionner une page d'annotation. L'annotateur sera alors dirigé vers le projet à annoter.
