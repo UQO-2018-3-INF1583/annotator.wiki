@@ -190,6 +190,8 @@ Il doit pouvoir...
 
 * Modifier les annotations de ses projets.
 
+* Supprimer les annotations de ses projets ou valider les annotations qui conviennent et conserver l'historique de toutes les annotations.
+
 * Ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
 * Modifier les informations des utilisateurs actuels (annotateurs) de projet.
