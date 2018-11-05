@@ -648,6 +648,12 @@ Mock-up : affichage du nom de l'utilisateur ayant créé l'annotation.
 - Action apportée (exemple: ajout, supprime, modifie)
 - Nom de l'utilisateur l'ayant créé l’annotation
 - Le chemin du fichier log à la base de données
+Exemple
+
+| Date et heure       | AnnotationID | User     | Action   | Owner    |       File          |
+| ------------------- | ------------ | -------- | -------- | -------- | --------------------|
+| 2018-10-08 19:24:24 | bc32hk       | slaroche | modified | Oswald   | /var/log/access.log |
+
 
 ## 7. Gestion des pages d'annotation<a name="Gestiondespages"></a>
 
