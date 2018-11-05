@@ -392,6 +392,23 @@ Changer la relation.
 1. Double-cliquer sur une annotation.
 2. Appuyer sur "Delete".
 
+### 4.1.4 Filtrer des annotations <a name="4.1.4"></a>
+
+Cette section spécifie le fonctionnement des filtres disponibles dans l'interface d'édition d'un document.
+Afin de faciliter la revue et le visionnement des annotations, des options de filtrage devront être offertes aux annotateurs et lecteurs.
+
+#### 4.1.4.1 Éléments de l'interface graphique <a name="4.3.1"></a>
+
+- À droite dans l'écran se trouvent les filtres offerte pour le document ouvert, soit les entités, les relations et les événements.
+- À chaque filtre, une case est cochée par défaut, indiquant que les annotations de ce genre sont affichées.
+- En décochant une case, les annotations de ce genre deviennent entièrement masquées.
+
+![Implémentation des filtres dans l'interface](https://i.imgur.com/OOq8bqs.jpg)
+
+#### 4.1.4.2 Logique de sélection <a name="4.3.2"></a>
+
+La logique entre les cases cochées est AND pour les relations. Si on a un élément deux éléments de types A et B de relation Y, on doit choisir d'afficher les types A, B et la relation Y pour voir l'annotation de la relation.
+
 ### 4.2 <mark>Donnees<a name="donnees"></a></mark>
 
 [Reference](http://brat.nlplab.org/embed.html)
@@ -499,23 +516,42 @@ Changer la relation.
 }
 ```
 
-### 4.3 Filtrer des annotations <a name="4.3"></a>
+## 4.3. Identification des structures CollData et DocData <a name="structures"></a>
+
+  Dans cette section, nous identifions précisément les strutures CollData et DocData. Ces
+  structures peuvent êtres considérés comme complexes. L'objectif est d'implémenter les classes en typescript.
+
+### 4.3.1. Structure de Colldata <a name="colldata"></a>
+
+  ```
+
+    Class CollData {
+      entites : Entity[]; //Remplace entity_types
+      relations : Relation[] //Remplace relation_types
+      events : Event[] //Remplace event_types
+      entityAttributes : Attribute[] // Remplace entity_attribute_types
+      eventAttributes : Attribute[] //Remplace event_attribute_types
+      relationAttribute : Attribute[] //Remplace relation_attribute_types
+    }
+
+  ```
+
+  Les méthodes à implanter sont les getters, les setters ainsi que des fonctions d'ajout et de retrait pour les différents types.
+
+  Il faut considérer une fonction "toJSON" afin de faciliter la transition en tant que paramètre de BRAT.
+
+  La structure de donnée Project doit contenir une variable colData de type ColData.
 
 
-Cette section spécifie le fonctionnement des filtres disponibles dans l'interface d'édition d'un document.
-Afin de faciliter la revue et le visionnement des annotations, des options de filtrage devront être offertes aux annotateurs et lecteurs.
+### 4.3.2. Struture de DocData <a name="docdata"></a>
 
-#### 4.3.1 Éléments de l'interface graphique <a name="4.3.1"></a>
+  Dû à la complexité de DocData, nous allons éviter de créer une classe Typescript. Nous pouvons
+  sauvegarder l'objet DocData en utilisant JSON.stringify et l'insérer dans l'objet Projet.
 
-- À droite dans l'écran se trouvent les filtres offerte pour le document ouvert, soit les entités, les relations et les événements.
-- À chaque filtre, une case est cochée par défaut, indiquant que les annotations de ce genre sont affichées.
-- En décochant une case, les annotations de ce genre deviennent entièrement masquées.
 
-![Implémentation des filtres dans l'interface](https://i.imgur.com/OOq8bqs.jpg)
+### 4.3.3 Connections <a name="connection"></a>
 
-#### 4.3.2 Logique de sélection <a name="4.3.2"></a>
-
-La logique entre les cases cochées est AND pour les relations. Si on a un élément deux éléments de types A et B de relation Y, on doit choisir d'afficher les types A, B et la relation Y pour voir l'annotation de la relation.
+  Finalement, lorsque Annotateur est mis en action, il faut que celui-ci charge BRAT avec colData et docData sauvegardés dans le projet. Ceci met fin aux tâches proposés de la section 10.
 
 
 ## 5. Gestion de projet <a name="gestiondeprojets"></a>
@@ -754,43 +790,6 @@ Il est ensuite possible d’ajouter ou de supprimer des utilisateurs via leur ad
 Pour gérer plus finement les affectations d’autorisations, il est possible de gérer les utilisateurs au cas par cas.
 Par défaut, les projets étant publics, il faut proposer un bouton dans la gestion des permissions pour restreindre totalement l’accès au projet.
 Il est ensuite possible d’ajouter ou de supprimer des utilisateurs, en leur affectant un certain niveau de droit (contrôle total/accès limité/lecture/lecture seule).
-
-## 10. Identification des structures CollData et DocData <a name="structures"></a>
-
-  Dans cette section, nous identifions précisément les strutures CollData et DocData. Ces
-  structures peuvent êtres considérés comme complexes. L'objectif est d'implémenter les classes en typescript.
-
-### 10.1. Structure de Colldata <a name="colldata"></a>
-
-  ```
-
-    Class CollData {
-      entites : Entity[]; //Remplace entity_types
-      relations : Relation[] //Remplace relation_types
-      events : Event[] //Remplace event_types
-      entityAttributes : Attribute[] // Remplace entity_attribute_types
-      eventAttributes : Attribute[] //Remplace event_attribute_types
-      relationAttribute : Attribute[] //Remplace relation_attribute_types
-    }
-
-  ```
-
-  Les méthodes à implanter sont les getters, les setters ainsi que des fonctions d'ajout et de retrait pour les différents types.
-
-  Il faut considérer une fonction "toJSON" afin de faciliter la transition en tant que paramètre de BRAT.
-
-  La structure de donnée Project doit contenir une variable colData de type ColData.
-
-
-### 10.2. Struture de DocData <a name="docdata"></a>
-
-  Dû à la complexité de DocData, nous allons éviter de créer une classe Typescript. Nous pouvons
-  sauvegarder l'objet DocData en utilisant JSON.stringify et l'insérer dans l'objet Projet.
-
-
-### 10.3. Connections <a name="connection"></a>
-
-  Finalement, lorsque Annotateur est mis en action, il faut que celui-ci charge BRAT avec colData et docData sauvegardés dans le projet. Ceci met fin aux tâches proposés de la section 10.
 
 
   # III Glossaire <a name="glossaire"></a>
