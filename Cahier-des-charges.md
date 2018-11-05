@@ -536,7 +536,7 @@ La logique entre les cases cochées est AND pour les relations. Si on a un élé
 
   ```
 
-  Les méthodes à implanter sont les getters, les setters ainsi que des fonctions d'ajout et de retrait pour les différents types.
+  Les méthodes à implémenter sont les getters, les setters ainsi que des fonctions d'ajout et de retrait pour les différents types.
 
   Il faut considérer une fonction "toJSON" afin de faciliter la transition en tant que paramètre de BRAT.
 
