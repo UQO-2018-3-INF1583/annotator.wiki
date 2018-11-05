@@ -724,14 +724,13 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 
   - L'utilisateur ayant pris le contrôle du document en premier le gardera.
   - Une notification apparaîtra pour lui mentionner qu'un autre utilisateur désire modifier le document.
-  - Un espace texte afin de donner l'option d'envoyer un message à l'utilisateur secondaire qui est en attente.
 
   #### 8.2.2 Utilisateur secondaire <a name="utilisateursecondaire"></a>
 
   - L'utilisateur ne pourra pas modifier le document tant que l'utilisateur primaire ne l'archive pas.
   - L'utilisateur se verra donner l'option d'ouvrir le document en mode lecture seule (read-only).
-  - Création d'un file d'attente afin d'obtenir une certaine assurance d'un temps d'annotation.
-  - Lorsque le document est archivé, le premier utilisateur dans la file d'attente reçoit un notification.
+  - Création d'une file d'attente afin d'obtenir une certaine assurance d'un temps d'annotation.
+  - Lorsque le document est archivé, le premier utilisateur dans la file d'attente reçoit une notification lui disant que le document est disponible et s'il veut y accéder. Pendant ce temps, le document devra être réserver pour le permettre à l'utilisateur d'effectuer sont choix.
 
 
   ## 9. Permission <a name="permission"></a>
