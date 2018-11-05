@@ -642,12 +642,12 @@ Mock-up : affichage du nom de l'utilisateur ayant créé l'annotation.
 6.2.2.1 Il s’agit ici d’afficher l’ensemble des entrées (ajout, suppression ou modification) appliquées à toutes les annotations pour un texte donné.
 
 6.2.2.2 Un historique complet devra comprendre les informations suivantes.
-- Date et heure de la modification
-- Identifiant unique de l'annotation
-- Nom de l'utilisateur
-- Action apportée (exemple: ajout, supprime, modifie)
-- Nom de l'utilisateur l'ayant créé l’annotation
-- Le chemin du fichier log à la base de données
+- Date et heure de la modification.
+- Identifiant unique de l'annotation.
+- Nom de l'utilisateur.
+- Action apportée (exemple: ajout, supprime, modifie).
+- Nom de l'utilisateur l'ayant créé l’annotation.
+- Le chemin du fichier log à la base de données.
 Exemple
 
 | Date et heure       | AnnotationID | User     | Action   | Owner    |       File          |
