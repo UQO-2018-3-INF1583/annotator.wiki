@@ -551,7 +551,7 @@ La logique entre les cases cochées est AND pour les relations. Si on a un élé
 
 ### 4.3.3 Connections <a name="connection"></a>
 
-  Finalement, lorsque Annotateur est mis en action, il faut que celui-ci charge BRAT avec colData et docData sauvegardés dans le projet. Ceci met fin aux tâches proposés de la section 10.
+  Finalement, lorsque Annotateur est mis en action, il faut que celui-ci charge BRAT avec colData et docData sauvegardés dans le projet.
 
 
 ## 5. Gestion de projet <a name="gestiondeprojets"></a>
