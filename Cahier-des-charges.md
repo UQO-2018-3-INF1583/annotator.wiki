@@ -392,7 +392,7 @@ Changer la relation.
 1. Double-cliquer sur une annotation.
 2. Appuyer sur "Delete".
 
-### 4.1.4 Filtrer des annotations <a name="4.1.4"></a>
+### 4.1.4 Filtrer des annotations <a name="43-filtrer-des-annotations-"></a>
 
 Cette section spécifie le fonctionnement des filtres disponibles dans l'interface d'édition d'un document.
 Afin de faciliter la revue et le visionnement des annotations, des options de filtrage devront être offertes aux annotateurs et lecteurs.
