@@ -87,7 +87,7 @@
       <li type="1"><a href="#assignations">Assignation</a></li>
     </ol>
   </ol>
-  
+
   <li><a href="#glossaire">Glossaire</a></li>
   <li><a href="#contraintes">Contraintes d’ordre général</a></li>
   <ol>
@@ -160,7 +160,7 @@ Il doit pouvoir...
 
 * Créer une nouvelle page d'annotation.
 
-* Sélectionner une page d'annotation existante. 
+* Sélectionner une page d'annotation existante.
 
 * Visualiser les annotations existantes et les textes correspondants.
 
@@ -297,8 +297,8 @@ Il doit pouvoir...
 ##### Relation
 
 1.  Cibler les entités qu’on veut mettre en relation.
-2.	Cliquer sur la 1ere l'entité, garder enfoncé et déplacer le curseur sur l’autre entité. 
-3.	Choisir le type de relation. 
+2.	Cliquer sur la 1ere l'entité, garder enfoncé et déplacer le curseur sur l’autre entité.
+3.	Choisir le type de relation.
 4.	Appuyer sur "ok"
 
 
@@ -531,7 +531,7 @@ En haut de l'interface, on trouvera deux champs, _Projet_ et _Description_, qui 
 
 ### 5.2 Corpus <a name="5.2"></a>
 
-Cette section permettra : 
+Cette section permettra :
 * À l'administrateur de projet d'ajouter de nouveaux fichiers.
 * Aux annotateurs de modifier ces derniers.
 
@@ -674,7 +674,7 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 
 ## 8. Annotateurs unique ou multiple <a name="annotateurs">
 
-  L'application doit être en mesure de gérer les cas où un ou plusieurs annotateurs décident de travailler sur le même texte. 
+  L'application doit être en mesure de gérer les cas où un ou plusieurs annotateurs décident de travailler sur le même texte.
 
   ### 8.1 Annotateur unique <a name="annotateurunique"></a>
 
@@ -682,17 +682,21 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 
   ### 8.2 Annotateurs multiples  <a name="annotateurmul"></a>
 
-  Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxième utilisateur désire ajouter des annotations sur le même document, l'application doit agir d'une certaine façon. Lorsqu'un premier utilisateur prend le contrôle d'un document et qu'un deuxième demande y avoir accès, tous les deux auront une vue différente.
+  Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxième utilisateur désire ajouter des annotations sur le même document, l'application doit agir d'une certaine façon. Lorsqu'un premier utilisateur prend le contrôle d'un document et qu'un deuxième demande y avoir accès, tous les deux auront une vue différente. Une situation spéciale peut être ajouté lorsque l'administrateur du document veut en prendre le contrôle, il doit avoir la possibilité de forcer la sortie de l'annotateur si celui-ci n'est pas un administrateur du document.
 
   #### 8.2.1 Utilisateur primaire <a name="utilisateurprimaire"></a>
 
   - L'utilisateur ayant pris le contrôle du document en premier le gardera.
   - Une notification apparaîtra pour lui mentionner qu'un autre utilisateur désire modifier le document.
+  - Un espace texte afin de donner l'option d'envoyer un message à l'utilisateur secondaire qui est en attente.
 
   #### 8.2.2 Utilisateur secondaire <a name="utilisateursecondaire"></a>
 
   - L'utilisateur ne pourra pas modifier le document tant que l'utilisateur primaire ne l'archive pas.
   - L'utilisateur se verra donner l'option d'ouvrir le document en mode lecture seule (read-only).
+  - Création d'un file d'attente afin d'obtenir une certaine assurance d'un temps d'annotation.
+  - Lorsque le document est archivé, le premier utilisateur dans la file d'attente reçoit un notification.
+
 
   ## 9. Permission <a name="permission"></a>
 
@@ -705,25 +709,25 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
   >Contient toutes les autorisations disponibles (autorisation par défaut).
   <mark>Modifier</mark>  
 
-  >Afficher, ajouter, mettre à jour et supprimer des éléments du document d’annotation et des documents. 
+  >Afficher, ajouter, mettre à jour et supprimer des éléments du document d’annotation et des documents.
 
   <mark>Accès limité</mark>  
 
-  >Permet à un utilisateur ou à un groupe de parcourir une page ou un dossier, pour accéder à un document de contenu spécifique, lorsqu’il ne dispose pas d'autorisations nécessaires pour ouvrir ou modifier d’autres éléments du site ou du dossier.	
+  >Permet à un utilisateur ou à un groupe de parcourir une page ou un dossier, pour accéder à un document de contenu spécifique, lorsqu’il ne dispose pas d'autorisations nécessaires pour ouvrir ou modifier d’autres éléments du site ou du dossier.
 
   <mark>Lecture</mark>  
 
-  >Afficher des pages, des documents et des dossiers de documents existants et télécharger des documents.	
+  >Afficher des pages, des documents et des dossiers de documents existants et télécharger des documents.
 
-  <mark>Lecture seule</mark> 
+  <mark>Lecture seule</mark>
 
   >Afficher des pages, des éléments ou des documents.
-  Ces derniers ne peuvent être ni téléchargés ni modifiés. 
+  Ces derniers ne peuvent être ni téléchargés ni modifiés.
 
   ### 9.2 Les groupes <a name="lesgroupes"></a>
 
   Les niveaux d’autorisation peuvent aussi fonctionner en utilisant des groupes.
-  Un groupe est un ensemble d’utilisateurs qui disposent tous du même niveau d’autorisation. 
+  Un groupe est un ensemble d’utilisateurs qui disposent tous du même niveau d’autorisation.
   Les différents groupes sont:
 
   <mark> Visiteurs (lecture)</mark>  
@@ -747,13 +751,13 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 La plateforme doit proposer un outil de gestion des groupes au sein des projets. Il doit ainsi être possible de créer, nommer et supprimer des groupes. Une fois créé, le niveau d’autorisation pour le groupe doit être défini (visiteur/annotateur/administrateur).
 Il est ensuite possible d’ajouter ou de supprimer des utilisateurs via leur adresse courriel.  
 
-Pour gérer plus finement les affectations d’autorisations, il est possible de gérer les utilisateurs au cas par cas. 
-Par défaut, les projets étant publics, il faut proposer un bouton dans la gestion des permissions pour restreindre totalement l’accès au projet. 
-Il est ensuite possible d’ajouter ou de supprimer des utilisateurs, en leur affectant un certain niveau de droit (contrôle total/accès limité/lecture/lecture seule). 
+Pour gérer plus finement les affectations d’autorisations, il est possible de gérer les utilisateurs au cas par cas.
+Par défaut, les projets étant publics, il faut proposer un bouton dans la gestion des permissions pour restreindre totalement l’accès au projet.
+Il est ensuite possible d’ajouter ou de supprimer des utilisateurs, en leur affectant un certain niveau de droit (contrôle total/accès limité/lecture/lecture seule).
 
 ## 10. Identification des structures CollData et DocData <a name="structures"></a>
 
-  Dans cette section, nous identifions précisément les strutures CollData et DocData. Ces 
+  Dans cette section, nous identifions précisément les strutures CollData et DocData. Ces
   structures peuvent êtres considérés comme complexes. L'objectif est d'implémenter les classes en typescript.
 
 ### 10.1. Structure de Colldata <a name="colldata"></a>
@@ -869,8 +873,8 @@ Il est ensuite possible d’ajouter ou de supprimer des utilisateurs, en leur af
 
   * Traitement des situations où deux annotateurs ne sont pas en accord (e.g. niveau de certitude).
   * Implémenter un système qui donne la possibilité d’insert une image et de l'annoter soit dans un corpus seul ou dans le même corpus.
-  * Implémente un ensemble complet de fonctions de recherche d’un mot ou d’une phrase dans tous les corpus ou dans un seul. 
+  * Implémente un ensemble complet de fonctions de recherche d’un mot ou d’une phrase dans tous les corpus ou dans un seul.
   * Implémenter un système qui donne plus d’information sur l’annotation. Des informations supplémentaires recherchées dans le net.
   ![bratinfo](https://preview.ibb.co/hrNMR9/brat.jpg)
 
-  Popup montrant des informations supplémentaires de Wikipedia pour une annotation 
+  Popup montrant des informations supplémentaires de Wikipedia pour une annotation
