@@ -613,7 +613,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 ## Itération 3
 
-#### Chargement de la collection
+#### Chargement des données de la collection
 
 **Objectif** : Chargement de la collection défini dans le projet, soit les entités, attributs, relations et évènements dans l'interface d'annotation.
 
