@@ -612,3 +612,24 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 
 ## Itération 3
+
+#### Chargement de la collection
+
+**Objectif** : Chargement de la collection défini dans le projet, soit les entités, attributs, relations et évènements dans l'interface d'annotation.
+
+**Références**: ?
+
+**Technique**: En utilisant des mocks.
+
+**Critère de succès**: Les entités, attributs, relations et évènements définis dans le projets sont chargés dans l'interface Brat.
+
+**Considérations particulières**: Des éléments doivent avoir été ajoutés préalablement dans la collection.
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|L'utilisateur ajoute une entité|Une nouvelle entité|L'entité est ajouté dans la liste du projet|
+|2|Non|L'utilisateur ajoute un nouvel attribut|Un nouveau attribut|L'attribut est ajouté dans la liste du projet|
+|3|Non|L'utilisateur ajoute une nouvelle relation|Une nouvelle relation|La relation est ajouté dans la liste du projet|
+|4|Non|L'utilisateur ajoute un nouvel évènement|Un nouvel évènement|L'évènement est ajouté à la liste du projet|
+|4|Non|Ouvrir une page d'annotation|||
+|5|oui|Selectionner du texte||L'interface Brat ouvre et on y retrouve toutes les données de collection qui ont été ajoutés en plus de celles qui étaient déjà dans le projet|
