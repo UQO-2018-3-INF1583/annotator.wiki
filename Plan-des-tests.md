@@ -617,9 +617,9 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 **Objectif** : Chargement de la collection défini dans le projet, soit les entités, attributs, relations et évènements dans l'interface d'annotation.
 
-**Références**: ?
+**Références**: 5.0 Gestion de projets
 
-**Technique**: En utilisant des mocks.
+**Technique**: En utilisant des mocks ou firestore
 
 **Critère de succès**: Les entités, attributs, relations et évènements définis dans le projets sont chargés dans l'interface Brat.
 
@@ -631,5 +631,5 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |2|Non|L'utilisateur ajoute un nouvel attribut|Un nouveau attribut|L'attribut est ajouté dans la liste du projet|
 |3|Non|L'utilisateur ajoute une nouvelle relation|Une nouvelle relation|La relation est ajouté dans la liste du projet|
 |4|Non|L'utilisateur ajoute un nouvel évènement|Un nouvel évènement|L'évènement est ajouté à la liste du projet|
-|4|Non|Ouvrir une page d'annotation|||
-|5|oui|Selectionner du texte||L'interface Brat ouvre et on y retrouve toutes les données de collection qui ont été ajoutés en plus de celles qui étaient déjà dans le projet|
+|5|Non|Ouvrir une page d'annotation|||
+|6|oui|Selectionner du texte||L'interface Brat ouvre et on y retrouve toutes les données de collection qui ont été ajoutés en plus de celles qui étaient déjà dans le projet|
