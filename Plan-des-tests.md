@@ -633,3 +633,20 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |4|Non|L'utilisateur ajoute un nouvel évènement|Un nouvel évènement|L'évènement est ajouté à la liste du projet|
 |5|Non|Ouvrir une page d'annotation|||
 |6|oui|Selectionner du texte||L'interface Brat ouvre et on y retrouve toutes les données de collection qui ont été ajoutés en plus de celles qui étaient déjà dans le projet|
+
+### 10. Interface
+
+#### 7.1. Création de nouvelles pages d'annotation
+
+**Objectif** : Création de nouvelles pages d'annotation  
+**Références**: 7.1  
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: La nouvelle page d'annotation a été crée.  
+**Considérations particulières**: Ne pas utiliser de vrais utilisateurs. L'utilisateur doit etre un annotateur qui a été au préalable ajouter à ce projet par un administrateur.
+
+#### Scénario de test 7.1
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Oui|Saisir le nom du fichier d'annotation |L'annotateur saisit un nom de fichier| |
+|2|Oui|Cliquer sur le bouton create pour confirmer|| la nouvelle page d'annotation a ététcrée avec succés.|
