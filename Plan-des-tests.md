@@ -619,7 +619,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 **Références**: 5.0 Gestion de projets
 
-**Technique**: En utilisant des mocks ou firestore
+**Technique**: En utilisant des mocks ou firestore. 4 fonctions de tests seront utilisés afin de tester l'ajout de chaque type d'élément.
 
 **Critère de succès**: Les entités, attributs, relations et évènements définis dans le projets sont chargés dans l'interface Brat.
 
