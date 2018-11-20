@@ -663,9 +663,13 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 
 **Objectif** : Rendre l'interface plus facile d'utilisation. 
+
 **Références**: 3.Interface 
+
 **Technique**: En utilisant des mocks.  
+
 **Critère de succès**: Les options sont affiché seulement pour un objet à la fois.  
+
 **Considérations particulières**: L'objet doit exister.
 
 #### Scénario de test 11.2
