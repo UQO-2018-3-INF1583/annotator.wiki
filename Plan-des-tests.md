@@ -677,3 +677,4 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |3|Non|L'utlisateur déplace le curseur sur un objet quelconque||Les options (view et/ou delete) pour l'objet sont affichés, mais uniquement pour cet objet|
 
 
+ 
