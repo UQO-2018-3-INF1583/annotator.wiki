@@ -662,7 +662,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 #### 11.2 Hover/Reduction du bruit
 
 
-**Objectif** : Rendre l'interface moins rempli. 
+**Objectif** : Rendre l'interface plus facile d'utilisation. 
 **Références**: 3.Interface 
 **Technique**: En utilisant des mocks.  
 **Critère de succès**: Les options sont affiché seulement pour un objet à la fois.  
@@ -674,7 +674,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |--- |--- |--- |--- |--- |
 |1|Non|L'utilisateur sélectionne un Projet et l'ouvre||Le projet est affiché| 
 |2|Non|L'utilisateur ouvre un corpus et ne place sont curseur sur aucun objet||Les options ne sont pas affiché pour les objets(delete)|
-|3|Non|L'utlisateur déplace le curseur sur un objet quelconque||Les options (view et/ou delete) pour l'objet sont affichés, mais uniquement pour cet objet|
+|3|Non|L'utilisateur déplace le curseur sur un objet quelconque||Les options (view et/ou delete) pour l'objet sont affichés, mais uniquement pour cet objet|
 
 
  
