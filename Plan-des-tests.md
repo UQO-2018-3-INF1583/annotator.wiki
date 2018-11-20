@@ -673,7 +673,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
 |1|Non|L'utilisateur sélectionne un Projet et l'ouvre||Le projet est affiché| 
-|2|Non|L'utilisateur ouvre un corpus et ne place sont curseur sur aucun objet||Les options ne sont pas affiché pour les objets(delete)|
+|2|Non|L'utilisateur ouvre un corpus et ne place son curseur sur aucun objet||Les options ne sont pas affiché pour les objets(delete)|
 |3|Non|L'utilisateur déplace le curseur sur un objet quelconque||Les options (view et/ou delete) pour l'objet sont affichés, mais uniquement pour cet objet|
 
 
