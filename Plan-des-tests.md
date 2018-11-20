@@ -613,7 +613,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 ## Itération 3
 
-#### Chargement des données de la collection
+### 10. Chargement des données de la collection
 
 **Objectif** : Chargement de la collection défini dans le projet, soit les entités, attributs, relations et évènements dans l'interface d'annotation.
 
@@ -625,6 +625,8 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 **Considérations particulières**: Des éléments doivent avoir été ajoutés préalablement dans la collection.
 
+#### Scénario de test 10.1
+
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
 |1|Non|L'utilisateur ajoute une entité|Une nouvelle entité|L'entité est ajouté dans la liste du projet|
@@ -633,26 +635,45 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |4|Non|L'utilisateur ajoute un nouvel évènement|Un nouvel évènement|L'évènement est ajouté à la liste du projet|
 |5|Non|Ouvrir une page d'annotation|||
 |6|oui|Selectionner du texte||L'interface Brat ouvre et on y retrouve toutes les données de collection qui ont été ajoutés en plus de celles qui étaient déjà dans le projet|
- <!--
-### 10. Interface
-
-#### 10.1 Confirmation de suppression
-
-#### 10.2 Hover/Reduction du bruit
 
 
-**Objectif** : Rendre l'interface facile d'acces. 
+### 11. Interface
+
+#### 11.1 Fenêtre de confirmation de suppression
+
+**Objectif** : Donner une deuxième niveau de sécurité pour la suppression des objets. 
+
 **Références**: 3.Interface 
-**Technique**: En utilisant des mocks.  
-**Critère de succès**: La nouvelle page d'annotation a été crée.  
-**Considérations particulières**: Ne pas utiliser de vrais utilisateurs. L'utilisateur doit etre un annotateur qui a été au préalable ajouter à ce projet par un administrateur.
 
-#### Scénario de test 7.1
+**Technique**: En utilisant des mocks.  
+
+**Critère de succès**: La fenêtre pour la confirmation de la suppression est affichée.  
+
+**Considérations particulières**: L'objet doit exister. 
+
+#### Scénario de test 11.1
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|Oui|Saisir le nom du fichier d'annotation |L'annotateur saisit un nom de fichier| |
-|2|Oui|Cliquer sur le bouton create pour confirmer|| la nouvelle page d'annotation a ététcrée avec succés.|
+|1|Non|L'utilisateur sélectionne un Projet et l'ouvre||Le projet est affiché| 
+|2|Non|L'utilisateur clique "Delete" sur un objet ||La confirmation de la suppression est affichée. |
+|3|Non|L'utilisateur clique "Yes" pour confirmer||L'objet est supprimé.| 
+
+#### 11.2 Hover/Reduction du bruit
 
 
---!>
+**Objectif** : Rendre l'interface moins rempli. 
+**Références**: 3.Interface 
+**Technique**: En utilisant des mocks.  
+**Critère de succès**: Les options sont affiché seulement pour un objet à la fois.  
+**Considérations particulières**: L'objet doit exister.
+
+#### Scénario de test 11.2
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|L'utilisateur sélectionne un Projet et l'ouvre||Le projet est affiché| 
+|2|Non|L'utilisateur ouvre un corpus et ne place sont curseur sur aucun objet||Les options ne sont pas affiché pour les objets(delete)|
+|3|Non|L'utlisateur déplace le curseur sur un objet quelconque||Les options (view et/ou delete) pour l'objet sont affichés, mais uniquement pour cet objet|
+
+
