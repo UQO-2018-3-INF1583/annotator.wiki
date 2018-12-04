@@ -620,6 +620,8 @@ Cette section permettra aux administrateurs de déterminer les relations disponi
 
 5.5.5. Les relations dans la liste seront disponibles dans l'interface de Brat comme _relations_ sur les _entity_ correspondants aux catégories associées.
 
+5.5.6 Une relation est unique de nom pour un projet.
+
 ### 5.6 Événements <a name="5.6"></a>
 
 Cette section permettra aux administrateurs de déterminer les événements disponibles pour un projet.
@@ -632,7 +634,9 @@ Cette section permettra aux administrateurs de déterminer les événements disp
 
 5.6.4. Un bouton sur chaque ligne permettra la modification de l'événement (nom, couleur ou catégories).
 
-5.6.5. Les événements dans la liste seront disponibles dans l'interface de Brat comme _events_
+5.6.5. Les événements dans la liste seront disponibles dans l'interface de Brat comme _events_.
+
+5.6.6 Un événement est unique de nom pour un projet.
 
 ### 5.7 Annotateurs et Administrateurs <a name="5.7"></a>
 
