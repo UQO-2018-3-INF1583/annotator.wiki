@@ -218,7 +218,7 @@ Il doit pouvoir...
 
 ### **3.2** Sélection du projet <a name="3.2"></a>
 
-<u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte et de voir les différentes annotations disponibles dans celui-ci.
+<u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte et de voir les différentes annotations disponibles dans celui-ci. 
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera ouvert dans l’interface [**3.4**](#3.4).
 
@@ -556,10 +556,11 @@ La logique entre les cases cochées est AND pour les relations. Si on a un élé
 
 ## 5. Gestion de projet <a name="gestiondeprojets"></a>
 
-Cette section des spécifications se concentrera sur l'interface de gestion de projet, où l'administrateur de projet aura la possibilité de fournir les données de collection du projet.
+Cette section des spécifications se concentrera sur l'interface de gestion de projet, où l'administrateur de projet aura la possibilité de fournir les données de collection du projet. 
 
 ![Mockup de l'interface de gestion de projet](https://i.imgur.com/DPqkhYU.png "Mockup de l'interface de gestion de projet")
 <p>Mockup de l'interface de gestion de projet.</p>
+<p>Lors de l'ouverture d'un projet, la page doit afficher une icône de chargement le temps que celle-ci soit entièrement chargée.</p>
 
 ### 5.1 Données de base du projet <a name="5.1"></a>
 
