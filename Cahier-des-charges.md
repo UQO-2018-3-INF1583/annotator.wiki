@@ -140,6 +140,12 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 
 Il doit pouvoir...
 
+* Se connecter au système et avoir une identité unique.
+
+* Se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
+
+* Se connecter grâce à un compte d'un réseau social.
+
 * Visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
 
 * Télécharger un fichier ou un corpus entier avec ses différentes annotations.
@@ -147,12 +153,6 @@ Il doit pouvoir...
 #### 2.1.2 Annotateur <a name="annotateur"></a>
 
 Il doit pouvoir...
-
-* Se connecter au système et avoir une identité unique.
-
-* Se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
-
-* Se connecter grâce à un compte d'un réseau social.
 
 * Restaurer le mot de passe en cas de perte.
 
