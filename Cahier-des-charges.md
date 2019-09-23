@@ -46,6 +46,12 @@
       <ol>
          <li type="1"><a href="#coherencesdesdonnees">Cohérences des données</a></li>
       </ol>
+      <li type="1"><a href="#structures"s>Structures CollData et DocData</a></li>
+        <ol>
+          <li type="1"><a href="#colldata"s>Structure de CollData</a></li>
+          <li type="1"><a href="#docdata"s>Structure de DocData</a></li>
+          <li type="1"><a href="#docdata"s>Connections de la BDD à BRAT</a></li>
+        </ol>
     </ol>
     <li><a href="#gestiondeprojets">Gestion de projet</a></li>
     <ol>
