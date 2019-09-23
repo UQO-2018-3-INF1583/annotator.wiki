@@ -221,7 +221,7 @@ Il doit pouvoir...
 
 #### **3.2.1** Administration des projets (./projectManager) <a name="3.1.1"></a>
 
-![](https://imgur.com/TA4WaJZ)
+<a href="https://imgur.com/TA4WaJZ"><img src="https://i.imgur.com/TA4WaJZ.png" title="source: imgur.com" /></a>
 
 <u>Interaction</u> : Cette interface permet d’afficher la liste de projets. Pour chacun des projets, on peut y apercevoir son titre, sa description. Il sera possible de consulter ou modifier un projet particulier via l’interface 3.1.3 Gestion d’un projet en appuyant sur le bouton **View** ou de le supprimer en appuyant sur le bouton **Delete** (dans le cas où l’utilisateur est l’administrateur du projet). L’option de supprimer un projet est cependant limitée à l’utilisateur ayant créé le projet en question.
 
@@ -229,7 +229,7 @@ Il doit pouvoir...
 
 #### **3.2.2** Création d'un projet (./createProject)
 
-https://imgur.com/kPCJcOj
+<a href="https://imgur.com/kPCJcOj"><img src="https://i.imgur.com/kPCJcOj.png" title="source: imgur.com" /></a>
 
 <u>Interactions</u> : Cette interface permet  la création d’un projet  (titre  et  description). Dès sa création, le nouveau projet aura comme administrateur l’utilisateur qui l’a créé. Le nouveau projet viendra s’ajouter à l’interface 3.2.1 Administration des Projets et pourra dorénavant être consulté et modifié via l’interface 3.2.3 Gestion d’un projet. 
 
@@ -237,7 +237,7 @@ https://imgur.com/kPCJcOj
 
 #### **3.2.3** Gestion d'un projet (./project; id=<ID_DU_PROJET>)<a name="3.2.3"></a>
 
-https://imgur.com/DhUilZl
+<a href="https://imgur.com/DhUilZl"><img src="https://i.imgur.com/DhUilZl.png" title="source: imgur.com" /></a>
 
 <u>Interactions</u> : Cette interface a pour but de modifier et de visualiser les paramètres d’un projet spécifique. Si l’utilisateur est administrateur du projet en question, il lui sera possible d’ajouter des éléments dans chaque paramètre via le bouton “+” qui apparaît lorsque l’utilisateur est administrateur du projet. Dans ce cas-ci, l’administrateur pourrait ajouter un événement au projet intitulé Event2.
 
@@ -569,6 +569,7 @@ Les champs de données (nom et type de données) demandées à l’utilisateur (
 
 ## 5. Gestion de projet <a name="gestiondeprojets"></a>
 
+
 Cette section décrit le fonctionnement de l’interface de gestion de projet. Cette interface affiche les différents concepts associés à chaque projet. Chacun possède un nom et un descriptif décrivant le sujet du projet, un corpus contenant plusieurs documents annotés, des annotateurs et des administrateurs notant la liste des membres travaillant sur le projet, et, enfin, les entités, les attributs, les relations et les événements décrivant les règles d’annotations.
 
 Cette page se situe à l’adresse URL suivante : ./project;id=”ID”. Chaque projet possède un identificateur unique attribué lors de sa création. Il suffit d’effectuer une requête HTML Get avec le paramètre id valide pour retrouver la page du projet correspondant. L’interface d’administration des projets simplifie cette tâche.
@@ -577,7 +578,7 @@ Selon les paramètres de configuration, seuls les utilisateurs authentifiés peu
 
 Lors de l'ouverture d'un projet, la page affiche une icône de chargement le temps que celle-ci soit entièrement chargée. Lorsqu’un utilisateur veut changer de projet, une boîte de dialogue s’affiche pour lui demander s’il veut sauvegarder ses changements.
 
-
+<a href="https://imgur.com/DhUilZl"><img src="https://i.imgur.com/DhUilZl.png" title="source: imgur.com" /></a>
 
 ### 5.1 Données de base du projet <a name="5.1"></a>
 
