@@ -223,7 +223,7 @@ Il doit pouvoir...
 
 <a href="https://imgur.com/TA4WaJZ"><img src="https://i.imgur.com/TA4WaJZ.png" title="source: imgur.com" /></a>
 
-<u>Interaction</u> : Cette interface permet d’afficher la liste de projets. Pour chacun des projets, on peut y apercevoir son titre, sa description. Il sera possible de consulter ou modifier un projet particulier via l’interface 3.1.3 Gestion d’un projet en appuyant sur le bouton **View** ou de le supprimer en appuyant sur le bouton **Delete** (dans le cas où l’utilisateur est l’administrateur du projet). L’option de supprimer un projet est cependant limitée à l’utilisateur ayant créé le projet en question.
+<u>Interaction</u> : Cette interface permet d’afficher la liste de projets. Pour chacun des projets, on peut y apercevoir son titre ainsi que sa description. Il sera possible de consulter ou modifier un projet particulier via l’interface 3.1.3 Gestion d’un projet en appuyant sur le bouton **View** ou de le supprimer en appuyant sur le bouton **Delete** (dans le cas où l’utilisateur est l’administrateur du projet). L’option de supprimer un projet est cependant limitée à l’utilisateur ayant créé le projet en question.
 
 <u>Relation avec les autres interfaces</u> : L’interface est associée à l’interface <u>3.2.3  Gestion d’un projet</u> par l’entremise du bouton **View**. 
 
@@ -231,7 +231,7 @@ Il doit pouvoir...
 
 <a href="https://imgur.com/kPCJcOj"><img src="https://i.imgur.com/kPCJcOj.png" title="source: imgur.com" /></a>
 
-<u>Interactions</u> : Cette interface permet  la création d’un projet  (titre  et  description). Dès sa création, le nouveau projet aura comme administrateur l’utilisateur qui l’a créé. Le nouveau projet viendra s’ajouter à l’interface 3.2.1 Administration des Projets et pourra dorénavant être consulté et modifié via l’interface 3.2.3 Gestion d’un projet. 
+<u>Interactions</u> : Cette interface permet la création d’un projet (titre  et  description). Dès sa création, le nouveau projet aura comme administrateur l’utilisateur qui l’a créé. Le nouveau projet viendra s’ajouter à l’interface 3.2.1 Administration des Projets et pourra dorénavant être consulté et modifié via l’interface 3.2.3 Gestion d’un projet. 
 
 <u>Relation avec les autres interfaces</u> : Bien sûr, l’interface est associée avec l’interface 3.2.1 Administration des Projets ainsi qu’à l’interface 3.2.3 Gestion d’un projet.
 
@@ -239,7 +239,7 @@ Il doit pouvoir...
 
 <a href="https://imgur.com/DhUilZl"><img src="https://i.imgur.com/DhUilZl.png" title="source: imgur.com" /></a>
 
-<u>Interactions</u> : Cette interface a pour but de modifier et de visualiser les paramètres d’un projet spécifique. Si l’utilisateur est administrateur du projet en question, il lui sera possible d’ajouter des éléments dans chaque paramètre via le bouton “+” qui apparaît lorsque l’utilisateur est administrateur du projet. Dans ce cas-ci, l’administrateur pourrait ajouter un événement au projet intitulé Event2.
+<u>Interactions</u> : Cette interface a pour but de modifier et de visualiser les paramètres d’un projet spécifique. Si l’utilisateur est administrateur du projet en question, il lui sera possible d’y ajouter des éléments pour chaque paramètre via le bouton “+” qui apparaît lorsqu'un utilisateur est administrateur du projet. Dans ce cas-ci, l’administrateur pourrait ajouter un événement au projet intitulé Event2.
 
 <u>Relation avec les autres interfaces</u> : L’interface est liée à l’interface 3.3 Gestion des annotations via le bouton View du Corpus.
 
