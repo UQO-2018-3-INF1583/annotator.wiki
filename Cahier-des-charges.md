@@ -219,31 +219,33 @@ Il doit pouvoir...
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur aura lorsque sa session est commencée.
 
-### **3.2** Sélection du projet <a name="3.2"></a>
+### **3.2** Manipulation des projets <a name="3.2"></a>
 
-<u>Interactions</u> : Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte et de voir les différentes annotations disponibles dans celui-ci. 
+#### **3.1.1** Administration des projets (./projectManager) <a name="3.1.1"></a>
 
-<u>Relation avec les autres interfaces</u> : Cette interface définit ce qui sera ouvert dans l’interface [**3.4**](#3.4).
+<u>Interaction</u> : Cette interface permet d’afficher la liste de projets. Pour chacun des projets, on peut y apercevoir son titre, sa description. Il sera possible de consulter ou modifier un projet particulier via l’interface 3.1.3 Gestion d’un projet en appuyant sur le bouton **View** ou de le supprimer en appuyant sur le bouton **Delete** (dans le cas où l’utilisateur est l’administrateur du projet). L’option de supprimer un projet est cependant limitée à l’utilisateur ayant créé le projet en question.
 
-### **3.3** Administration de projet <a name="3.3"></a>
+<u>Relation avec les autres interfaces</u> : L’interface est associée à l’interface <u>3.1.3  Gestion d’un projet</u> par l’entremise du bouton **View**. 
 
-<u>Interactions</u> : Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.
+#### **3.1.2** Création d'un projet (./createProject)
 
-<u>Relation avec les autres interfaces</u> : Cette interface en affectera plusieurs, mais surtout l’interface [**3.4**](#3.4).
+<u>Interactions</u> : Cette interface permet  la création d’un projet  (titre  et  description). Dès sa création, le nouveau projet aura comme administrateur l’utilisateur qui l’a créé. Le nouveau projet viendra s’ajouter à l’interface 3.1.1 Administration des Projets et pourra dorénavant être consulté et modifié via l’interface 3.1.3 Gestion d’un projet. 
 
-### **3.4** Manipulation de projets <a name="3.4"></a>
+<u>Relation avec les autres interfaces</u> : Bien sûr, l’interface est associée avec l’interface 3.1.1 Administration des Projets ainsi qu’à l’interface 3.1.3 Gestion d’un projet.
 
-<u>Interactions</u> : Cette interface permet à un utilisateur de visualiser le fichier, sélectionner et de lui appliquer des annotations qui ont été définies.
+#### **3.1.3** Gestion d'un projet (./project; id=<ID_DU_PROJET>)<a name="3.1.3"></a>
 
-<u>Relation avec les autres interfaces</u> : Cette interface est dépendante de l’interface [**3.5**](#3.5) et choisie dans d'interface [**3.2**](#3.2).
+<u>Interactions</u> : Cette interface a pour but de modifier et de visualiser les paramètres d’un projet spécifique. Si l’utilisateur est administrateur du projet en question, il lui sera possible d’ajouter des éléments dans chaque paramètre via le bouton “+” qui apparaît lorsque l’utilisateur est administrateur du projet. Dans ce cas-ci, l’administrateur pourrait ajouter un événement au projet intitulé Event2.
 
-### **3.5** Gestion des annotations <a name="3.5"></a>
+<u>Relation avec les autres interfaces</u> : L’interface est liée à l’interface 3.1.4 Gestion des annotations via le bouton View du Corpus.
+
+### **3.3** Gestion des annotations <a name="3.3"></a>
 
 <u>Interactions</u> : Cette interface permet de modifier les annotations disponibles sur un projet spécifique.
 
 <u>Relation avec les autres interfaces</u> : Cette interface interagit avec l'interface [**3.4**](#3.4) en y ajoutant des annotations.
 
-#### **3.5.1** Gestion de relation entre les annotations <a name="gestionderel"></a>
+#### **3.3.1** Gestion de relation entre les annotations <a name="gestionderel"></a>
 <u>Relation entre deux entités</u>
 1.	La relation peut se faire de l’entité A vers l’entité B et inversement.
 2.	On doit choisir un seul type de relation pour chaque direction (A --> B ou B --> A), non pas le même type dans la liste de type de relation.
@@ -251,13 +253,13 @@ Il doit pouvoir...
 ![Gestion de relation entre annotations](https://i.imgur.com/IyZsE7z.png "Gestion de relation entre annotations")
 
 
-### **3.6** Administration du système <a name="adminsusystem"></a>
+### **3.4** Administration du système <a name="adminsusystem"></a>
 
 <u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets, certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
 
 <u>Relation avec les autres interfaces</u> : Cette interface interagit avec la plupart des autres interfaces.
 
-### **3.7** Sélection d'une page d'annotation <a name="selecdunepage"></a>
+### **3.5** Sélection d'une page d'annotation <a name="selecdunepage"></a>
 
 <u>Interactions</u> : Cette interface permet la création d'une nouvelle page d'annotation ou la sélection d'une page déjà existante.
 
