@@ -43,12 +43,9 @@
         <li type="1"><a href="#43-filtrer-des-annotations-">Filtrer des annotations</a></li>
       </ol>
       <li type="1"><a href="#donnees"s>Donnees</a></li>
-      <li type="1"><a href="#structures"s>Structures CollData et DocData</a></li>
-        <ol>
-          <li type="1"><a href="#colldata"s>Structure de CollData</a></li>
-          <li type="1"><a href="#docdata"s>Structure de DocData</a></li>
-          <li type="1"><a href="#docdata"s>Connections de la BDD à BRAT</a></li>
-        </ol>
+      <ol>
+         <li type="1"><a href="#coherencesdesdonnees">Cohérences des données</a></li>
+      </ol>
     </ol>
     <li><a href="#gestiondeprojets">Gestion de projet</a></li>
     <ol>
@@ -412,6 +409,10 @@ La logique entre les cases cochées est AND pour les relations. Si on a un élé
 ### 4.2 <mark>Donnees<a name="donnees"></a></mark>
 
 [Reference](http://brat.nlplab.org/embed.html)
+
+#### 4.2.1 Cohérences des données <a name="coherencesdesdonnees"></a>
+
+Les champs de données (nom et type de données) demandées à l’utilisateur (p. ex. Entities, Attributs, Relations et Events) dans l’interface de gestion de projet devront se conformer à la structure de données requises par Brat. 
 
 #### <mark>Données des collections (collData)</mark>
 
