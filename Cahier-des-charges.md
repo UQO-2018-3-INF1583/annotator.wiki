@@ -23,10 +23,8 @@
     <li><a href="#interfaces">Interfaces</a></li>
     <ol>
       <li type="1"><a href="#3.1">Authentification des utilisateurs</a></li>
-      <li type="1"><a href="#3.2">Sélection du projet</a></li>
-      <li type="1"><a href="#3.3">Administration de projet</a></li>
-      <li type="1"><a href="#3.4">Manipulation de projets</a></li>
-      <li type="1"><a href="#3.5">Gestion des annotations</a></li>
+      <li type="1"><a href="#3.2">Manipulation des projets</a></li>
+      <li type="1"><a href="#3.3">Gestion des annotations</a></li>
       <ol>
         <li type="1"><a href="#gestionderel">Gestion de relation entre des annotations</a></li>
       </ol>
@@ -572,6 +570,8 @@ Cette page se situe à l’adresse URL suivante : ./project;id=”ID”. Chaque 
 Selon les paramètres de configuration, seuls les utilisateurs authentifiés peuvent accéder à cette page. Les annotateurs utilisent les entités, les attributs, les relations et les événements déclarés pour apporter des annotations au corpus. Les administrateurs des projets peuvent ajouter, modifier et supprimer ces derniers éléments.
 
 Lors de l'ouverture d'un projet, la page affiche une icône de chargement le temps que celle-ci soit entièrement chargée. Lorsqu’un utilisateur veut changer de projet, une boîte de dialogue s’affiche pour lui demander s’il veut sauvegarder ses changements.
+
+
 
 ### 5.1 Données de base du projet <a name="5.1"></a>
 
