@@ -565,69 +565,73 @@ Les champs de données (nom et type de données) demandées à l’utilisateur (
 
 ## 5. Gestion de projet <a name="gestiondeprojets"></a>
 
-Cette section des spécifications se concentrera sur l'interface de gestion de projet, où l'administrateur de projet aura la possibilité de fournir les données de collection du projet. 
+Cette section décrit le fonctionnement de l’interface de gestion de projet. Cette interface affiche les différents concepts associés à chaque projet. Chacun possède un nom et un descriptif décrivant le sujet du projet, un corpus contenant plusieurs documents annotés, des annotateurs et des administrateurs notant la liste des membres travaillant sur le projet, et, enfin, les entités, les attributs, les relations et les événements décrivant les règles d’annotations.
 
-![Mockup de l'interface de gestion de projet](https://i.imgur.com/DPqkhYU.png "Mockup de l'interface de gestion de projet")
-<p>Mockup de l'interface de gestion de projet.</p>
-<p>Lors de l'ouverture d'un projet, la page doit afficher une icône de chargement le temps que celle-ci soit entièrement chargée.</p>
+Cette page se situe à l’adresse URL suivante : ./project;id=”ID”. Chaque projet possède un identificateur unique attribué lors de sa création. Il suffit d’effectuer une requête HTML Get avec le paramètre id valide pour retrouver la page du projet correspondant. L’interface d’administration des projets simplifie cette tâche.
+
+Selon les paramètres de configuration, seuls les utilisateurs authentifiés peuvent accéder à cette page. Les annotateurs utilisent les entités, les attributs, les relations et les événements déclarés pour apporter des annotations au corpus. Les administrateurs des projets peuvent ajouter, modifier et supprimer ces derniers éléments.
+
+Lors de l'ouverture d'un projet, la page affiche une icône de chargement le temps que celle-ci soit entièrement chargée. Lorsqu’un utilisateur veut changer de projet, une boîte de dialogue s’affiche pour lui demander s’il veut sauvegarder ses changements.
 
 ### 5.1 Données de base du projet <a name="5.1"></a>
 
-En haut de l'interface, on trouvera deux champs, _Projet_ et _Description_, qui permettront respectivement de spécifier le nom du projet et sa description.
+En haut de l’interface se trouvent les deux champs de Projet et de Description. Ces derniers permettent à un administrateur de projet de changer le titre et la description d’un projet. Pour tout autre utilisateur, ces champs demeurent invariables. Appuyer sur la commande “Save”, située au bas de l’interface, enregistre les modifications apportées.
 
 ### 5.2 Corpus <a name="5.2"></a>
 
-Cette section permettra :
-* À l'administrateur de projet d'ajouter de nouveaux fichiers.
-* Aux annotateurs de modifier ces derniers.
+Cette section permettra à l'administrateur de projet d'ajouter de nouveaux fichiers et aux annotateurs de modifier ces derniers.
 
-5.2.1. En haut de la liste de fichiers, un bouton permettra d'en ajouter des nouveaux, ce qui ouvrira une boite de dialogue avec un champ pour inscrire le nom du fichier, ainsi qu'un endroit où l'utilisateur pourra déposer le fichier à télécharger.
+5.2.1. En haut de la liste de fichiers, un bouton permettra d'en ajouter des nouveaux. Une boîte de dialogue ouvrira avec un champ pour inscrire le nom du fichier, ainsi qu'un endroit où l'utilisateur pourra déposer le fichier à télécharger. Les boutons Ajouter et Annuler pourront être sélectionnés. Ajouter peut être appuyé seulement quand tous les champs sont remplis.
 
 5.2.2. La liste de fichiers affichera un bouton "Supprimer" pour les administrateurs, qui supprimera le fichier de la liste.
 
-5.2.3. Si un annotateur clique sur le nom d'un fichier, il sera redirigé vers la page d'annotation de ce dernier.
+5.2.3. Si un annotateur clique sur le bouton view d'un fichier, il sera redirigé vers la page d'annotation de ce dernier.
 
-### 5.3 Catégories <a name="5.3"></a>
+5.2.4 La liste des fichiers devra être mise en ordre alphabétique.
 
-Cette section permettra aux administrateurs de déterminer les catégories disponibles pour un projet.
+### 5.3 Entités <a name="5.3"></a>
 
-5.3.1. La liste affichera les catégories du projet, en affichant la couleur choisie pour la catégorie en arrière-plan de la ligne.
+Cette section permettra aux administrateurs de déterminer les entités disponibles pour un projet.
 
-5.3.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle catégorie. Lorsque le bouton est cliqué, une boite de dialogue apparaîtra permettant de choisir le nom et la couleur de la catégorie.
+5.3.1. La liste affichera les entités du projet, en affichant la couleur choisie pour la catégorie en arrière-plan de la ligne.
 
-5.3.3. Un bouton sur chaque ligne permettra la suppression de la catégorie.
+5.3.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle entité. Lorsque le bouton est cliqué, une boîte de dialogue apparaîtra permettant de choisir le nom, le type, l’étiquette et la couleur de l’entité.
 
-5.3.4. Un bouton sur chaque ligne permettra la modification de la catégorie (nom, couleur ou catégorie).
+5.3.3. Un bouton sur chaque ligne permettra la suppression de l’entité.
 
-5.3.5. Les catégories dans la liste seront disponibles dans l'interface de Brat comme _entity_
+5.3.4. Un bouton sur chaque ligne permettra la modification de l’entité (nom, type, étiquette ou couleur).
+
+5.3.5. Les entités dans la liste seront disponibles dans l'interface de Brat comme entity.
+
+5.3.6. La liste sera affichée en ordre alphabétique.
 
 ### 5.4 Attributs <a name="5.4"></a>
 
 Cette section permettra aux administrateurs de déterminer les attributs disponibles pour un projet.
 
-5.4.1. La liste affichera les attributs du projet.
+5.4.1. La liste affichera les attributs du projet et sera en ordre alphabétique.
 
-5.4.2. Un bouton en haut de la liste permettra d'ajouter un nouvel attribut. Lorsque le bouton est cliqué, une boite de dialogue apparaîtra permettant le choix du nom et du symbole représentant l'attribut, ainsi qu'un menu déroulant permettant le choix de la catégorie à laquelle il sera appliqué.
+5.4.2. Un bouton en haut de la liste permettra d'ajouter un nouvel attribut. Lorsque le bouton est cliqué, une boîte de dialogue apparaîtra permettant le choix du nom et du symbole représentant l'attribut, ainsi qu'un menu déroulant permettant le choix de la catégorie à laquelle il sera appliqué.
 
 5.4.3. Un bouton sur chaque ligne permettra la suppression de l'attribut.
 
 5.4.4. Un bouton sur chaque ligne permettra la modification de l'attribut (nom, symbole ou catégorie).
 
-5.4.5. La liste des attributs sera disponible dans l'interface de Brat comme _attributs_ sur l'_entity_ correspondant à la catégorie associée.
+5.4.5. La liste des attributs sera disponible dans l'interface de Brat comme attributs sur l'entity correspondant à la catégorie associée.
 
 ### 5.5 Relations <a name="5.5"></a>
 
 Cette section permettra aux administrateurs de déterminer les relations disponibles pour un projet.
 
-5.5.1. La liste affichera les relations du projet.
+5.5.1. La liste affichera les relations du projet et sera en ordre alphabétique.
 
-5.5.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle relation. Lorsque le bouton est cliqué, une boite de dialogue apparaîtra permettant de choisir le nom et la couleur de la relation, ainsi que deux menus déroulants permettant le choix des catégories auxquelles elle sera appliquée.
+5.5.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle relation. Lorsque le bouton est cliqué, une boîte de dialogue apparaîtra permettant de choisir le nom et la couleur de la relation, ainsi que deux menus déroulants permettant le choix des catégories auxquelles elle sera appliquée.
 
 5.5.3. Un bouton sur chaque ligne permettra la suppression de la relation.
 
-5.5.4. Un bouton sur chaque ligne permettra la modification de la relation (nom, couleur ou catégories).
+5.5.4. Un bouton sur chaque ligne permettra la modification de la relation (nom, couleur ou attributs).
 
-5.5.5. Les relations dans la liste seront disponibles dans l'interface de Brat comme _relations_ sur les _entity_ correspondants aux catégories associées.
+5.5.5. Les relations dans la liste seront disponibles dans l'interface de Brat comme relations sur les entity correspondant aux catégories associées.
 
 5.5.6 Une relation est unique de nom pour un projet.
 
@@ -635,7 +639,7 @@ Cette section permettra aux administrateurs de déterminer les relations disponi
 
 Cette section permettra aux administrateurs de déterminer les événements disponibles pour un projet.
 
-5.6.1. La liste affichera les événements du projet, en affichant la couleur choisie pour la l'événement en arrière-plan de la ligne.
+5.6.1. La liste affichera les événements du projet, en affichant la couleur choisie pour l'événement en arrière-plan de la ligne.
 
 5.6.2. Un bouton en haut de la liste permettra d'ajouter un nouvel événement. Lorsque le bouton est cliqué, un dialogue apparaîtra permettant le choix du nom et de la couleur de l’événement, ainsi que deux menus déroulants permettant le choix des catégories associées.
 
@@ -643,9 +647,20 @@ Cette section permettra aux administrateurs de déterminer les événements disp
 
 5.6.4. Un bouton sur chaque ligne permettra la modification de l'événement (nom, couleur ou catégories).
 
-5.6.5. Les événements dans la liste seront disponibles dans l'interface de Brat comme _events_.
+5.6.5. Les événements dans la liste seront disponibles dans l'interface de Brat comme events.
 
-5.6.6 Un événement est unique de nom pour un projet.
+5.6.6.1 Un événement est unique de nom pour un projet.
+
+5.6.6.2 Un événement doit avoir un nom. Le caractère « espace » ne peut être mis comme nom de l’événement.
+
+5.6.7 Les fenêtres des événements doivent être fixes et permettre l’utilisation d’un ascenseur vertical.
+
+5.6.8 Le titre de chaque événement ne doit pas dépasser 100 caractères.
+
+5.6.9 Le nom d’un événement doit pouvoir être lisible en tout temps.
+
+5.6.10 La liste des évènements doit être en ordre alphabétique.
+Cette section permettra aux administrateurs de déterminer les événements disponibles pour un projet.
 
 ### 5.7 Annotateurs et Administrateurs <a name="5.7"></a>
 
@@ -655,7 +670,12 @@ Cette section permet aux administrateurs de système de déterminer quels utilis
 
 5.7.2 en haut des deux listes, un bouton permettra l'ajout d'un utilisateur à la liste. Cliquer sur le bouton fera apparaître un dialogue contenant une liste de tous les utilisateurs du système, permettant de choisir l'utilisateur à ajouter en cliquant sur son nom.
 
-5.7.3 un bouton sur chaque ligne permettra de supprimer un utilisateur de la liste.
+5.7.3 Un bouton sur chaque ligne permettra de supprimer un utilisateur de la liste.
+
+5.7.4 Un utilisateur supprimé ne devrait pas pouvoir ouvrir une session de nouveau.
+
+5.7.5 Un bouton devrait permettre à l’administrateur de projets d’assigner le projet à un autre administrateur de projet.
+
 
 ### 6.0 Historique <a name="historique"></a>
 #### 6.1 Annotations <a name="annotarions"></a>
