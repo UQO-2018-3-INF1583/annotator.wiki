@@ -751,27 +751,17 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 
 ## 8. Annotateurs unique ou multiple <a name="annotateurs">
 
-  L'application doit être en mesure de gérer les cas où un ou plusieurs annotateurs décident de travailler sur le même texte.
+  L'application doit être en mesure de gérer les cas où un ou plusieurs annotateurs décident de travailler sur le même texte. Chaque annotateur devrait avoir les permissions nécessaires avant de pouvoir annoter un texte.
 
   ### 8.1 Annotateur unique <a name="annotateurunique"></a>
 
-  Lorsqu'un annotateur sélectionne un texte spécifique, ce dernier est désormais en contrôle (check-out) du document et lui seul peut ajouter des annotations. Lorsque l'annotateur quitte le document, celui-ci est archivé (check-in) et de nouveau disponible pour tous les autres utilisateurs.
+  Lorsqu’un annotateur désire travailler sur un document, il prend une copie de ce dernier et ajoute ses annotations.  À tout moment il peut sauvegarder son travail et continuer ses annotations à un moment ultérieur.  Lorsque l’annotateur aura terminé ses annotations, il soumettra son travail à l’administrateur du projet (Expert) qui pourra valider les annotations et ainsi rendre le document final disponible/public en lecture seulement aux utilisateurs. Le document final ne fera aucune mention de l’annotateur.Seul l’expert à l’information quant aux auteurs des annotations de chaque copie du corpus.
 
   ### 8.2 Annotateurs multiples  <a name="annotateurmul"></a>
 
-  Lorsqu'un document est déjà sous le contrôle d'un utilisateur et qu'un deuxième utilisateur désire ajouter des annotations sur le même document, l'application doit agir d'une certaine façon. Lorsqu'un premier utilisateur prend le contrôle d'un document et qu'un deuxième demande y avoir accès, tous les deux auront une vue différente. Une situation spéciale peut être ajouté lorsque l'administrateur du document veut en prendre le contrôle, il doit avoir la possibilité de forcer la sortie de l'annotateur si celui-ci n'est pas un administrateur du document.
-
-  #### 8.2.1 Utilisateur primaire <a name="utilisateurprimaire"></a>
-
-  - L'utilisateur ayant pris le contrôle du document en premier le gardera.
-  - Une notification apparaîtra pour lui mentionner qu'un autre utilisateur désire modifier le document.
-
-  #### 8.2.2 Utilisateur secondaire <a name="utilisateursecondaire"></a>
-
-  - L'utilisateur ne pourra pas modifier le document tant que l'utilisateur primaire ne l'archive pas.
-  - L'utilisateur se verra donner l'option d'ouvrir le document en mode lecture seule (read-only).
-  - Création d'une file d'attente afin d'obtenir une certaine assurance d'un temps d'annotation.
-  - Lorsque le document est archivé, le premier utilisateur dans la file d'attente reçoit une notification lui disant que le document est disponible et s'il veut y accéder. Pendant ce temps, le document devra être réserver pour le permettre à l'utilisateur d'effectuer sont choix.
+  Quand plusieurs annotateurs doivent annoter un document, ils auront chacun une copie du document original sur laquelle ils pourront travailler.  Chaque annotateur aura un accès total (lecture du document et écriture des annotations) à sa propre copie, mais ne pourra pas accéder aux copies des autres annotateurs. Il est important de noter qu’un annotateur ne devrait en aucun cas pouvoir éditer le corpus lui-même.
+Une fois qu’un annotateur aura terminé son travail, il pourra soumettre sa copie à l’administrateur du projet (Expert).  Lorsque toutes les copies auront été soumises ou quand l’administrateur du projet décide qu’il y en a assez de copies pour produire le document final (public), il combinera toutes les copies annotées en un document intermédiaire qui contiendra toutes les annotations de tous les annotateurs.  Une fois que ce document est généré, l’annotateur du projet examinera chacune des annotations trouvées dans le document intermédiaire et ainsi décidera quelles annotations devraient se retrouver dans le document final.  Pour lui faciliter la tâche, l’administrateur du projet pourrait aussi utiliser un algorithme qui va approuver les annotations si le taux de similarité est au-dessus 90 %, et ceci en fonction du nombre  d’annotateurs qui auront soumis leurs copies.
+Finalement, lorsque l’examen du document intermédiaire est terminé, l’administrateur du projet génère la version finale qui contient toute les annotations approuvées. On ne devrait trouver dans cette version finale aucune documentation , aucun commentaire, ni aucune information qui indique les annotations effectuées par les différents annotateurs du projet. 
 
 
   ## 9. Permission <a name="permission"></a>
