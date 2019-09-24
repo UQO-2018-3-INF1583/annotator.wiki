@@ -76,10 +76,6 @@
     <ol>
       <li type="1"><a href="#annotateurunique">Annotateur Unique</a></li>
       <li type="1"><a href="#annotateurmul">Annotateurs multiples</a></li>
-      <ol>
-        <li type="1"><a href="#utilisateurprimaire">Utilisateur primaire</a></li>
-        <li type="1"><a href="#utilisateursecondaire">Utilisateur secondaire</a></li>
-      </ol>
     </ol>
     <li><a href="#permission">Permission</a></li>
     <ol>
