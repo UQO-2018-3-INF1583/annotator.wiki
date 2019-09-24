@@ -763,6 +763,7 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 Une fois qu’un annotateur aura terminé son travail, il pourra soumettre sa copie à l’administrateur du projet (Expert).  Lorsque toutes les copies auront été soumises ou quand l’administrateur du projet décide qu’il y en a assez de copies pour produire le document final (public), il combinera toutes les copies annotées en un document intermédiaire qui contiendra toutes les annotations de tous les annotateurs.  Une fois que ce document est généré, l’annotateur du projet examinera chacune des annotations trouvées dans le document intermédiaire et ainsi décidera quelles annotations devraient se retrouver dans le document final.  Pour lui faciliter la tâche, l’administrateur du projet pourrait aussi utiliser un algorithme qui va approuver les annotations si le taux de similarité est au-dessus 90 %, et ceci en fonction du nombre  d’annotateurs qui auront soumis leurs copies.
 Finalement, lorsque l’examen du document intermédiaire est terminé, l’administrateur du projet génère la version finale qui contient toute les annotations approuvées. On ne devrait trouver dans cette version finale aucune documentation , aucun commentaire, ni aucune information qui indique les annotations effectuées par les différents annotateurs du projet. 
 
+<img src="https://raw.githubusercontent.com/AliJM0369/Annotateur/master/AnnotateurMultiple.png" />
 
   ## 9. Permission <a name="permission"></a>
 
