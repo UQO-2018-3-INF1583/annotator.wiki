@@ -16,8 +16,11 @@
     <li><a href="#utilisateurs">Utilisateurs</a></li>
     <ol>
       <li type="1"><a href="#lecteur">Lecteur</a></li>
+      <li type="1"><a href="#Membre">Membre</a></li>
+    <ol>
       <li type="1"><a href="#annotateur">Annotateur</a></li>
       <li type="1"><a href="#projet">Administrateur du projet</a></li>
+    </ol>
       <li type="1"><a href="#system">Administrateur du système</a></li>
     </ol>
     <li><a href="#interfaces">Interfaces</a></li>
@@ -125,9 +128,10 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 | | Utilisateurs* | Fonctions |
 | - | - | - |
 | [2.1.1](#lecteur) | Lecteur  | Il doit pouvoir consulter les documents annotés |
-| [2.1.2](#annotateur) | Annotateur  | Il doit pouvoir consulter et annoter un document |
-| [2.1.3](#projet) | Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, gérer les annotations, gérer les documents du projet |
-| [2.1.4](#system) | Administrateur du système  | Il doit pouvoir gérer les administrateurs de projet |
+| [2.1.2](#Membre) | Membre |Un membre peut être un annotateur ou un administrateur de projet |
+| [2.1.2.1](#annotateur) | Annotateur  | Il doit pouvoir consulter et annoter un document |
+| [2.1.2.2](#projet) | Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, gérer les annotations, gérer les documents du projet |
+| [2.1.3](#system) | Administrateur du système  | Il doit pouvoir gérer les administrateurs de projet |
 
 <i>* Tous types d'utilisateurs a les droits de tous les types qui le précèdent.</i>
 
@@ -149,9 +153,13 @@ Il doit pouvoir...
 
 * Télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
-#### 2.1.2 Annotateur <a name="annotateur"></a>
+#### 2.1.2 Membre <a name="membre"></a>
 
-Il doit pouvoir...
+Un membre peut être soit annotateur ou administrateur de projet
+
+   #### 2.1.2.1 Annotateur <a name="annotateur"></a>
+
+   Il doit pouvoir...
 
 * sélectionner un fichier à annoter si ce fichier fait partie de son projet.
 
@@ -171,11 +179,9 @@ Il doit pouvoir...
 
 * Associer une annotation avec d'autres annotations.
 
-* Contacter son administrateur de projet ou les autres annotateurs au besoin.
+   #### 2.1.2.2 Administrateur de projet <a name="projet"></a>
 
-#### 2.1.3 Administrateur de projet <a name="projet"></a>
-
-Il doit pouvoir...
+   Il doit pouvoir...
 
 * Définir le corpus à annoter (téléverser ses documents) qui contient :
 
@@ -195,7 +201,7 @@ Il doit pouvoir...
 
 * Contacter un administrateur de système au besoin.
 
-#### 2.1.4 Administrateur du système <a name="system"></a>
+#### 2.1.3 Administrateur du système <a name="system"></a>
 
 Il doit pouvoir...
 
@@ -568,7 +574,7 @@ Les champs de données (nom et type de données) demandées à l’utilisateur (
 
 Cette section décrit le fonctionnement de l’interface de gestion de projet. Cette interface affiche les différents concepts associés à chaque projet. Chacun possède un nom et un descriptif décrivant le sujet du projet, un corpus contenant plusieurs documents annotés, des annotateurs et des administrateurs notant la liste des membres travaillant sur le projet, et, enfin, les entités, les attributs, les relations et les événements décrivant les règles d’annotations.
 
-Cette page se situe à l’adresse URL suivante : **./project;id=<ID>**. Chaque projet possède un identificateur unique attribué lors de sa création. Il suffit d’effectuer une requête HTML Get avec le paramètre id valide pour retrouver la page du projet correspondant. L’interface d’administration des projets simplifie cette tâche.
+Cette page se situe à l’adresse URL suivante : **./project;id="ID"**. Chaque projet possède un identificateur unique attribué lors de sa création. Il suffit d’effectuer une requête HTML Get avec le paramètre id valide pour retrouver la page du projet correspondant. L’interface d’administration des projets simplifie cette tâche.
 
 Selon les paramètres de configuration, seuls les utilisateurs authentifiés peuvent accéder à cette page. Les annotateurs utilisent les entités, les attributs, les relations et les événements déclarés pour apporter des annotations au corpus. Les administrateurs des projets peuvent ajouter, modifier et supprimer ces derniers éléments.
 
