@@ -568,29 +568,29 @@ Les champs de données (nom et type de données) demandées à l’utilisateur (
 
 Cette section décrit le fonctionnement de l’interface de gestion de projet. Cette interface affiche les différents concepts associés à chaque projet. Chacun possède un nom et un descriptif décrivant le sujet du projet, un corpus contenant plusieurs documents annotés, des annotateurs et des administrateurs notant la liste des membres travaillant sur le projet, et, enfin, les entités, les attributs, les relations et les événements décrivant les règles d’annotations.
 
-Cette page se situe à l’adresse URL suivante : ./project;id=”ID”. Chaque projet possède un identificateur unique attribué lors de sa création. Il suffit d’effectuer une requête HTML Get avec le paramètre id valide pour retrouver la page du projet correspondant. L’interface d’administration des projets simplifie cette tâche.
+Cette page se situe à l’adresse URL suivante : **./project;id=<ID>**. Chaque projet possède un identificateur unique attribué lors de sa création. Il suffit d’effectuer une requête HTML Get avec le paramètre id valide pour retrouver la page du projet correspondant. L’interface d’administration des projets simplifie cette tâche.
 
 Selon les paramètres de configuration, seuls les utilisateurs authentifiés peuvent accéder à cette page. Les annotateurs utilisent les entités, les attributs, les relations et les événements déclarés pour apporter des annotations au corpus. Les administrateurs des projets peuvent ajouter, modifier et supprimer ces derniers éléments.
 
-Lors de l'ouverture d'un projet, la page affiche une icône de chargement le temps que celle-ci soit entièrement chargée. Lorsqu’un utilisateur veut changer de projet, une boîte de dialogue s’affiche pour lui demander s’il veut sauvegarder ses changements.
+Lors de l'ouverture d'un projet, la page affiche un icône de chargement le temps que celle-ci soit entièrement chargée. Lorsqu’un utilisateur veut changer de projet, une boîte de dialogue s’affiche pour lui demander s’il veut sauvegarder ses changements.
 
 <a href="https://imgur.com/DhUilZl"><img src="https://i.imgur.com/DhUilZl.png" title="source: imgur.com" /></a>
 
 ### 5.1 Données de base du projet <a name="5.1"></a>
 
-En haut de l’interface se trouvent les deux champs de Projet et de Description. Ces derniers permettent à un administrateur de projet de changer le titre et la description d’un projet. Pour tout autre utilisateur, ces champs demeurent invariables. Appuyer sur la commande “Save”, située au bas de l’interface, enregistre les modifications apportées.
+En haut de l’interface se trouvent les deux champs de Projet et de Description. Ces derniers permettent à un administrateur de projet de changer le titre et la description d’un projet. Pour tout autre utilisateur, ces champs demeurent invariables. Appuyer sur la commande **Save** (au bas de l’interface) enregistre les modifications apportées.
 
 ### 5.2 Corpus <a name="5.2"></a>
 
 Cette section permettra à l'administrateur de projet d'ajouter de nouveaux fichiers et aux annotateurs de modifier ces derniers.
 
-5.2.1. En haut de la liste de fichiers, un bouton permettra d'en ajouter des nouveaux. Une boîte de dialogue ouvrira avec un champ pour inscrire le nom du fichier, ainsi qu'un endroit où l'utilisateur pourra déposer le fichier à télécharger. Les boutons Ajouter et Annuler pourront être sélectionnés. Ajouter peut être appuyé seulement quand tous les champs sont remplis.
+5.2.1. En haut de la liste de fichiers, un bouton permettra d'en ajouter des nouveaux. Une boîte de dialogue s'ouvrira avec un champ pour inscrire le nom du fichier, ainsi qu'un endroit où l'utilisateur pourra déposer le fichier à télécharger. Les boutons **Ajouter** et **Annuler** pourront être sélectionnés. Le bouton **Ajouter** peut être appuyé seulement quand tous les champs sont remplis.
 
-5.2.2. La liste de fichiers affichera un bouton "Supprimer" pour les administrateurs, qui supprimera le fichier de la liste.
+5.2.2. La liste de fichiers affichera un bouton **Supprimer** pour les administrateurs, qui supprimera le fichier de la liste.
 
-5.2.3. Si un annotateur clique sur le bouton view d'un fichier, il sera redirigé vers la page d'annotation de ce dernier.
+5.2.3. Si un annotateur clique sur le bouton **View** d'un fichier, il sera redirigé vers la page d'annotation de ce dernier.
 
-5.2.4 La liste des fichiers devra être mise en ordre alphabétique.
+5.2.4 La liste des fichiers devra être ordonnée en ordre alphabétique.
 
 ### 5.3 Entités <a name="5.3"></a>
 
@@ -598,13 +598,13 @@ Cette section permettra aux administrateurs de déterminer les entités disponib
 
 5.3.1. La liste affichera les entités du projet, en affichant la couleur choisie pour la catégorie en arrière-plan de la ligne.
 
-5.3.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle entité. Lorsque le bouton est cliqué, une boîte de dialogue apparaîtra permettant de choisir le nom, le type, l’étiquette et la couleur de l’entité.
+5.3.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle entité. Lorsque ce bouton est cliqué, une boîte de dialogue apparaîtra permettant de choisir le nom, le type, l’étiquette et la couleur de l’entité.
 
 5.3.3. Un bouton sur chaque ligne permettra la suppression de l’entité.
 
 5.3.4. Un bouton sur chaque ligne permettra la modification de l’entité (nom, type, étiquette ou couleur).
 
-5.3.5. Les entités dans la liste seront disponibles dans l'interface de Brat comme entity.
+5.3.5. Les entités dans la liste seront disponibles dans l'interface de _Brat_ comme entity.
 
 5.3.6. La liste sera affichée en ordre alphabétique.
 
@@ -612,7 +612,7 @@ Cette section permettra aux administrateurs de déterminer les entités disponib
 
 Cette section permettra aux administrateurs de déterminer les attributs disponibles pour un projet.
 
-5.4.1. La liste affichera les attributs du projet et sera en ordre alphabétique.
+5.4.1. La liste affichera les attributs du projet et sera ordonnée en ordre alphabétique.
 
 5.4.2. Un bouton en haut de la liste permettra d'ajouter un nouvel attribut. Lorsque le bouton est cliqué, une boîte de dialogue apparaîtra permettant le choix du nom et du symbole représentant l'attribut, ainsi qu'un menu déroulant permettant le choix de la catégorie à laquelle il sera appliqué.
 
@@ -626,7 +626,7 @@ Cette section permettra aux administrateurs de déterminer les attributs disponi
 
 Cette section permettra aux administrateurs de déterminer les relations disponibles pour un projet.
 
-5.5.1. La liste affichera les relations du projet et sera en ordre alphabétique.
+5.5.1. La liste affichera les relations du projet et sera ordonnée en ordre alphabétique.
 
 5.5.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle relation. Lorsque le bouton est cliqué, une boîte de dialogue apparaîtra permettant de choisir le nom et la couleur de la relation, ainsi que deux menus déroulants permettant le choix des catégories auxquelles elle sera appliquée.
 
