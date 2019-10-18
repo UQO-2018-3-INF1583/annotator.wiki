@@ -141,6 +141,18 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 
 Il doit pouvoir...
 
+* Visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+
+* Télécharger un fichier ou un corpus entier avec ses différentes annotations.
+
+* créer un compte dans le but d'obtenir le status de membre pour avoir plus d'accès.
+
+#### 2.1.2 Membre <a name="membre"></a>
+
+Un membre peut être soit annotateur ou administrateur de projet
+
+Il doit pouvoir...
+
 * Se connecter au système et avoir une identité unique.
 
 * Se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
@@ -149,15 +161,9 @@ Il doit pouvoir...
 
 * Restaurer le mot de passe en cas de perte.
 
-* Visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+#### 2.1.2.1 Annotateur <a name="annotateur"></a>
 
-* Télécharger un fichier ou un corpus entier avec ses différentes annotations.
-
-#### 2.1.2 Membre <a name="membre"></a>
-
-Un membre peut être soit annotateur ou administrateur de projet
-
-   #### 2.1.2.1 Annotateur <a name="annotateur"></a>
+Tâche assignée par l'administrateur du projet en question.
 
    Il doit pouvoir...
 
@@ -179,7 +185,9 @@ Un membre peut être soit annotateur ou administrateur de projet
 
 * Associer une annotation avec d'autres annotations.
 
-   #### 2.1.2.2 Administrateur de projet <a name="projet"></a>
+#### 2.1.2.2 Administrateur de projet <a name="projet"></a>
+
+Tâche assignée par l'administrateur du système.
 
    Il doit pouvoir...
 
@@ -195,9 +203,9 @@ Un membre peut être soit annotateur ou administrateur de projet
 
 * Supprimer les annotations de ses projets ou valider les annotations qui conviennent et conserver l'historique de toutes les annotations.
 
-* Assigner de nouveaux utilisateurs (annotateurs) de projet.
+* Assigner de nouveaux membres (annotateurs)  à un projet 
 
-* Modifier les informations des utilisateurs actuels (annotateurs) de projet.
+* Modifier les informations des membres actuels (annotateurs ou administrateur de projet) d'un projet.
 
 * Contacter un administrateur de système au besoin.
 
@@ -207,7 +215,9 @@ Il doit pouvoir...
 
 * Créer un compte d'administrateur de projet pour chaque projet.
 
-* Retirer un utilisateur du système.
+* Retirer un membre du système.
+
+* Gérer les utilisateurs (membres) du système.
 
 * Faire des modifications au système lui-même.
 
