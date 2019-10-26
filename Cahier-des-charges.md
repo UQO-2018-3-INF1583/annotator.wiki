@@ -113,13 +113,13 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 
 ## 1. Fonctionnement général <a name="fonctionnement"></a>
 
-* L’application doit être disponible sur le web.
+* 1.1 L’application doit être disponible sur le web.
 
-* L’application doit prendre en compte les différents problèmes d’accès concurrent.
+* 1.2 L’application doit prendre en compte les différents problèmes d’accès concurrent.
 
-* L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
+* 1.3 L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
 
-* L'application doit permettre d'ouvrir un document annoté dans l'interface de brat.
+* 1.4 L'application doit permettre d'ouvrir un document annoté dans l'interface de brat.
 
 ## 2. Utilisateurs <a name="utilisateurs"></a>
 
