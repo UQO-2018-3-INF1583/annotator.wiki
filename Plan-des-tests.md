@@ -247,12 +247,12 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 
 
-### Test 4.1.4.1 le filtrage des annotations dans l'interface graphique - groupe 2
+### Test 4.1.4.1 Le filtrage des annotations dans l'interface graphique - groupe 2
 
 **Objectif** : Vérifier qu'il est possible de filtrer les annotations en utilisant l’interface utilisateur  
 **Références**: 4.1.4.1 Éléments de l'interface graphique  
 **Technique**: En utilisant des mots clés pour la catégorisation et la filtration.  
-**La fonctionnalité point de vue utilisateur**: En cliquant sur un bouton d’une catégorie ou mot clé spécifique on peut voir ou cacher tous les sections annotées par ce mot clé.  
+**La fonctionnalité point de vue utilisateur**: En cliquant sur un bouton d’une catégorie ou mot-clé spécifique on peut voir ou cacher tous les sections annotées par ce mot-clé.  
 **Critère de succès**: On peut cacher ou rendre visible les sections de texte correspondantes lorsqu’on pèse sur un mot ou bouton radio dans l’interface utilisateur.  
 **Considérations particulières**: Existence des sections annotés, le texte est déjà annoté. 
 
@@ -260,8 +260,9 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|Oui|Effectuer un click sur un mot-cle active dans l'interfce graphique||Vérification que les segments annotes par ce mot-cle sont cachees|
-|2|Oui|Effectuer un click sur un mot-cle desactive dans l'interfce graphique||Vérification que les segments annotes par ce mot-cle sont visibles|
+|1|Oui|Effectuer un clic sur un mot-clé activé dans l'interface graphique||Vérification que les segments du texte annotés par ce mot-clé sont cachées|
+|2|Oui|Effectuer un clic sur un mot-clé désactivé dans l'interface graphique||Vérification que les segments du texte annotés par ce mot-clé sont visibles|
+
 
 
 ## 5. Lecteur
