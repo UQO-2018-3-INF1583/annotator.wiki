@@ -128,16 +128,17 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 | | Utilisateurs* | Fonctions |
 | - | - | - |
 | [2.1.1](#lecteur) | Lecteur  | Il doit pouvoir consulter les documents annotés |
-| [2.1.2](#Membre) | Membre |Un membre peut être un annotateur ou un administrateur de projet |
+| [2.1.2](#Membre) | Membre |Un membre peut être assigné la tâche d'annotateur et/ou d'un administrateur de projet |
 | [2.1.2.1](#annotateur) | Annotateur  | Il doit pouvoir consulter et annoter un document |
-| [2.1.2.2](#projet) | Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, gérer les annotations, gérer les documents du projet |
-| [2.1.3](#system) | Administrateur du système  | Il doit pouvoir gérer les administrateurs de projet |
+| [2.1.2.2](#projet) | Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, consolidation des annotations multiples, gérer les documents du projet, hérite des perimissions de l'annotateur|
+| [2.1.3](#system) | Administrateur du système  | Il doit pouvoir gérer les administrateurs de projet|
 
 <i>* Tous types d'utilisateurs a les droits de tous les types qui le précèdent.</i>
 
 <p align="center">Table: Rôles des utilisateurs</p>
 
 #### 2.1.1 Lecteur <a name="lecteur"></a>
+* Le lecteur n'as pas la permission de modifier quoi que ce soit sur les pages projet.
 
 Il doit pouvoir...
 
@@ -149,13 +150,15 @@ Il doit pouvoir...
 
 #### 2.1.2 Membre <a name="membre"></a>
 
-Un membre peut être soit annotateur ou administrateur de projet
+Un membre peut être assigné la tâche d'annotateur et/ou d'un administrateur de projet
+
+* un membre est lecteur de tout projet dont il n'est pas annotateur.
 
 Il doit pouvoir...
 
-* Se connecter au système et avoir une identité unique.
+* Se connecter au système avec une identité unique.
 
-* Se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
+* Se connecter grâce à son compte d’utilisateur et un mot de passe.
 
 * Se connecter grâce à un compte d'un réseau social.
 
