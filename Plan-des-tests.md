@@ -229,6 +229,26 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |3|Oui|Sélectionner le nouveau fragment du texte||Vérification que l'entité est bien fragmentée. La couleur est bien présente.|
 |4|Oui|Recharger le document annoté||L'événement est ajouté au mot ou à la phrase. La couleur est ajoutée. Le but est de vérifier la modification de la base de données|
 
+
+### Test 4.1.2.d le filtrage des annotations - groupe 2
+
+**Objectif** : Vérifier qu'il est possible de filtrer les annotations en utilisant l’interface utilisateur  
+**Références**: 4.1.2  
+**Technique**: En utilisant des mots clés pour la catégorisation et la filtration.  
+**La fonctionnalité point de vue utilisateur**: En cliquant sur un bouton d’une catégorie ou mot clé spécifique on peut voir ou cacher tous les sections annotées par ce mot clé.  
+**Critère de succès**: On peut cacher ou rendre visible les sections de texte correspondantes lorsqu’on pèse sur un mot ou bouton radio dans l’interface utilisateur.  
+**Considérations particulières**: Existence des sections annotés, le texte est déjà annoté. 
+
+#### Scénario de test 4.1.2.d Le filtrage des annotations
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Non|Sélectionner une entité en effectuant un double-click||Vérification que l'entité est bien sélectionnée|
+|2|Oui|Appuyer sur "Add Frag"||Vérification qu'on est entré dans le mode fragmentation|
+|3|Oui|Sélectionner le nouveau fragment du texte||Vérification que l'entité est bien fragmentée. La couleur est bien présente.|
+|4|Oui|Recharger le document annoté||L'événement est ajouté au mot ou à la phrase. La couleur est ajoutée. Le but est de vérifier la modification de la base de données|
+
+
 ### Test 4.1.3 Supprimer une annotation
 
 **Objectif** : Vérifier que la suppression d'une annotation s'effectue correctement.  
