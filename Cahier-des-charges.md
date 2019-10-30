@@ -129,9 +129,9 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 | - | - | - |
 | [2.1.1](#lecteur) | Lecteur  | Il doit pouvoir consulter les documents annotés |
 | [2.1.2](#Membre) | Membre |Un membre peut être assigné la tâche d'annotateur et/ou d'un administrateur de projet |
-| [2.1.2.1](#annotateur) | Annotateur  | Il doit pouvoir consulter et annoter un document |
-| [2.1.2.2](#projet) | Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, consolidation des annotations multiples, gérer les documents du projet, hérite des perimissions de l'annotateur|
-| [2.1.3](#system) | Administrateur du système  | Il doit pouvoir gérer les administrateurs de projet|
+| [2.1.2.1](#annotateur) | Annotateur  | C'est un membre du système qui peut consulter et annoter le ou les documents du projet donc il est annotateur |
+| [2.1.2.2](#projet) | Administrateur du projet  | Il hérite des permissions des annotateurs du projet, il doit pouvoir  gérer la liste des annotateurs et des documents du projet et la consolidation des annotations multiples|
+| [2.1.3](#system) | Administrateur du système  | Il doit pouvoir créer des projets, gérer les administrateurs de projet et les utilisateurs du système|
 
 <i>* Tous types d'utilisateurs a les droits de tous les types qui le précèdent.</i>
 
