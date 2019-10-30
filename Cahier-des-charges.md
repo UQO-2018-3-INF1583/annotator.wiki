@@ -123,7 +123,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 
 ## 2. Utilisateurs <a name="utilisateurs"></a>
 
-### 2.1 Type
+### 2.1 Types
 
 | | Utilisateurs* | Fonctions |
 | - | - | - |
@@ -133,20 +133,25 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 | [2.1.2.2](#projet) | Administrateur du projet  | Il hérite des permissions des annotateurs du projet, il doit pouvoir  gérer la liste des annotateurs et des documents du projet et la consolidation des annotations multiples|
 | [2.1.3](#system) | Administrateur du système  | Il doit pouvoir créer des projets, gérer les administrateurs de projet et les utilisateurs du système|
 
-<i>* Tous types d'utilisateurs a les droits de tous les types qui le précèdent.</i>
+<i>* Tous les types d'utilisateurs ont les droits de tous les types qui le précèdent.</i>
 
 <p align="center">Table: Rôles des utilisateurs</p>
 
 #### 2.1.1 Lecteur <a name="lecteur"></a>
-* Le lecteur n'as pas la permission de modifier quoi que ce soit sur les pages projet.
+* Le lecteur est un utilisateur du système, qui n'est pas forcement connecté et qui possède seulement les droits de lecture lié au système. 
 
 Il doit pouvoir...
+
+* Créer un compte afin d'obtenir le status de membre pour obtenir plus accès.
+
+* Visualiser les différents projets du système.
+
+* Posséder seulement les permissions de lecture liés au projet.
 
 * Visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
 
 * Télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
-* créer un compte dans le but d'obtenir le status de membre pour avoir plus d'accès.
 
 #### 2.1.2 Membre <a name="membre"></a>
 
