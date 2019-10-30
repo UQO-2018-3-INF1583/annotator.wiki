@@ -138,7 +138,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement les expertises par
 <p align="center">Table: Rôles des utilisateurs</p>
 
 #### 2.1.1 Lecteur <a name="lecteur"></a>
-* Le lecteur est un utilisateur du système, qui n'est pas forcement connecté et qui possède seulement les droits de lecture lié au système. 
+* Le lecteur est un utilisateur du système, qui n'est pas forcement connecté et qui possède seulement les droits de lectures liés au système. 
 
 Il doit pouvoir...
 
