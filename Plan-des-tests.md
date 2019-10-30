@@ -263,6 +263,21 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |1|Oui|Effectuer un clic sur un mot-clé activé dans l'interface graphique||Vérification que les segments du texte annotés par ce mot-clé sont cachées|
 |2|Oui|Effectuer un clic sur un mot-clé désactivé dans l'interface graphique||Vérification que les segments du texte annotés par ce mot-clé sont visibles|
 
+**Objectif** : Vérifier qu'il est possible de filtrer les relations en utilisant l’interface utilisateur  
+**Références**: 4.1.4.2 Critère de sélection
+**Technique**: En utilisant des mots clés pour la catégorisation et la filtration.  
+**La fonctionnalité point de vue utilisateur**: En cochant la case d'une relation, l'utilisateur peut choisir de cacher cette dite relation. En cochant de nouveau la relation, ainsi que la ou les catégories des annotations faisant l'objet de la relation, l'utilisateur peut afficher cette relation. 
+**Critère de succès**: La relation est effectivement affichée ou non selon les critères cités plus haut 
+**Considérations particulières**: 
+
+#### Scénario de test 4.1.4.2 Le filtrage des relations
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|Oui|Effectuer un clic sur une relation activée dans l'interface graphique||La relation est cachée|
+|2|Oui|Effectuer un clic sur une relation désactivée dans l'interface graphique sachant qu'aucune des catégories des annotations de la relation n'est cochée||La relation ne doit pas être visible|
+|3|Oui|Effectuer un clic sur une relation désactivée dans l'interface graphique sachant que les catégories des annotations de la relation ont été cochées||La relation doit être visible, ainsi que les annotations qui y sont attachées|
+
 
 
 ## 5. Lecteur
