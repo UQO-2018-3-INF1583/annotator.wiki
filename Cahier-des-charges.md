@@ -436,7 +436,7 @@ Afin de faciliter la revue et le visionnement des annotations, des options de fi
 
 #### 4.1.4.2 Logique de sélection <a name="4.3.2"></a>
 
-La logique entre les cases cochées est AND pour les relations. Si on a un élément deux éléments de types A et B de relation Y, on doit choisir d'afficher les types A, B et la relation Y pour voir l'annotation de la relation.
+Pour afficher une relation, il faut avoir coché le type des deux entités de la relation, ainsi que le type de la relation elle-même.
 
 ### 4.2 <mark>Donnees<a name="donnees"></a></mark>
 
