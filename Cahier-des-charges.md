@@ -426,13 +426,27 @@ Changer la relation.
 Cette section spécifie le fonctionnement des filtres disponibles dans l'interface d'édition d'un document.
 Afin de faciliter la revue et le visionnement des annotations, des options de filtrage devront être offertes aux annotateurs et lecteurs.
 
-#### 4.1.4.1 Éléments de l'interface graphique <a name="4.3.1"></a>
+#### 4.1.4.1 Éléments de l'interface graphique des filtres <a name="4.3.1"></a>
 
-- À droite dans l'écran se trouvent les filtres offerte pour le document ouvert, soit les entités, les relations et les événements.
-- À chaque filtre, une case est cochée par défaut, indiquant que les annotations de ce genre sont affichées.
-- En décochant une case, les annotations de ce genre deviennent entièrement masquées.
+1.  À droite dans l'écran se trouvent les filtres offerte pour le document ouvert, soit les entités, les relations et les événements.
+
+2. Les couleurs des annotations doivent être les mêmes dans le texte et l'index de filtres.
+
+3. Quand un utilisateur ajoute une annotation dont le genre n'était pas encore dans le texte, l'index de filtres doit se mettre à jour afin de l'afficher.
+
+4. Quand un utilisateur supprime la dernière annotation d'un certain genre, l'index de filtres doit se mettre à jour et la retirer.
 
 ![Implémentation des filtres dans l'interface](https://i.imgur.com/OOq8bqs.jpg)
+
+#### 4.1.4.2 Éléments logiques des filtres<a name="4.3.2"></a>
+
+1. À chaque filtre, une case est cochée par défaut, indiquant que les annotations de ce genre sont affichées.
+
+2. En décochant une case, les annotations de ce genre deviennent entièrement masquées.
+
+3. Le délais de mise à jour de l'index de filtres doit être raisonnable.
+
+4. L'index de filtres devrait être à jour avec les filtres offert par le document ouvert, soit les entités, les relations et les événements. 
 
 #### 4.1.4.2 Logique de sélection <a name="4.3.2"></a>
 
