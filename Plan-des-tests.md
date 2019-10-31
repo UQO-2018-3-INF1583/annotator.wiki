@@ -251,7 +251,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 **Objectif** : Vérifier qu'il est possible de filtrer les annotations en utilisant l’interface utilisateur  
 **Références**: 4.1.4.1 Éléments de l'interface graphique  
-**Technique**: En utilisant des mots clés pour la catégorisation et la filtration.  
+**Technique**: En utilisant des boutons radio et des mots clés pour la catégorisation et la filtration.  
 **La fonctionnalité point de vue utilisateur**: En cliquant sur un bouton d’une catégorie ou mot-clé spécifique on peut voir ou cacher tous les sections annotées par ce mot-clé.  
 **Critère de succès**: On peut cacher ou rendre visible les sections de texte correspondantes lorsqu’on pèse sur un mot ou bouton radio dans l’interface utilisateur.  
 **Considérations particulières**: Existence des sections annotés, le texte est déjà annoté. 
