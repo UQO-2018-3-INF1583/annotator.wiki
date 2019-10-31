@@ -263,6 +263,8 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |1|Oui|Effectuer un clic sur un mot-clé activé dans l'interface graphique||Vérification que les segments du texte annotés par ce mot-clé sont cachées|
 |2|Oui|Effectuer un clic sur un mot-clé désactivé dans l'interface graphique||Vérification que les segments du texte annotés par ce mot-clé sont visibles|
 
+### Test 4.1.4.2 Un autre test  - groupe 2
+
 **Objectif** : Vérifier qu'il est possible de filtrer les relations en utilisant l’interface utilisateur  
 **Références**: 4.1.4.2 Critère de sélection
 **Technique**: En utilisant des mots clés pour la catégorisation et la filtration.  
