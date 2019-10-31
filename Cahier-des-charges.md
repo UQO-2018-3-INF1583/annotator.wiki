@@ -428,7 +428,7 @@ Afin de faciliter la revue et le visionnement des annotations, des options de fi
 
 #### 4.1.4.1 Éléments de l'interface graphique des filtres <a name="4.3.1"></a>
 
-1.  À droite dans l'écran se trouvent les filtres offerte pour le document ouvert, soit les entités, les relations et les événements.
+1.  À droite dans l'écran se trouvent les filtres offerts pour le document ouvert, soit les entités, les relations et les événements.
 
 2. Les couleurs des annotations doivent être les mêmes dans le texte et l'index de filtres.
 
