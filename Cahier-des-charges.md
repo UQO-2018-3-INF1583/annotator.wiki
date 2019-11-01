@@ -428,11 +428,11 @@ Afin de faciliter la revue et le visionnement des annotations, des options de fi
 
 #### 4.1.4.1 Éléments de l'interface graphique des filtres <a name="4.3.1"></a>
 
-1.  À droite dans l'écran se trouvent les filtres offerts pour le document ouvert, soit les entités, les relations et les événements.
+1.  À droite dans l'écran se trouvent les filtres offerts pour le document ouvert, soit les entités, les relations et les événements. Ce sont les mots-clés, les genres ou les concepts d'annotations qui sont utilisées pour annoter le texte.   
 
-2. Les couleurs des annotations doivent être les mêmes dans le texte et l'index de filtres.
+2. Quand un utilisateur ajoute une annotation dont le genre n'était pas encore dans le texte, l'index de filtres doit se mettre à jour afin de l'afficher.
 
-3. Quand un utilisateur ajoute une annotation dont le genre n'était pas encore dans le texte, l'index de filtres doit se mettre à jour afin de l'afficher.
+3. Les couleurs des annotations doivent être les mêmes dans le texte que celles de l'index de filtres.
 
 4. Quand un utilisateur supprime la dernière annotation d'un certain genre, l'index de filtres doit se mettre à jour et la retirer.
 
