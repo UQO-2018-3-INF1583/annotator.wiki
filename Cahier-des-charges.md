@@ -805,6 +805,9 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
  8.1.1 role de l'annotateur 
 
  On peut se référer à la [section 2.2](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges/_edit#2121-annotateur-) du cahier de charges puisque le rôle est documenté a cet endroit.
+* Au niveau de la base de données l'annotateur fourni son UserID pour créer un document lié a celui-ci
+* Il est impératif que l'annotateur soit membre du projet
+
 
   ### 8.2 Annotateurs multiples  <a name="annotateurmul"></a>
 
@@ -825,6 +828,7 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 * voir chaque annotation de son corpus
 * comparer les annotations sur toutes les relations
 * valider/choisir l'annotation la plus pertinente
+* valider la combinaison des documents en un corpus lisible
  
                                                
 <img src="https://raw.githubusercontent.com/AliJM0369/Annotateur/master/AnnotateurMultiple.png" />
