@@ -452,7 +452,7 @@ L'utilisateur va pouvoir lire et annoter le texte en utilisant les filtres dispo
 
 #### 4.1.4.2 Éléments logiques des filtres<a name="4.3.2"></a>
 
-1. À chaque filtre, une case est cochée par défaut lors du chargement du document, indiquant que les annotations de ce genre sont affichées.
+1. Lorsque l’utilisateur charge le document, au début de son travail avec celui-ci, les filtres du document doivent être en état actif (cochés) si le document possède des annotations de ces filtres. ET la case du filtre est cochée si le filtre indiquant que le filtre est actif. 
 
 2. En décochant une case, les annotations de ce genre deviennent entièrement masquées.
 
