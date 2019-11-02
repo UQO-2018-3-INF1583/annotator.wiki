@@ -426,7 +426,7 @@ Changer la relation.
 Cette section spécifie le fonctionnement des filtres disponibles dans l'interface d'édition d'un document.
 Afin de faciliter la revue et le visionnement des annotations, des options de filtrage devront être offertes aux annotateurs et lecteurs.
 
-L'utilisateur va pouvoir lire et annoter le texte en utilisant les filtres disponibles déjà dans la table de filtres pour ce document. Si l'utilisateur voudra annoter un mot avec un nouveau filtre, celui-ci pourra le créer et l'enregistrer dans le tableau de filtres de ce document. Il pourra aussi importer un autre filtre de l'index des filtres central et le mettre disponible pour ce document.
+L'utilisateur va pouvoir lire et annoter le texte en utilisant les filtres disponibles déjà dans la table de filtres pour ce document. Si l'utilisateur voudra annoter un mot avec un nouveau filtre, celui-ci pourra le créer et l'enregistrer dans le tableau de filtres de ce document. Il pourra aussi importer un autre filtre de l'index des filtres central du projet et le mettre disponible pour ce document.
 
 À droite dans l'écran se trouve les filtres offerts pour le document ouvert, soit les entités, les relations et les événements. Ce sont les mots-clés, les genres ou les concepts d'annotations qui sont utilisées pour annoter le texte. Ce tableau de filtres est relié à l'index central des filtres. L'index central possède tous les filtres possibles pour l'annotation d'un document dans un projet. Le tableau de l'interface graphique n'affiche pas, par défaut, tous les filtres possibles pour le document en question mais peut communiquer avec l'index central des filtres pour en rajouter un filtre au besoin. L'utilisateur peut aussi ajouter des nouveaux filtres ou genres d'annotations directement dans le tableau des filtres. Pour assurer la congruence avec l'index central des filtres, le tableau des filtres d'un document doit communiquer avec l'index central et s'assurer que le même mot-clé n'est pas déjà utilisé. Si le filtre que l'utilisateur crée existe déjà l'interface graphique va notifier l'utilisateur. L'utilisateur pourra aussi voir une liste de filtres qu'il pourra ajouter dans la table des filtres d'un document lorsque celui-ci veut en rajouter un. 
 
@@ -456,7 +456,7 @@ L'utilisateur va pouvoir lire et annoter le texte en utilisant les filtres dispo
 
 2. En décochant une case, les annotations de ce genre deviennent entièrement masquées.
 
-3. Le tableau de filtres d'un document doit communiquer avec l'index central de filtres et notifier l'utilisateur si celui-ci crée un nouveau filtre qui existe déjà dans l'index central de filtres.
+3. Le tableau de filtres d'un document doit communiquer avec l'index central de filtres et mettre en avis l'utilisateur si celui-ci crée un nouveau filtre qui existe déjà dans l'index central de filtres du projet.
 
 
 #### 4.1.4.2 Logique de sélection <a name="4.3.2"></a>
