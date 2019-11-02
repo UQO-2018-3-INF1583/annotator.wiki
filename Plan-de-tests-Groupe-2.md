@@ -166,7 +166,7 @@ Boîte noire, on ne regarde pas le code
 
 ### Référence au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
 
-Sectionn 4.1.4.1 :  Éléments de l&#39;interface graphique des filtres.
+Section 4.1.4.1 :  Éléments de l&#39;interface graphique des filtres.
 
 Fonction 4 :  Quand un utilisateur supprime la dernière annotation d&#39;un certain genre, le tableau de filtres doit se mettre à jour et décocher le filtre de cette annotation dans le tableau de filtres de ce document.
 
