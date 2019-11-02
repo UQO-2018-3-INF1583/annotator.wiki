@@ -219,15 +219,19 @@ Tâche assignée par l'administrateur du système.
 
 #### 2.1.3 Administrateur du système <a name="system"></a>
 
+L'administrateur système est un utilisateur connecté du système, qui possède tous les droits sur les utilisateurs du système
+
 Il doit pouvoir...
 
-* Créer un compte d'administrateur de projet pour chaque projet.
+* Créer des projets et des administrateurs de projets pour chaque projet.
+
+* Assigner des administrateurs de projets sur un ou des projets.
+
+* Visualiser ou modifier les utilisateurs (membres) du système.
 
 * Retirer un membre du système.
 
-* Gérer les utilisateurs (membres) du système.
-
-* Faire des modifications au système lui-même.
+* Faire des modifications au système lui-même en cas de besoin.
 
 ## 3. Interfaces <a name="interfaces"></a>
 
