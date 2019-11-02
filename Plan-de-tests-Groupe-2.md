@@ -55,7 +55,7 @@ Boîte noire, on ne regarde pas le code
 
 Section 4.1.4.1 : Éléments de l&#39;interface graphique des filtres.
 
-Fonction 2 :  L&#39;utilisateur pourra annoter le texte, en sélectionnant une partie du texte puis en faisant un clic-droit, l&#39;option &quot;ajouter une annotation&quot; va être affichée si le texte n&#39;est pas annoté et l&#39;option &quot;supprimer une annotation&quot; si le texte est annoté.
+Fonction 2 :  L'utilisateur pourra annoter le texte en sélectionnant un segment du texte. Si le segment de texte n'est pas déjà annoté, l'utilisateur pourra choisir le genre d'annotation puis annoter le segment. Si le segment est déjà annoté l'utilisateur pourra enlever l'annotation.
 
 ### Les objectifs principaux du test:
 
@@ -66,18 +66,15 @@ Vérifier que l&#39;utilisateur peut ajouter ou supprimer des annotations dans l
 1. L&#39;utilisateur ouvre la page du document à annoter.
 2. Les filtres et les annotations se chargent.
 3. L&#39;utilisateur sélectionne un segment de texte pas annoté.
-4. L&#39;utilisateur effectue un clic-droit sur le segment,
-5. Une fenêtre d&#39;options apparaît
-6. Sélectionner l&#39;option &quot;nouvelle d&#39;annotation&quot;
-7. Le texte va être coloriée dans la couleur du filtre de cette annotation et le nom du filtre va apparaître au-dessus du segment annoté.
+4. L’utilisateur choisit le genre d’annotation à mettre, ou le filtre à mettre. 
+5. Le texte va être coloriée dans la couleur du filtre de cette annotation et le nom du filtre va apparaître au-dessus du segment annoté.
 
 #### Contraintes liées à ce scénario:
 
 1. Existence des filtres disponibles pour le document en question, dans le tableau de filtres.
 2. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
 3. Un utilisateur doit faire les étapes demandées de lui pour effectuer ce test. Intervention humaine.
-4. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
-5. Un utilisateur doit avoir le droit d&#39;annoter le document.
+4. Un utilisateur doit avoir le droit d&#39;annoter le document.
 
 #### Les données en entrée, les résultats attendus et les critères de validation:
 
@@ -94,10 +91,8 @@ Vérifier que l&#39;utilisateur peut ajouter ou supprimer des annotations dans l
 1. L&#39;utilisateur ouvre la page du document à annoter.
 2. Les filtres et les annotations se chargent.
 3. L&#39;utilisateur sélectionne un segment de texte annoté.
-4. L&#39;utilisateur effectue un clic-droit sur le segment.
-5. Une fenêtre d&#39;options apparaît
-6. Sélectionner l&#39;option &quot;supprimer l&#39;annotation&quot;
-7. Le texte va se de-colorier et le nom du filtre va disparaitre au-dessus du segment annoté.
+4. L’utilisateur supprime l’annotation. 
+5. Le texte va se de-colorier et le nom du filtre va disparaitre au-dessus du segment annoté.
 
 #### Contraintes liées à ce scénario:
 
@@ -105,13 +100,12 @@ Vérifier que l&#39;utilisateur peut ajouter ou supprimer des annotations dans l
 2. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
 3. Existence de segments annotés dans le texte.
 4. Un utilisateur doit faire les étapes demandées de lui pour effectuer ce test. Intervention humaine.
-5. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
-6. Un utilisateur doit avoir le droit d&#39;annoter le document.
+5. Un utilisateur doit avoir le droit d&#39;annoter le document.
 
 #### Les données en entrée, les résultats attendus et les critères de validation:
 
 1. Données en entrée: N/A
-2. Les résultats attendus: Le segment de texte est annoté.
+2. Les résultats attendus: Le segment de texte n'est pas annoté.
 3. Critère de validation : L&#39;utilisateur peut facilement enlever une annotation dans le texte.
 
 
