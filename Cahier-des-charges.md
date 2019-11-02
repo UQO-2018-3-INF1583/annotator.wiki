@@ -802,12 +802,31 @@ Les annotations ajoutées à un projet par l'annotateur devront être sauvegard�
 
   Lorsqu’un annotateur désire travailler sur un document, il prend une copie de ce dernier et ajoute ses annotations.  À tout moment il peut sauvegarder son travail et continuer ses annotations à un moment ultérieur.  Lorsque l’annotateur aura terminé ses annotations, il soumettra son travail à l’administrateur du projet (Expert) qui pourra valider les annotations et ainsi rendre le document final disponible/public en lecture seulement aux utilisateurs. Le document final ne fera aucune mention de l’annotateur.Seul l’expert a l’information quant aux auteurs des annotations de chaque copie du corpus.
 
+ 8.1.1 role de l'annotateur 
+
+ On peut se référer à la [section 2.2](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges/_edit#2121-annotateur-) du cahier de charges puisque le rôle est documenté a cet endroit.
+
   ### 8.2 Annotateurs multiples  <a name="annotateurmul"></a>
 
   Quand plusieurs annotateurs doivent annoter un document, ils auront chacun une copie du document original sur laquelle ils pourront travailler.  Chaque annotateur aura un accès total (lecture du document et écriture des annotations) à sa propre copie, mais ne pourra pas accéder aux copies des autres annotateurs. Il est important de noter qu’un annotateur ne devrait en aucun cas pouvoir éditer le corpus lui-même.
-Une fois qu’un annotateur aura terminé son travail, il pourra soumettre sa copie à l’administrateur du projet (Expert).  Lorsque toutes les copies auront été soumises ou quand l’administrateur du projet décide qu’il y en a assez de copies pour produire le document final (public), il combinera toutes les copies annotées en un document intermédiaire qui contiendra toutes les annotations de tous les annotateurs.  Une fois que ce document est généré, l’annotateur du projet examinera chacune des annotations trouvées dans le document intermédiaire et ainsi décidera quelles annotations devraient se retrouver dans le document final.  Pour lui faciliter la tâche, l’administrateur du projet pourrait aussi utiliser un algorithme qui va approuver les annotations si le taux de similarité est au-dessus de 90 %, et ceci en fonction du nombre  d’annotateurs qui auront soumis leurs copies.
-Finalement, lorsque l’examen du document intermédiaire est terminé, l’administrateur du projet génère la version finale qui contient toutes les annotations approuvées. On ne devrait trouver dans cette version finale aucune documentation , aucun commentaire, ni aucune information qui indique les annotations effectuées par les différents annotateurs du projet. 
 
+ 8.2.1 documents annotés 
+
+ Chaque document annoté devra ainsi respecter certaines contraintes: 
+* le document associé a l'annotateur n'est visible et modifiable que par son propriétaire et l'administrateur de projet
+* chaque annotateur a son document uniquement si il est associé au projet
+* annoter son document en temps réel sans influencer le travail des autres
+
+ 8.2.2 combinaison des annotations
+
+ Lorsque l’examen du document intermédiaire est terminé, l’administrateur du projet génère la version finale qui contient toutes les annotations approuvées. On ne devrait trouver dans cette version finale aucune documentation , aucun commentaire, ni aucune information qui indique les annotations effectuées par les différents annotateurs du projet. 
+
+ L'administrateur du projet doit pouvoir : 
+* voir chaque annotation de son corpus
+* comparer les annotations sur toutes les relations
+* valider/choisir l'annotation la plus pertinente
+ 
+                                               
 <img src="https://raw.githubusercontent.com/AliJM0369/Annotateur/master/AnnotateurMultiple.png" />
 
   ## 9. Permission <a name="permission"></a>
@@ -953,3 +972,7 @@ Il est ensuite possible d’ajouter ou de supprimer des utilisateurs, en leur af
   ![bratinfo](https://preview.ibb.co/hrNMR9/brat.jpg)
 
   Popup montrant des informations supplémentaires de Wikipedia pour une annotation
+
+***
+
+***
