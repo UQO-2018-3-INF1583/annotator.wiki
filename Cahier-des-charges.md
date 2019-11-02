@@ -435,7 +435,7 @@ L'utilisateur va pouvoir lire et annoter le texte en utilisant les filtres dispo
 
 1.  Le tableau de filtres se trouve à droite de l'écran puis offre une liste de filtres disponibles pour le document en question. 
 
-2. L'utilisateur pourra annoter le texte, en sélectionnant une partie du texte puis en faisant un clic-droit l'option "ajouter une annotation" va être affichée si le texte n'est pas annoté et l'option "supprimer une annotation" si le texte est annoté.
+2. L'utilisateur pourra annoter le texte, en sélectionnant une partie du texte puis en faisant un clic-droit, l'option "ajouter une annotation" va être affichée si le texte n'est pas annoté et l'option "supprimer une annotation" si le texte est annoté.
 
 3. Les couleurs des annotations doivent être les mêmes dans le texte que celles du tableau de filtres.
 
