@@ -1,4 +1,4 @@
-#### **Plan de tests – groupe 2**
+# **Plan de tests – groupe 2**
 
 #### **4.1.4.1 Éléments de l&#39;interface graphique des filtres**
 
