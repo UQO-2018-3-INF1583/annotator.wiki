@@ -31,7 +31,7 @@ Vérifier que l&#39;interface du tableau de filtres est affichée, qu&#39;on peu
 
 1. Existence des filtres disponibles pour le document en question, dans le tableau de filtres.
 2. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
-3. Un utilisateur doit faire les étapes demandées de lui pour effectuer ce test. Intervention humaine. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
+3. Un utilisateur doit faire les étapes demandées de lui pour effectuer ce test. Intervention humaine. 
 
 #### Les données en entrée, les résultats attendus et les critères de validation :
 
