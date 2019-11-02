@@ -177,7 +177,7 @@ La mise à jour de la table des filtres et la suppression d&#39;un genre d&#39;a
 ### Une description de scénario 1 (défaut)
 
 1. L&#39;utilisateur ouvre la page du document à annoter.
-2. L&#39;utilisateur attend le chargement des filtres et des annotations dans le texte.
+2. Les filtres et les annotations se chargent.
 3. L&#39;utilisateur sélectionne un segment de texte annoté.
 4. L&#39;utilisateur supprime l'annotation. 
 5. L&#39;utilisateur répète les actions 3 à 4 pour tous les annotations d&#39;un genre dans le texte, jusqu&#39;à ce que tous les annotations de ce genre dans le texte sont enlevées.
