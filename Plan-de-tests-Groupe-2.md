@@ -1,16 +1,6 @@
-# **Plan de tests – groupe 2**
+pas le code
 
-#### **4.1.4.1 Éléments de l&#39;interface graphique des filtres**
-
-1. Test pour vérifier que l&#39;interface du tableau de filtres est affichée
-
-- **Le type de test :**
-
-Fonctionnel, on vérifie le fonctionnement d&#39;une composante.
-
-Boîte noire, on ne regarde pas le code
-
-- **Référence au** [**cahier des charges**](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
+### Référence au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
 
 Section 4.1.4.1 :  Éléments de l&#39;interface graphique des filtres.
 
@@ -18,20 +8,20 @@ Fonction 1 :  Le tableau de filtres se trouve à droite de l&#39;écran puis off
 
 - **Les objectifs principaux :** vérifier que l&#39;interface du tableau de filtres est affichée, qu&#39;on peut voir la liste de filtres et qu&#39;ils sont à la bonne position dan l&#39;écran.
 
-**Description de scénario 1 (défaut) :**
+### Description de scénario 1 (défaut) :
 
 1. L&#39;utilisateur ouvre la page du document à annoter.
 2. Les filtres et les annotations se chargent.
 3. L&#39;utilisateur vérifie la position du tableau de filtres dans l&#39;interface graphique, elle doit être à droite du document.
 4. Puis l&#39;utilisateur vérifie qu&#39;il y a des filtres affichées dans le tableau.
 
-- **Contraintes liées à ce scénario :**
+### Contraintes liées à ce scénario :
 
 1. Existence des filtres disponibles pour le document en question, dans le tableau de filtres.
 2. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
 3. Un utilisateur doit faire les étapes demandées de lui pour effectuer ce test. Intervention humaine. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
 
-- ****** Les données en entrée, les résultats attendus et les critères de validation :**
+### Les données en entrée, les résultats attendus et les critères de validation :
 
 1. Données en entrée: N/A
 2. Les résultats attendus: la table est affichée à droite de l&#39;écran puis elle contient des filtres.
