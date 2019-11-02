@@ -435,13 +435,13 @@ L'utilisateur va pouvoir lire et annoter le texte en utilisant les filtres dispo
 
 1.  Le tableau de filtres se trouve à droite de l'écran puis offre une liste de filtres disponibles pour le document en question. 
 
-2. Quand un utilisateur ajoute une annotation dont le genre n'était pas encore dans le texte, le tableau de filtres doit se mettre à jour afin de l'afficher.
+2. L'utilisateur pourra annoter le texte, en sélectionnant une partie du texte puis en faisant un clic-droit l'option "ajouter une annotation" va être affichée si le texte n'est pas annoté et l'option "supprimer une annotation" si le texte est annoté.
 
 3. Les couleurs des annotations doivent être les mêmes dans le texte que celles du tableau de filtres.
 
 4. Quand un utilisateur supprime la dernière annotation d'un certain genre, le tableau de filtres doit se mettre à jour et décocher le filtre de cette annotation dans le tableau de filtres de ce document.
 
-5. Le tableau de filtres doit avoir une section dans l'interface graphique ou l'utilisateur peut en ajouter un nouveau filtre. Cette section peut ressembler à, par exemple, un bouton "Add Filter" en bas de la liste des filtres. 
+5. Le tableau de filtres doit avoir une section dans l'interface graphique ou l'utilisateur peut en ajouter un nouveau filtre. Cette section peut ressembler à, par exemple, un bouton "Add Filter" en bas de la liste des filtres. Aussi, en cliquant ce bouton, une fenêtre doit être affichée pour l'utilisateur où il peut écrire le nom du nouveau filtre et le sauvegarder. Cette fenêtre doit aussi donner à l'utilisateur une liste de filtres existantes dans l'index central de filtres du projet puis l'option de sélectionner un de ces filtres.
 
 6. Le tableau de filtres du document doit avoir une section ou un utilisateur pourra supprimer un filtre de la liste. Cette section peut ressembler à, par exemple, un bouton "Delete Filter" à côté de chaque filtre. 
 
