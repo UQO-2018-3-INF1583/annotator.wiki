@@ -144,8 +144,7 @@ Fonction 3 : Les couleurs des annotations doivent être les mêmes dans le texte
 1. Existence des filtres disponibles pour le document en question, dans le tableau de filtres.
 2. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
 3. Un utilisateur doit faire les étapes demandées de lui pour effectuer ce test. Intervention humaine.
-4. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
-5. Un utilisateur doit avoir le droit d&#39;annoter le document.
+4. Un utilisateur doit avoir le droit d&#39;annoter le document.
 
 #### Les données en entrée, les résultats attendus et les critères de validation.
 
@@ -190,8 +189,7 @@ La mise à jour de la table des filtres et la suppression d&#39;un genre d&#39;a
 2. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
 3. Existence de segments annotés dans le texte.
 4. Un utilisateur doit faire les étapes demandées de lui pour effectuer ce test. Intervention humaine.
-5. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
-6. Un utilisateur doit avoir le droit d&#39;annoter le document.
+5. Un utilisateur doit avoir le droit d&#39;annoter le document.
 
 #### Les données en entrée, les résultats attendus et les critères de validation.
 
@@ -239,9 +237,8 @@ Vérifier que l&#39;utilisateur peut ajouter un filtre dans le tableau de filtre
 4. Existence d&#39;un Index central de filtres pour le projet
 5. Existence d&#39;un lien entre la table de filtres d&#39;un document et l&#39;index central de filtres.
 6. Un utilisateur doit faire les étapes demandées de lui pour effectuer ce test. Intervention humaine.
-7. Un utilisateur doit avoir accès au document.
-8. Un utilisateur doit avoir le droit d&#39;annoter le document.
-9. Un utilisateur doit avoir le droit d&#39;ajouter et de supprimer des filtres.
+7. Un utilisateur doit avoir le droit d&#39;annoter le document.
+8. Un utilisateur doit avoir le droit d&#39;ajouter et de supprimer des filtres.
 
 #### Les données en entrée, les résultats attendus et les critères de validation.
 
@@ -269,9 +266,8 @@ Vérifier que l&#39;utilisateur peut ajouter un filtre dans le tableau de filtre
 4. Existence d&#39;un Index central de filtres pour le projet
 5. Existence d&#39;un lien entre la table de filtres d&#39;un document et l&#39;index central de filtres.
 6. Un utilisateur doit faire les étapes demandées de lui pour effectuer ce test. Intervention humaine.
-7. Un utilisateur doit avoir accès au document.
-8. Un utilisateur doit avoir le droit d&#39;annoter le document.
-9. Un utilisateur doit avoir le droit d&#39;ajouter et de supprimer des filtres.
+7. Un utilisateur doit avoir le droit d&#39;annoter le document.
+8. Un utilisateur doit avoir le droit d&#39;ajouter et de supprimer des filtres.
 
 #### Les données en entrée, les résultats attendus et les critères de validation.
 
@@ -356,9 +352,8 @@ Vérifier que lorsque l&#39;utilisateur ajoute ou supprime un filtre, l&#39;inte
 2. Existence d&#39;un tableau de filtres avec le bouton « Add Filter » et la fenêtre d&#39;options d&#39;ajout de filtres.
 3. Existence d&#39;un projet auquel le document en question fait partie.
 4. Un utilisateur doit faire les étapes demandées de lui pour effectuer ce test. Intervention humaine.
-5. Un utilisateur doit avoir accès au document.
-6. Un utilisateur doit avoir le droit d&#39;annoter le document.
-7. Un utilisateur doit avoir le droit d&#39;ajouter et de supprimer des filtres.
+5. Un utilisateur doit avoir le droit d&#39;annoter le document.
+6. Un utilisateur doit avoir le droit d&#39;ajouter et de supprimer des filtres.
 
 #### Les données en entrée, les résultats attendus et les critères de validation.
 
@@ -380,8 +375,7 @@ Vérifier que lorsque l&#39;utilisateur ajoute ou supprime un filtre, l&#39;inte
 2. Existence du bouton « Delete FIlter » situe à côté de chaque filtre. Et l&#39;existence de la fonctionnalité à enlever un filtre.
 3. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
 4. Un utilisateur doit faire les étapes demandées de lui pour effectuer ce test. Intervention humaine.
-5. Un utilisateur doit avoir accès au document.
-6. Un utilisateur doit avoir le droit d&#39;ajouter et de supprimer des filtres.
+5. Un utilisateur doit avoir le droit d&#39;ajouter et de supprimer des filtres.
 
 #### Les données en entrée, les résultats attendus et les critères de validation.
 
@@ -505,8 +499,7 @@ Vérifier que l&#39;interface graphique met en avis l&#39;utilisateur lorsque ce
   5. Existence d&#39;un lien entre la table de filtres d&#39;un document et l&#39;index central de filtres.
   6. Existence d&#39;un mécanisme de notification d&#39;usager correspondant.
   7. Un utilisateur doit faire les étapes demandées de lui pour effectuer ce test. Intervention humaine.
-  8. Un utilisateur doit avoir accès au document.
-  9. Un utilisateur doit avoir le droit d&#39;ajouter et de supprimer des filtres.
+  8. Un utilisateur doit avoir le droit d&#39;ajouter et de supprimer des filtres.
 
 #### Les données en entrée, les résultats attendus et les critères de validation.
 
