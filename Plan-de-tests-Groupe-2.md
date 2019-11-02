@@ -202,7 +202,6 @@ La mise à jour de la table des filtres et la suppression d&#39;un genre d&#39;a
 
 #### Les données en entrée, les résultats attendus et les critères de validation.
 
-1.
   1. Données en entrée: N/A
   2. Les résultats attendus: Une fois la dernière annotation d&#39;un genre est supprimée du texte, le filtre se met à jour et se montre dans un état inactif ou décochée.
   3. Critère de validation : L&#39;utilisateur peut facilement distinguer entre un filtre inactif (décoché) et actif (coché)
@@ -421,14 +420,12 @@ Vérifier que les filtres sont en état actif lors du chargement du document pui
 
 ### Description de scénario (défaut) :
 
-1.
   1. L&#39;utilisateur ouvre la page du document à annoter.
   2. Les filtres et les annotations dans le texte se chargent.
   3. L&#39;utilisateur vérifie que pour chaque genre d&#39;annotation dans le texte, le filtre correspondant est actif puis sa case est cochée.
 
 #### Contraintes liées à ce scénario :
 
-1.
   1. Existence des filtres disponibles pour le document en question, dans le tableau de filtres.
   2. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
   3. Existence des annotations dans le texte.
@@ -436,7 +433,6 @@ Vérifier que les filtres sont en état actif lors du chargement du document pui
 
 #### Les données en entrée, les résultats attendus et les critères de validation.
 
-1.
   1. Données en entrée: N/A
   2. Les résultats attendus: Les filtres sont actifs puis leurs cases sont cochées lorsque l&#39;utilisateur charge le document et qu&#39;il y a des annotations de ces filtres dans le texte.
   3. Critère de validation : L&#39;utilisateur peut facilement voir que le filtre est en état actif.
@@ -461,7 +457,6 @@ S&#39;assurer que seulement les filtres actifs vont être affichées dans le tex
 
 ### Description de scénario (défaut) :
 
-1.
   1. L&#39;utilisateur ouvre la page du document à annoter.
   2. Les filtres et les annotations dans le texte se chargent.
   3. Repérer une annotation d&#39;un filtre X dans le texte.
@@ -470,7 +465,6 @@ S&#39;assurer que seulement les filtres actifs vont être affichées dans le tex
 
 #### Contraintes liées à ce scénario :
 
-1.
   1. Existence des filtres disponibles pour le document en question, dans le tableau de filtres.
   2. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
   3. Existence des annotations dans le texte.
@@ -479,7 +473,6 @@ S&#39;assurer que seulement les filtres actifs vont être affichées dans le tex
 
 #### Les données en entrée, les résultats attendus et les critères de validation.
 
-1.
   1. Données en entrée: N/A
   2. Les résultats attendus: Lorsque l&#39;utilisateur décoche une case d&#39;un filtre dans le tableau des filtres, les annotations de ce genre vont se masquer dans le texte.
   3. Critère de validation : L&#39;utilisateur peut facilement masquer des annotations.
@@ -504,7 +497,6 @@ Vérifier que l&#39;interface graphique met en avis l&#39;utilisateur lorsque ce
 
 ### Description de scénario (défaut) :
 
-1.
   1. L&#39;utilisateur ouvre la page du document à annoter.
   2. Les filtres et les annotations dans le texte se chargent.
   3. L&#39;utilisateur clique sur le bouton &quot;Add Filter&quot;
@@ -513,7 +505,6 @@ Vérifier que l&#39;interface graphique met en avis l&#39;utilisateur lorsque ce
 
 #### Contraintes liées à ce scénario :
 
-1.
   1. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
   2. Existence d&#39;un tableau de filtres avec le bouton « Add Filter » et la fenêtre d&#39;options d&#39;ajout de filtres.
   3. Existence d&#39;un projet auquel le document en question fait partie.
@@ -526,7 +517,6 @@ Vérifier que l&#39;interface graphique met en avis l&#39;utilisateur lorsque ce
 
 #### Les données en entrée, les résultats attendus et les critères de validation.
 
-1.
   1. Données en entrée: N/A
   2. Les résultats attendus: Lorsque l&#39;utilisateur ajoute un filtre dont le nom existe déjà celui-ci est mis au courant par un message.
   3. Critère de validation : L&#39;utilisateur peut facilement voir le message.
