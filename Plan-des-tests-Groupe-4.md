@@ -30,8 +30,6 @@ Test pour vérifier que la méthode canActivate renvoie vrai si un rôle est env
 
 Test pour vérifier que la méthode canActivate renvoie faux si un rôle envoyé n'existe pas dans l'application
 
-/* Tests de cahier de charges - Lecteur */
-
 Test pour vérifier que l'on peut créer un compte avec l'interface 
 
 Test pour vérifier que l'on peut créer un compte avec le réseau social 
@@ -41,8 +39,6 @@ Test pour vérifier que l'on peut se connecter  avec un compte
 Test pour vérifier que l'on peut se connecter  avec un compte de réseau social
 
 Test pour vérifier que l'0n ne peyt pas deux utilistateur avec la même identité
-
-/* Test pour admin système*/
 
 Test pour vérifier qu'il puisse créer un projet
 
