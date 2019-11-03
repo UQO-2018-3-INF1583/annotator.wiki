@@ -176,25 +176,23 @@ Il doit pouvoir...
 
 Tâche assignée par l'administrateur du projet en question.
 
-   Il doit pouvoir...
+Il doit pouvoir :
 
-* sélectionner un fichier à annoter si ce fichier fait partie de son projet.
-
-* Créer une nouvelle page d'annotation.
-
-* Sélectionner une page d'annotation existante.
+* Sélectionner une page d'annotation existante. 
 
 * Visualiser les annotations existantes et les textes correspondants.
 
-* Supprimer une annotation existante.
+* Supprimer une annotation existante dont qu’il a réalisé .
 
 * Ajouter une nouvelle annotation à partir d'un texte sélectionné.
 
-* Modifier une annotation à partir d'une annotation sélectionnée.
+* Modifier qu’une annotation à partir d'une annotation sélectionnée réalisé par lui-même .
 
 * Associer plusieurs annotations au même texte.
 
 * Associer une annotation avec d'autres annotations.
+
+* Contacter son administrateur de projet ou les autres annotateurs au besoin.
 
 #### 2.1.2.2 Administrateur de projet <a name="projet"></a>
 
