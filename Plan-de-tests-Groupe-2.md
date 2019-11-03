@@ -194,7 +194,8 @@ La mise à jour de la table des filtres et la suppression d&#39;un genre d&#39;a
 #### Les données en entrée, les résultats attendus et les critères de validation.
 
   1. Données en entrée: N/A
-  2. Les résultats attendus: Une fois la dernière annotation d&#39;un genre est supprimée du texte, le filtre se met à jour et se montre dans un état inactif ou décochée.
+  2. Les résultats attendus: Une fois la dernière annotation d&#39;un genre est supprimée du texte, l'interface graphique 
+  se à jour et montre le filtre dans un état inactif ou décochée.
   3. Critère de validation : L&#39;utilisateur peut facilement distinguer entre un filtre inactif (décoché) et actif (coché)
 
 
