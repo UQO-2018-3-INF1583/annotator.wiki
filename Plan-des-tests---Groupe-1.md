@@ -1,21 +1,30 @@
 # Plan des tests - Groupe 1 (Automne 2019)
 ## II [header 2]
 ### III [header 3]
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|[numero de l'etape]|[si oui ou non un resultat est compare]|[action du test]|[input]|[expected output]|
+
 Attention: Les points de contrôle indiquent les endroits où vous devez comparer les résultats obtenus par vos tests et les valeurs attendues, représentant une exécution sans problèmes.
 
-## 1. [titre d'une section des tests]
+## 1. Gestion de projet (Project Manager)
 
-### Test [numero du test] - [Titre du test]
+### Test 1.1 - Changement d'état d'un projet
 
-**Objectif** : [mettre l'objectif du test ici] 
+**Objectif** : Vérifier qu'il est possible pour un utilisateur de l'application de modifier l'état du projet à travers l'interface Gestion de projet. 
 **Références**: [reference au cahier des charges]  
-**Technique**: [technique utiliser pour le test]  
-**Critère de succès**: [Comment fait-on pour savoir si le test est bon]
-**Considérations particulières**: [exigences pour effectuer le test (ex: connection a l'internet)]
+**Technique**: Test fonctionnel.
+**Critère de succès**: L'état du projet est sauvegardé suite à une modification et reste inchanger lorsque le projet est resélectionné. 
+**Considérations particulières**: L'utilisateur doit être un administrateur du projet qui est sélectionné.
 
-#### Scénario du test [numero du test]
+#### Scénario du test 1.1
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|[numero de l'etape]|[si oui ou non un resultat est compare]|[action du test]|[input]|[expected output]|
-|exemple|exemple|exemple|exemple|exemple|
+|1|non|sélection d'un projet dans la liste des projets (cliquer sur l'option view)|N\A|N\A|
+|2|oui|sélection d'un état en cliquant sur le dropdown|'Finish'|'Finish'|
+|3|non|Cliquer sur l'option de sauvegarde d'un projet|N\A|N\A|
+|4|non|Retourner sur l'interface de sélection de projet|N\A|N\A|
+|5|oui|Sélectionner le même projet qu'à l'étape 1|N\A|'Finish'|
+
+**Résumé du test**: L'utilisateur sélectionne un projet dont il est l'un des administrateurs et clique sur le dropdown pour l'état d'un projet. Sélectionne l'état 'Finish' et l'état devrait maintenant être 'Finish'. L'utilisateur sauvegarde le projet et l'état est sauvegardé dans la base de données. L'utilisateur retourne sur l'interface de sélection de projet et la 'state' devrait être 'Finish' du projet sélectionné au début du test.
