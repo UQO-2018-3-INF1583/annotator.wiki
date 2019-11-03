@@ -152,49 +152,49 @@ Il doit pouvoir...
 
 * Télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
-
-#### 2.1.2 Membre <a name="membre"></a>
-
-Un membre peut être assigné la tâche d'annotateur et/ou d'un administrateur de projet
-
-* un membre est lecteur de tout projet dont il n'est pas annotateur.
-
-Il doit pouvoir...
-
 * Se connecter au système avec une identité unique.
 
 * Se connecter grâce à son compte d’utilisateur et un mot de passe.
 
 * Se connecter grâce à un compte d'un réseau social.
 
+
+#### 2.1.2 Membre <a name="membre"></a>
+
+Un membre est un utilisateur qu’on peut assigner la tâche d'annotateur ou d'administrateur de projet.  
+
+Il doit pouvoir...
+
+* Consulter n’importe quel projet dont il n'est pas annotateur.
+
 * Restaurer le mot de passe en cas de perte.
+
+* Demander l’obtention pour la tache annotateur ou d’administrateur d’un projet 
+
 
 #### 2.1.2.1 Annotateur <a name="annotateur"></a>
 
+Tâche assignée par l'administrateur du projet en question.
 
-Une tâche lié à un projet qui est attribué à plusieurs membres du système et un membre peut être un annotateur du Système.
+   Il doit pouvoir...
 
-   Il doit pouvoir : 
-
-* Sélectionner un fichier à annoter si ce fichier fait partie de son projet.
+* sélectionner un fichier à annoter si ce fichier fait partie de son projet.
 
 * Créer une nouvelle page d'annotation.
 
-* Sélectionner une page d'annotation existante. 
+* Sélectionner une page d'annotation existante.
 
 * Visualiser les annotations existantes et les textes correspondants.
 
-* Supprimer une annotation existante dont qu’il a réalisé .
+* Supprimer une annotation existante.
 
 * Ajouter une nouvelle annotation à partir d'un texte sélectionné.
 
-* Modifier qu’une annotation à partir d'une annotation sélectionnée réalisé par lui-même .
+* Modifier une annotation à partir d'une annotation sélectionnée.
 
 * Associer plusieurs annotations au même texte.
 
 * Associer une annotation avec d'autres annotations.
-
-* Contacter son administrateur de projet ou les autres annotateurs au besoin.
 
 #### 2.1.2.2 Administrateur de projet <a name="projet"></a>
 
