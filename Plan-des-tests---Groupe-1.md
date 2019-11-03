@@ -13,7 +13,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 **Objectif** : Vérifier qu'il est possible pour un utilisateur de l'application de modifier l'état du projet à travers l'interface Gestion de projet 
 **Références**: [reference au cahier des charges] 
-**Technique**: Test fonctionnel
+**Technique**: Test fonctionnel\n
 **Critère de succès**: L'état du projet est sauvegardé suite à une modification et reste inchanger lorsque le projet est resélectionné 
 **Considérations particulières**: L'utilisateur doit être un administrateur du projet qui est sélectionné
 
