@@ -176,23 +176,25 @@ Il doit pouvoir...
 
 Tâche assignée par l'administrateur du projet en question.
 
-Il doit pouvoir :
+   Il doit pouvoir...
 
-* Sélectionner une page d'annotation existante. 
+* sélectionner un fichier à annoter si ce fichier fait partie de son projet.
+
+* Créer une nouvelle page d'annotation.
+
+* Sélectionner une page d'annotation existante.
 
 * Visualiser les annotations existantes et les textes correspondants.
 
-* Supprimer une annotation existante dont qu’il a réalisé .
+* Supprimer une annotation existante.
 
 * Ajouter une nouvelle annotation à partir d'un texte sélectionné.
 
-* Modifier qu’une annotation à partir d'une annotation sélectionnée réalisé par lui-même .
+* Modifier une annotation à partir d'une annotation sélectionnée.
 
 * Associer plusieurs annotations au même texte.
 
 * Associer une annotation avec d'autres annotations.
-
-* Contacter son administrateur de projet ou les autres annotateurs au besoin.
 
 #### 2.1.2.2 Administrateur de projet <a name="projet"></a>
 
@@ -282,7 +284,7 @@ Il doit pouvoir...
 ![Gestion de relation entre annotations](https://i.imgur.com/IyZsE7z.png "Gestion de relation entre annotations")
 
 
-### **3.4** Administration du système <a name="adminsusystem"></a>
+### **3.4** Administration du système <a name="admindusystem"></a>
 
 <u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets, certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
 
