@@ -286,7 +286,7 @@ Il doit pouvoir...
 
 ### **3.4** Administration du système <a name="admindusystem"></a>
 
-<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système, les projets, les annotations disponibles dans les projets, certaines valeurs par défaut et d'assigner des administrateurs du projet sur un projet.
+<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système. Elle devrait lister l'ensemble des utilisateurs du système avec les attributs e-mail, nom et rôle. De plus, il est possible de modifier le rôle de l'utilisateur à travers cette interface accessible seulement par un administrateur du système.
 
 <u>Relation avec les autres interfaces</u> : Cette interface interagit avec la plupart des autres interfaces.
 
