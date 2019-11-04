@@ -134,27 +134,27 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 ### Test 2.1 - Création d'un projet
 
-**Objectif** :
+**Objectif** : Vérifier s'il est possible pour un administrateur de l'application de créer un projet via l’interface 3.2.1 Gestion de projet
 
-**Références**:
+**Références**: l’interface 3.2.1 du cahier des charges
 
-**Technique**:
+**Technique**: Test de la boîte noire
 
-**Critère de succès**:
+**Critère de succès**: Le projet doit pouvoir être sauvegardé avec avec les bonnes informations et être disponible pour accès après sa création
 
-**Considérations particulières**:
+**Considérations particulières**: Seul un administrateur peut voir l'onglet Admin qui permet de peut créer un projet
 
 #### Scénario du test 2.1
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|1|OUI|Cliquer sur Create dans l'onglet Admin|N\A|Affichage de la fenêtre de création de projets|
+|2|OUI|Cliquer de nouveau sur Create|N\A|Le projet est sauvegardé et s'affiche dans la liste des projets|
 |3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
 |4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
 |5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
 
-**Résumé du test**:
+**Résumé du test**: L'utilisateur clique sur l'onglet Admin. Il clique ensuite sur le bouton Create. La fenêtre "Create a new project" s'ouvre. L'utilisateur saisit le nom du projet et son descriptif. Il clique sur Create. La fenêtre de création de projet disparait et le projet s'affiche dans la liste des projets. 
 
 ### Test 2.2 - Barre de recherche
 
