@@ -1,15 +1,176 @@
 # Plan des tests - Groupe 1 (Automne 2019)
-## II [header 2]
-### III [header 3]
+
+## 1. Introduction
+
+### 1.1 Description du projet
+
+Le logiciel UQO-annotator est une application qui permet d’ajouter et de supprimer des annotations à un corpus composé de fichiers en format texte de façon similaire à l’outil brat. Plusieurs utilisateurs ayant divers privilèges sont responsables de créer et affecter ces annotations au corpus.  Tous ces éléments sont réunis dans ce qui est nommé un projet. L'équipe 1 de manipulation de projets a les responsabilités d'assurer le fonctionnement des interfaces de création, d'administration et de gestion de projets afin de maintenir la validité et l'intégrité de la structure de données des projets.
+
+### 1.2 Objectif du plan de tests
+
+L'objectif de ce plan de tests est d'élaborer une multitude de tests qui examine les fonctionnalitées implémentés antérieurement. Ces dernières se retrouve sur les interfaces de gestion de projet et d'administration de projet. Les sections d'entité, d'attribut, de relations et d'évènement du gestionnaire de projet ont été mise à jour afin d'assurer que leur structure de données correspond aux données du système Brat. Par conséquent, les tests effectué permettent de valider le bon fonctionnement de cette interface. De plus, l'équipe a implémenté plusieurs modifications de l'interface d’administration des projets afin d'améliorer la convivialité de la plateforme et d'éliminer plusieurs lacunes. Les tests évalue les quatre fonctionnalités implémentées précédemment de création de projet, de recherche de projet, de paramètres de projet et de statistiques de projet.
+
+### 1.3 Portée du plan de tests
+
+Ce plan de test évalue le fonctionnement de l'interface de gestion de projet et d'administration de projet. Dans un premier temps, il décrit les tests portant sur la création, la modification et la suppression pour chaque type d'entité, d'attribut, de relation et d'évènement. Puis, il énonce les tests...
+
+Dans un premier temps, le rapport décrit la modification de la création d’un projet qui permet de créer un nouveau projet directement sur l’interface. Ensuite, il explique l’implémentation d’une barre de recherche afin de faciliter la navigation entre les projets. Puis, il énonce l’ajout d’un paramètre supplémentaire de l’état de projet pour dénoter l’avancement des projets. Par la suite, il est question des statistiques de projet permettant d’illustrer les propriétés des projets. Enfin, il dénote la fonctionnalité de demande d’implication dans un projet par un lecteur souhaitant devenir annotateur.
+
+## 2. Inventaire des tests
+
+Voici notre inventaire de tests. En parenthèse se retrouve les références au cahier de charges pour chaque test.
+
+<ol>
+  <li><a href="#1">Introduction</a></li>
+  <ol>
+    <li><a href="#1.1">Description du projet</a></li>
+    <li><a href="#1.2">Objectif du plan de tests</a></li>  
+    <li><a href="#1.3">Portée du plan de tests</a></li> 
+  </ol>
+  <li><a href="#2">Inventaire des tests</a></li>  
+  <li><a href="#3">Gestionnaire de projet</a></li>  
+</ol>
+
+## 3. Gestionnaire de projet (Project)
+
+### Test 3.1 - Entité
+
+
+
+#### Test 3.1.1 - Ajout d'entité
+
+**Objectif** : Vérifier si l'ajout d'une entité dans un projet est réalisé.
+
+**Résumé du test**: Un administrateur de projet entre les valeurs d'une nouvelle entité dans les champs respectifs de la création d'entité. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de créer l'entité en appuyant sur le bouton correspondant. Par conséquent, cette entité se retrouve parmis la liste des entitées et les champs de création d'entité sont remis à vide.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [5.3.2 : Gestion de projet - Entités - Ajout](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.3)
+
+**Critère de succès**: Les entités du projet contient la nouvelle entité créé et elle est ajouté à la liste des entités de l'interface.
+
+**Considérations particulières**: L'ajout d'entité est seulement possible si l'utilisateur est un administrateur de projet.
+
+**Scénario du test 3.1.1:**
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
-|[numero de l'etape]|[si oui ou non un resultat est compare]|[action du test]|[input]|[expected output]|
+|--- |--- |--- |--- |--- |
+|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'entité n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entité n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|1|oui|Entrer les valeurs d'entité dans les champs appropriés de l'ajout d'entité|les champs type, labels, bgColor, borderColor d'une entité|Vérifier que les valeurs respectes leur type de données respectif|
+|2|oui|Cliquer sur le bouton d'ajout d'entité pour ajouter l'entité au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité nouvellement créé se retrouve parmi la liste des entités|
 
-Attention: Les points de contrôle indiquent les endroits où vous devez comparer les résultats obtenus par vos tests et les valeurs attendues, représentant une exécution sans problèmes.
 
-## 1. Gestion de projet (Project Manager)
 
-### Test 1.1 - Changement d'état d'un projet
+#### Test 3.1.2 - Modification d'entité
+
+**Objectif** : Vérifier si la modification d'une entité dans un projet est réalisé.
+
+**Résumé du test**: Un administrateur de projet modifie les valeurs d'une entité parmis la liste des entitées affiché dans l'interface de gestion de projet. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de modifier l'entité en appuyant sur le bouton correspondant. Par conséquent, cette entité est mise à jour parmis la liste des entitées.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [5.3.4 : Gestion de projet - Entités - Modification](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.3)
+
+**Critère de succès**: L'entité modifié est enregistré dans la base de données et les valeurs sont affiché dans la liste d'entités de l'interface.
+
+**Considérations particulières**: La modification d'entité est seulement possible si l'utilisateur est un administrateur de projet.
+
+**Scénario du test 3.1.2:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'entité n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entité n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|1|oui|Entrer les valeurs d'entité dans les champs appropriés de modification d'entité|les champs type, labels, bgColor, borderColor d'une entité|Vérifier que les valeurs respectes leur type de données respectif|
+|2|oui|Cliquer sur le bouton de modification d'entité pour modifier l'entité correspondante|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité modifié affiche ses nouvelles valeurs parmi la liste des entités|
+
+
+
+#### Test 3.1.3 - Suppresion d'entité
+
+**Objectif** : Vérifier si la suppresion d'une entité dans un projet est réalisé.
+
+**Résumé du test**: Un administrateur de projet appuie sur le bouton de suppression correspondant à une entité précise pour l'éliminer du projet. Par conséquent, cette entité est retirer de la liste des entitées.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [5.3.3 : Gestion de projet - Entités - Suppression](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.3)
+
+**Critère de succès**: L'entité supprimé est retirer des données du projet et la liste d'entités n'affiche plus cette entité parmis la liste des entités de l'interface de projet.
+
+**Considérations particulières**: La suppression d'entité est seulement possible si l'utilisateur est un administrateur de projet.
+
+**Scénario du test 3.1.3:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'entité n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entité n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|2|oui|Cliquer sur le bouton de suppression d'entité pour enlever l'entité au projet|N\A|L'entité ne fait plus parti des données du projet|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité supprimé ne se retrouve plus parmi la liste des entités|
+
+
+
+### Test 3.2 - Attribut
+
+
+
+### Test 3.3 - Relation
+
+
+
+### Test 3.4 - Évènement
+
+
+
+## 4. Administration de projet (Project Manager)
+
+
+
+### Test 4.1 - Création de projet
+
+#### Test 4.1.1 - Création d'un projet
+
+**Objectif** : Vérifier s'il est possible pour un administrateur de l'application de créer un projet via l’interface 3.2.1 Gestion de projet
+
+**Références**: [Cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#322-cr%C3%A9ation-dun-projet-createproject):
+
+**Technique**: Test de la boîte noire
+
+**Critère de succès**: Le projet doit pouvoir être sauvegardé avec avec les bonnes informations et être disponible pour accès après sa création
+
+**Considérations particulières**: Seul un administrateur peut voir l'onglet Admin qui permet de peut créer un projet
+
+#### Scénario du test 2.1
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|OUI|Cliquer sur Create dans l'onglet Admin|N\A|Affichage de la fenêtre de création de projets|
+|2|OUI|Cliquer de nouveau sur Create|N\A|Le projet est sauvegardé et s'affiche dans la liste des projets|
+|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+
+**Résumé du test**: L'utilisateur clique sur l'onglet Admin. Il clique ensuite sur le bouton Create. La fenêtre "Create a new project" s'ouvre. L'utilisateur saisit le nom du projet et son descriptif. Il clique sur Create. La fenêtre de création de projet disparait et le projet s'affiche dans la liste des projets.
+
+
+
+### Test 4.2 - Menu de recherche
+
+#### Test 4.2.1 - Barre de recherche
+
+**Objectif** : Vérifier que la valeur de la barre de recherche permet de filtrer l'affichage des projets si cette valeur de recherche ne correspond pas au titre ou à la description de chaque projet.
+
+#### Test 4.2.2 - Triage
+
+#### Test 4.2.3 - Type d'affichage
+
+### Test 4.3 - Paramètres de projet
+
+#### Test 4.3.1 - Changement d'état d'un projet
 
 **Objectif** : Vérifier qu'il est possible pour un utilisateur de l'application de modifier l'état du projet à travers l'interface Gestion de projet
  
@@ -33,204 +194,5 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 **Résumé du test**: L'utilisateur sélectionne un projet dont il est l'un des administrateurs et clique sur le dropdown pour l'état d'un projet. Sélectionne l'état 'Finish' et l'état devrait maintenant être 'Finish'. L'utilisateur sauvegarde le projet et l'état est sauvegardé dans la base de données. L'utilisateur retourne sur l'interface de sélection de projet et la 'state' devrait être 'Finish' du projet sélectionné au début du test.
 
-
-### Test 1.2 - Test des Entités
-
-**Objectif** :
-
-**Références**:
-
-**Technique**:
-
-**Critère de succès**:
-
-**Considérations particulières**:
-
-#### Scénario du test 1.2
-
-|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
-|--- |--- |--- |--- |--- |
-|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-
-**Résumé du test**:
-
-### Test 1.3 - Test des Relations
-
-**Objectif** :
-
-**Références**:
-
-**Technique**:
-
-**Critère de succès**:
-
-**Considérations particulières**:
-
-#### Scénario du test 1.3
-
-|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
-|--- |--- |--- |--- |--- |
-|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-
-**Résumé du test**:
-
-### Test 1.4 - Test des Évènements
-
-**Objectif** :
-
-**Références**:
-
-**Technique**:
-
-**Critère de succès**:
-
-**Considérations particulières**:
-
-#### Scénario du test 1.4
-
-|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
-|--- |--- |--- |--- |--- |
-|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-
-**Résumé du test**:
-
-### Test 1.5 - Test des Attributs
-
-**Objectif** :
-
-**Références**:
-
-**Technique**:
-
-**Critère de succès**:
-
-**Considérations particulières**:
-
-#### Scénario du test 1.5
-
-|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
-|--- |--- |--- |--- |--- |
-|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-
-**Résumé du test**:
-
-## 2. Gestion de projet (Project Manager)
-
-### Test 2.1 - Création d'un projet
-
-**Objectif** : Vérifier s'il est possible pour un administrateur de l'application de créer un projet via l’interface 3.2.1 Gestion de projet
-
-**Références**: [Cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#322-cr%C3%A9ation-dun-projet-createproject):
-
-**Technique**: Test de la boîte noire
-
-**Critère de succès**: Le projet doit pouvoir être sauvegardé avec avec les bonnes informations et être disponible pour accès après sa création
-
-**Considérations particulières**: Seul un administrateur peut voir l'onglet Admin qui permet de peut créer un projet
-
-#### Scénario du test 2.1
-
-|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
-|--- |--- |--- |--- |--- |
-|1|OUI|Cliquer sur Create dans l'onglet Admin|N\A|Affichage de la fenêtre de création de projets|
-|2|OUI|Cliquer de nouveau sur Create|N\A|Le projet est sauvegardé et s'affiche dans la liste des projets|
-|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-
-**Résumé du test**: L'utilisateur clique sur l'onglet Admin. Il clique ensuite sur le bouton Create. La fenêtre "Create a new project" s'ouvre. L'utilisateur saisit le nom du projet et son descriptif. Il clique sur Create. La fenêtre de création de projet disparait et le projet s'affiche dans la liste des projets. 
-
-### Test 2.2 - Barre de recherche
-
-**Objectif** :
-
-**Références**:
-
-**Technique**:
-
-**Critère de succès**:
-
-**Considérations particulières**:
-
-#### Scénario du test 2.2
-
-|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
-|--- |--- |--- |--- |--- |
-|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-
-**Résumé du test**:
-
-### Test 2.3 - Paramètres de projet
-
-**Objectif** :
-
-**Références**:
-
-**Technique**:
-
-**Critère de succès**:
-
-**Considérations particulières**:
-
-#### Scénario du test 2.3
-
-|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
-|--- |--- |--- |--- |--- |
-|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-
-**Résumé du test**:
-
-### Test 2.4 - Statistiques de projet
-
-**Objectif** : Vérifier les statistiques et l'historique fonctionne
-
-**Références**: [cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#60-historique-):
-
-**Technique**: 
-
-**Critère de succès**:
-
-**Considérations particulières**:
-
-#### Scénario du test 2.4
-
-|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
-|--- |--- |--- |--- |--- |
-|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-
-**Résumé du test**:
-
-
-
-
-
-
+### Test 4.4 - Statistiques de projet
 
