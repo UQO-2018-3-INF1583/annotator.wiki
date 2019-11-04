@@ -136,7 +136,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 **Objectif** : Vérifier s'il est possible pour un administrateur de l'application de créer un projet via l’interface 3.2.1 Gestion de projet
 
-**Références**: [cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#322-cr%C3%A9ation-dun-projet-createproject):
+**Références**: [Cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#322-cr%C3%A9ation-dun-projet-createproject):
 
 **Technique**: Test de la boîte noire
 
@@ -206,11 +206,11 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 ### Test 2.4 - Statistiques de projet
 
-**Objectif** :
+**Objectif** : Vérifier les statistiques et l'historique fonctionne
 
-**Références**:
+**Références**: [cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#60-historique-):
 
-**Technique**:
+**Technique**: 
 
 **Critère de succès**:
 
