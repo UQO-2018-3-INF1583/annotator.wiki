@@ -143,3 +143,27 @@ _Scénario de test 4.a_
 | ------------- | ------------- | ---------- | --------- | -------- |
 | 1  | Non | Un utilisateur sélectionne la page login de l’application  |   |  |
 | 2  | Oui | Un utilisateur déjà existant se connecte au système | Voir les données ci-dessus  | Connection à l’application |
+
+**5. Création de deux utilisateurs avec la même identité**
+
+**Type de test** : Test d’interface
+
+**Objectif** : Vérifier que l’identité des utilisateurs est unique
+
+**Référence au cahier de charges** : 1.1
+
+**Technique pour tester** : On utilise l’interface de création de compte pour essayer d’insérer deux fois le même utilisateur
+
+**Données** : Nom,prénom, courriel et mot de passe
+
+**Critère de succès** : L’insertion du deuxième utilisateur n’est pas possible
+
+**Considérations particulières** :   Il faut être connecté à Internet
+
+_Scénario de test 5.a_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  |  | Aller sur l’interface de création de compte  |   | Accès à l’interface  |
+| 2  |  | Remplir le formulaire et enregistrer  | Voir les données ci-dessus | Le compte est créé et nous sommes connectés au site  |
+| 3  |  | Refaire les étapes 2 avec le même utilisateur  | Voir les données ci-dessus | L’interface renvoie une erreur |
