@@ -120,3 +120,26 @@ _Scénario de test 3.1.a_
 | 1  | Oui | Aller sur l’interface de création de compte  |   | Accès à l’interface |
 | 2  | Oui | Remplir le formulaire avec les données mentionnées dans le formulaire | Voir les données ci-dessus  | Les données sont bien remplies dans leurs cases appropriées |
 | 3 | Oui | Cliquer sur le bouton cancel |  | La création de compte est annulée et l'utilisateur est dirigé vers la page principale le login.
+
+**4. Connection avec un compte utilisateur**
+
+**Type de test** : Test d’interface
+
+**Objectif** : Vérifier que la connexion avec un compte utilisateur fonctionne
+
+**Référence au cahier de charges** : 2.1.1
+
+**Technique pour tester** : On utilise l’interface login de l’application
+
+**Données** : Courriel et mot de passe
+
+**Critère de succès** : Connexion à l’application avec les droits d’accès que nous autorisent notre identification dans le système
+
+**Considérations particulières** :  Il faut être connecté à Internet et avoir créer un compte utilisateur dans le système
+
+_Scénario de test 4.a_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  | Non | Un utilisateur sélectionne la page login de l’application  |   |  |
+| 2  | Oui | Un utilisateur déjà existant se connecte au système | Voir les données ci-dessus  | Connection à l’application |
