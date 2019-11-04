@@ -433,10 +433,8 @@ Changer la relation.
 Cette section spécifie le fonctionnement des filtres disponibles dans l'interface d'édition d'un document.
 Afin de faciliter la revue et le visionnement des annotations, des options de filtrage devront être offertes aux annotateurs et lecteurs.
 
-L'utilisateur va pouvoir lire et annoter le texte en utilisant les filtres disponibles dans la table de filtres de ce document. Si l'utilisateur voudra annoter un mot avec un nouveau filtre, celui-ci pourra le créer et l'enregistrer dans le tableau de filtres de ce document. Il pourra aussi importer un autre filtre de l'index des filtres central du projet et le mettre disponible pour ce document.
 
-À droite, dans l'écran se trouve les filtres offerts pour le document ouvert, soit les entités, les relations et les événements. Ce sont les mots-clés, les types ou les concepts d'annotations qui sont utilisées pour annoter le texte. Ce tableau de filtres est relié à l'index central des filtres. L'index central possède tous les filtres possibles pour l'annotation d'un document dans un projet. Le tableau de l'interface graphique n'affiche pas, par défaut, tous les filtres possibles pour le document en question mais peut communiquer avec l'index central des filtres pour en rajouter un filtre au besoin. L'utilisateur peut aussi ajouter des nouveaux filtres ou types d'annotations directement dans le tableau des filtres. Pour assurer la congruence avec l'index central des filtres, le tableau des filtres d'un document doit communiquer avec l'index central et s'assurer que le même mot-clé n'est pas déjà utilisé. Si le filtre que l'utilisateur crée, existe déjà, l'interface graphique va mettre en avis l'utilisateur. L'utilisateur pourra aussi voir une liste de filtres provenant de l'index de filtres central. Celui-ci pourra selectioner un filtre de cette liste pour l'ajouter a la table de filtres du document en question.  
-
+À droite, dans l'écran se trouve les filtres offerts pour le document ouvert, soit les entités, les relations et les événements. Ce sont les mots-clés, les types ou les concepts d'annotations qui sont utilisées pour filtrer le texte.
 
 #### 4.1.4.1 Éléments de l'interface graphique des filtres <a name="4.3.1"></a>
 
@@ -456,10 +454,6 @@ L'utilisateur va pouvoir lire et annoter le texte en utilisant les filtres dispo
 
 4. Quand un utilisateur supprime la dernière annotation d'un certain type, le tableau de filtres doit se mettre à jour et décocher le filtre de cette annotation dans le tableau de filtres de ce document.
 
-5. Le tableau de filtres doit avoir une section dans l'interface graphique ou l'utilisateur peut en ajouter un nouveau filtre. Cette section peut ressembler à, par exemple, un bouton "Add Filter" en bas de la liste des filtres. Aussi, en cliquant ce bouton, une fenêtre doit être affichée pour l'utilisateur où il peut écrire le nom du nouveau filtre et le sauvegarder. Cette fenêtre doit aussi donner à l'utilisateur une liste de filtres existantes dans l'index central de filtres du projet puis l'option de sélectionner un de ces filtres.
-
-6. Le tableau de filtres du document doit avoir une section ou un utilisateur pourra supprimer un filtre de la liste. Cette section peut ressembler à, par exemple, un bouton "Delete Filter" à côté de chaque filtre. 
-
 7. Lors d'un ajout ou d'une suppression d'un filtre, l'interface graphique du tableau doit se mettre à jour et afficher le nouveau tableau de filtres.
 
 
@@ -471,7 +465,6 @@ L'utilisateur va pouvoir lire et annoter le texte en utilisant les filtres dispo
 
 2. En décochant une case, les annotations de ce type deviennent entièrement masquées.
 
-3. Le tableau de filtres d'un document doit communiquer avec l'index central de filtres et mettre en avis l'utilisateur si celui-ci crée un nouveau filtre qui existe déjà dans l'index central de filtres du projet.
 
 
 #### 4.1.4.2 Logique de sélection <a name="4.3.2"></a>
