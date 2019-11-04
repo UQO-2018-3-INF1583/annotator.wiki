@@ -632,7 +632,18 @@ Lors de l'ouverture d'un projet, la page affiche un icône de chargement le temp
 
 ### 5.1 Données de base du projet <a name="5.1"></a>
 
-En haut de l’interface se trouvent les deux champs de Projet et de Description. Ces derniers permettent à un administrateur de projet de changer le titre et la description d’un projet. Pour tout autre utilisateur, ces champs demeurent invariables. Appuyer sur la commande **Save** (au bas de l’interface) enregistre les modifications apportées.
+En haut de l’interface se trouvent les trois champs: nom du projet, état du projet et sa description. Ces derniers permettent à un administrateur de projet de changer le titre, l'état et la description d’un projet. Pour tout autre utilisateur, ces champs demeurent invariables. Appuyer sur la commande **Save** (au bas de l’interface) enregistre les modifications apportées.
+
+5.1.1. - Nom d'un projet
+5.1.1.1. - Le nom d'un projet ne peut être modifier que par un administrateur de projet
+5.1.1.2. - Le nom d'un projet ne peut pas être vide ou des charactères vide (espace)
+5.1.1.3. - Deux projets ne peuvent pas avoir le même nom
+5.1.2. - État du projet
+5.1.2.1. - L'état d'un projet ne peut être modifier que par un administrateur de projet
+5.1.2.2. - Un nouveau projet doit avoir l'état 'Nouveau'
+5.1.2.3. - Un 'dropdown' des états permet à l'utilisateur de choisir un état
+5.1.3. - Description
+5.1.3.1. - Une description de projet ne peut pas être vide
 
 ### 5.2 Corpus <a name="5.2"></a>
 
