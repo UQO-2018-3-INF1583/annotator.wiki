@@ -191,57 +191,6 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 ### Test 3.4 - Évènements
 
-### Test 3.5 - État des projets 
-
-#### Test 3.5.1 Modification de l'état d'un projet (interface)
-**Objectif** : Vérifier qu'il est possible pour un administrateur de projet de modifier l'état d'un projet
-
-**Résumé du test**: Un administrateur de projet modifie l'état du projet en utilisant le dropdown de choix dans l'interface de gestionnaire de projet
-
-**Technique**: Test fonctionnel
- 
-**Références**:
-
-**Critère de succès**: L'état du projet est modifié
-
-**Considérations particulières**: L'utilisateur doit être un des administrateurs du projet 
-
-**Scénario du test 3.5.1:**
-
-|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
-|--- |--- |--- |--- |--- |
-|1|non|Choisir un projet|N\A|N\A|
-|2|oui|Choisir l'un des états dans la liste|Choisir l'option 'Finish'|L'état du projet est devenu 'Finish'|
-|3|non|Sauvegarder le projet en utilisant le bouton |N\A|N\A|
-|4|non|Retourner sur la liste de projet|N\A|N\A|
-|5|oui|Choisir le même projet que dans l'étape 1|N\A|L'état du projet est 'Finish'|
-
-#### Test 3.5.2 L'état du projet
-**Objectif** : Vérifier qu'il est possible de modifier l'état d'un projet
-
-**Résumé du test**: Possibilité de modifier l'état d'un projet à travers des fonctionnalités
-
-**Technique**: Test unitaire
- 
-**Références**:
-
-**Critère de succès**: L'état du projet est modifié dans la base de données
-
-**Considérations particulières**: 
-
-**Scénario du test 3.5.1:**
-
-|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
-|--- |--- |--- |--- |--- |
-|1|non|Faire appel à la fonction pour obtenir un projet|N\A|N\A|
-|2|non|Modifier la valeur de l'état de projet|state = 3|N\A|
-|3|non|Faire appel à la fonction pour sauvegarder le projet dans la base de données|N\A|N\A|
-|4|oui|Faire appel à la fonction pour obtenir un projet|N\A|projet étape 1 == projet étape 4|
-|5|oui|Vérifier que l'état égale la valeur mise à l'étape 2|N\A|state = 3|
-
-## 4. Administration de projet (Project Manager)
-
-
 
 ### Test 4.1 - Création de projet
 
