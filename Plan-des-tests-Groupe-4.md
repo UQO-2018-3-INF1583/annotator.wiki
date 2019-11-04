@@ -72,3 +72,27 @@ _Scénario de test 2.c_
 | ------------- | ------------- | ---------- | --------- | -------- |
 | 1  | Non | Connexion avec un compte lecteur |  | Utilisateur connecté  |
 | 2 | Oui  | On accède à la page UserManager  |   | Redirection vers l'index |
+
+**3. Création de compte avec l’interface utilisateur**
+
+**Type de test** : Test d’interface
+
+**Objectif** : Vérifier que l'on peut créer un compte avec l'interface (utilisateur)
+
+**Référence au cahier de charges** : 2.1.1 et 3.1
+
+**Technique pour tester** : On utilise l’interface de création de compte pour essayer de créer un compte
+
+**Données** : Nom,prénom, courriel et mot de passe
+
+**Critère de succès** : Nouvel utilisateur créé avec succès
+
+**Considérations particulières** : Il faut que le bouton enregistrer existe dans la page login pour charger l’interface d’enregistrement des utilisateurs
+
+_Scénario de test 3.a_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  | Oui | Aller sur l’interface de création de compte  |   | Accès à l’interface |
+| 2  | Oui | Remplir le formulaire avec les données mentionnées dans le formulaire | Voir les données ci-dessus  | Les données sont bien remplies dans leurs cases appropriées |
+| 3 | Oui | Cliquer sur le bouton enregistrer |  | Le compte est créé avec succès ce qui doit affirmer que l'utilisateur a été correctement enregistré en vérifiant dans la base de données. |
