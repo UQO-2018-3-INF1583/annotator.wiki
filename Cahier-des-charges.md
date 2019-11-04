@@ -440,36 +440,33 @@ Afin de faciliter la revue et le visionnement des annotations, des options de fi
 
 1.  Le tableau de filtres se trouve à droite de l'écran puis offre une liste de filtres disponibles pour le document en question. 
 
-2. L'utilisateur pourra annoter le texte en sélectionnant un segment du texte. Si le segment de texte n'est pas déjà annoté, l'utilisateur pourra choisir le type d'annotation puis annoter le segment. Si le segment est déjà annoté l'utilisateur pourra enlever l'annotation.
+2. Quand un utilisateur supprime la dernière annotation d'un certain type, le tableau de filtres doit se mettre à jour et décocher le filtre de cette annotation dans le tableau de filtres de ce document.
 
-2.1 L'utilisateur pourra annoter le segment de texte en selectionnant l'annotation desiree. Le segment de texte va allors prendre la couleur de la nouvelle annotation et avoir l'etiquette de cette anotation en haut de lui. 
-
-2.2 L'utilisateur pourra additionner les annotations sur un segment de texte et l'annoter avec plusieurs types d'annotations. La couleur du segemnt de texte va changer selon le filtre selectionne. Les etiquettes vont se mettre un au dessus d el'autre. 
-
-2.3 L'utilisateur pourra supprimer une annotation en cliquant sur l'etiquette d'une annotation et en cliquant "Delete" sur la fenetre des annotations. 
-
-2.4 Lors de la lecture du texte, les filtre vont seulemnt montrer leurs annotations respectives.
-
-3. Les couleurs des annotations doivent être les mêmes dans le texte que celles du tableau de filtres.
-
-4. Quand un utilisateur supprime la dernière annotation d'un certain type, le tableau de filtres doit se mettre à jour et décocher le filtre de cette annotation dans le tableau de filtres de ce document.
-
-7. Lors d'un ajout ou d'une suppression d'un filtre, l'interface graphique du tableau doit se mettre à jour et afficher le nouveau tableau de filtres.
+3. Lors d'un ajout ou d'une suppression d'une type d'annotation ( entite ou evenement ) par l'administarteur, l'interface graphique du tableau doit se mettre à jour et afficher le nouveau tableau de filtres.
 
 
 ![Implémentation des filtres dans l'interface](https://i.imgur.com/OOq8bqs.jpg)
 
 #### 4.1.4.2 Éléments logiques des filtres<a name="4.3.2"></a>
 
-1. Lorsque l’utilisateur charge le document, au début de son travail avec celui-ci, les filtres du document doivent être en état actif (cochés) si le document possède des annotations de ces filtres. Et la case du filtre est cochée indiquant que le filtre est actif. 
+1. Lorsque l’utilisateur charge le document, au début de son travail avec celui-ci, les filtres du document doivent être en état actif si le document possède des annotations de ces filtres. Et la case du filtre est cochée indiquant que le filtre est actif. 
 
-2. En décochant une case, les annotations de ce type deviennent entièrement masquées.
-
-
+2. Les filtres vont masquer ou montrer seulement leurs annotations respectives lorsque l'utilisateur va les cocher ou decocher. 
 
 #### 4.1.4.2 Logique de sélection <a name="4.3.2"></a>
 
 Pour afficher une relation, il faut avoir coché le type des deux entités de la relation, ainsi que le type de la relation elle-même.
+
+#### 4.1.5 Fonctions de l'interface graphique des annotations <a name="4.1.5"></a>
+
+1. La fenetre de gestion d'annotations s'affiche lorsque l'utilisateur selectinne un segment de texte. La fenetre montre les donees de collections du document et du projet. Les donnees de collections sont les types d'annotations que l'utilisateur peut utiliser pour annoter le document. Les types d'annotations se categorisent en des entites ou des evenemnts. Les evenemnts sont les relations entre deux entites. Et plusieurs annotaions dans le texte peuvent faire partie du meme type d'annotation. Dans la fenetre on peut voir la liste de types d'annotations d'entites et la liste de types d'annotations d'evenemnts. 
+
+2. L'utilisateur pourra annoter le texte en sélectionnant un segment du texte. Si le segment de texte n'est pas déjà annoté, l'utilisateur pourra choisir le type d'annotation d'entite puis annoter le segment. Si le segment est déjà annoté l'utilisateur pourra enlever l'annotation ou mettre une annotation d'evenement entre deux entites.
+
+2.1 Lorsque l'utilisateur annote un segment de texte, le segment de texte prends la couleur du type de l'annotation de la fenetre des gesions d'annotations. Et une etiquette designant le nom de l'annotation va apparaitre au dessus du segment de texte annote. 
+
+2.2. L'utilisateur pourra annoter les annotations de la categorie de types entites avec une annotation de la categorie de types evenement. En cliquant sur un segment deja annote, la fenetre de gestions d'annotations s'ouvre et l'utilisateur peut choisir l'evenemnt a mettre sur cette annotation. Ainsi l'utilisateur pourra relier plusieurs annotations d'evenemnt ensembles et creer des relations. 
+
 
 ### 4.2 <mark>Donnees<a name="donnees"></a></mark>
 
