@@ -216,3 +216,24 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 
 **Résumé du test**: L'utilisateur créé un nouveau projet. Il faut que le nombre de projets affichés soit incrémenté de 1. En revanche, si un projet est supprimé de la liste, le nombre de projets doit décrémenté de 1. Nous supposons qu'on ne peut créer ou supprimer un projet en même temps pour cela. Mais si plusieurs projets sont supprimés, l'affichage doit également suivre. La mise à jour devrait pouvoir se faire également en temps réél si les modifications proviennent de différents administrateurs
+
+#### Test 4.2 - Test du fonctionnement de lHistorique  
+
+**Objectif** : Vérifier si l'historique de toutes les modifications aux fiches d'annotation sont gardées 
+
+**Références**: [Cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#60-historique-):
+
+**Technique**: Test de la boîte noire
+
+**Critère de succès**: Les informations (Date et heure de la modification, id de l'annotation, nom d'utilisateur et action effectuée) sur l'historique sont correctement enregistrées et gardées
+
+**Considérations particulières**: L'historique ne peut pas être modifié par aucun utilisateur.
+
+#### Scénario du test 2.1
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|OUI|Modifier et sauvegarder un projet|N\A|Affichage de l'historique|
+
+
+**Résumé du test**: L'utilisateur fait une modification sur un projet. Il le sauvegarde. l'historique devrait pouvoir en registrer les informations suivantes à savoir Date et heure de la modification, id de l'annotation, nom d'utilisateur et action effectuée et les affichers.
