@@ -124,7 +124,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Technique**: Test fonctionnel
  
-**********Références**: [5.3.2 : Gestion de projet - Relations - Ajout](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.4)********
+**Références**: [5.3.2 : Gestion de projet - Relations - Ajout](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.4)********
 
 **Critère de succès**: La nouvelle relation qui vient d'être créée a été ajoutée à la liste des relations qu'on peut consulter dès l'interface.
 
