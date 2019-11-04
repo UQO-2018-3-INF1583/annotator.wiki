@@ -41,13 +41,13 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Objectif** : Vérifier si l'ajout d'une entité dans un projet est réalisé.
 
-**Résumé du test**: Un administrateur de projet entre les valeurs d'une nouvelle entité dans les champs respectifs de la création d'entité. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de créer l'entité en appuyant sur le bouton correspondant. Par conséquent, cette entité se retrouve parmis la liste des entitées et les champs de création d'entité sont remis à vide.
+**Résumé du test**: Un administrateur de projet entre les valeurs d'une nouvelle entité dans les champs respectifs de la création d'entité. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de créer l'entité en appuyant sur le bouton correspondant. Par conséquent, cette entité se retrouve parmi la liste des entités et les champs de création d'entité sont remis à vide.
 
 **Technique**: Test fonctionnel
  
 **Références**: [5.3.2 : Gestion de projet - Entités - Ajout](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.3)
 
-**Critère de succès**: Les entités du projet contient la nouvelle entité créé et elle est ajouté à la liste des entités de l'interface.
+**Critère de succès**: La nouvelle entité qui vient d'être créée a été ajoutée à la liste des entités qu'on peut consulter dès l'interface.
 
 **Considérations particulières**: L'ajout d'entité est seulement possible si l'utilisateur est un administrateur de projet.
 
@@ -57,7 +57,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |--- |--- |--- |--- |--- |
 |1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'entité n'est pas disponible si l'utilisateur n'est pas connecté|
 |1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entité n'est pas disponible si l'utilisateur n'est pas une administrateur|
-|1|oui|Entrer les valeurs d'entité dans les champs appropriés de l'ajout d'entité|les champs type, labels, bgColor, borderColor d'une entité|Vérifier que les valeurs respectes leur type de données respectif|
+|1|oui|Entrer les valeurs d'entité dans les champs appropriés de l'ajout d'entité|les champs type, labels, bgColor, borderColor d'une entité|Vérifier que les valeurs respectent leur type de données respectif|
 |2|oui|Cliquer sur le bouton d'ajout d'entité pour ajouter l'entité au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
 |4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité nouvellement créé se retrouve parmi la liste des entités|
 
@@ -65,9 +65,9 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 #### Test 3.1.2 - Modification d'entité
 
-**Objectif** : Vérifier si la modification d'une entité dans un projet est réalisé.
+**Objectif** : Vérifier si la modification d'une entité dans un projet est réalisée.
 
-**Résumé du test**: Un administrateur de projet modifie les valeurs d'une entité parmis la liste des entitées affiché dans l'interface de gestion de projet. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de modifier l'entité en appuyant sur le bouton correspondant. Par conséquent, cette entité est mise à jour parmis la liste des entitées.
+**Résumé du test**: Un administrateur de projet modifie les valeurs d'une entité parmi la liste des entitées affiché dans l'interface de gestion de projet. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de modifier l'entité en appuyant sur le bouton correspondant. Par conséquent, cette entité est mise à jour parmis la liste des entitées.
 
 **Technique**: Test fonctionnel
  
@@ -93,13 +93,13 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Objectif** : Vérifier si la suppresion d'une entité dans un projet est réalisé.
 
-**Résumé du test**: Un administrateur de projet appuie sur le bouton de suppression correspondant à une entité précise pour l'éliminer du projet. Par conséquent, cette entité est retirer de la liste des entitées.
+**Résumé du test**: Un administrateur de projet appuie sur le bouton de suppression correspondant à une entité spécifique dans le but de l'éliminer. Par conséquent, cette entité est retirée de la liste des entitées.
 
 **Technique**: Test fonctionnel
  
 **Références**: [5.3.3 : Gestion de projet - Entités - Suppression](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.3)
 
-**Critère de succès**: L'entité supprimé est retirer des données du projet et la liste d'entités n'affiche plus cette entité parmis la liste des entités de l'interface de projet.
+**Critère de succès**: L'entité supprimée est retirée des données du projet et la liste d'entités n'affiche plus cette entité parmi la liste des entités de l'interface de projet.
 
 **Considérations particulières**: La suppression d'entité est seulement possible si l'utilisateur est un administrateur de projet.
 
@@ -109,8 +109,8 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |--- |--- |--- |--- |--- |
 |1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'entité n'est pas disponible si l'utilisateur n'est pas connecté|
 |1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entité n'est pas disponible si l'utilisateur n'est pas une administrateur|
-|2|oui|Cliquer sur le bouton de suppression d'entité pour enlever l'entité au projet|N\A|L'entité ne fait plus parti des données du projet|
-|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité supprimé ne se retrouve plus parmi la liste des entités|
+|2|oui|Cliquer sur le bouton de suppression d'entité pour enlever l'entité au projet|N\A|L'entité ne fait plus partie des données du projet|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité supprimée ne se retrouve plus parmi la liste des entités|
 
 
 
@@ -152,7 +152,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 #### Test 3.5.2 L'état du projet
 **Objectif** : Vérifier qu'il est possible de modifier l'état d'un projet
 
-**Résumé du test**: Possibilité de modifier l'état d'un projet à travers des fonctionnalité
+**Résumé du test**: Possibilité de modifier l'état d'un projet à travers des fonctionnalités
 
 **Technique**: Test unitaire
  
