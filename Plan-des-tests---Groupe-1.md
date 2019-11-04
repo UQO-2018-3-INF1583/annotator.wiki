@@ -242,7 +242,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Considérations particulières**: L'utilisateur doit être un administrateur du projet qui est sélectionné
 
-#### Scénario du test 1.1
+#### Scénario du test 4.3.1
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
@@ -254,7 +254,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Résumé du test**: L'utilisateur sélectionne un projet dont il est l'un des administrateurs et clique sur le dropdown pour l'état d'un projet. Sélectionne l'état 'Finish' et l'état devrait maintenant être 'Finish'. L'utilisateur sauvegarde le projet et l'état est sauvegardé dans la base de données. L'utilisateur retourne sur l'interface de sélection de projet et la 'state' devrait être 'Finish' du projet sélectionné au début du test.
 
-#### Test 3.5.2 L'état du projet
+#### Test 4.3.2 L'état du projet
 **Objectif** : Vérifier qu'il est possible de modifier l'état d'un projet
 
 **Résumé du test**: Possibilité de modifier l'état d'un projet à travers des fonctionnalités
@@ -267,7 +267,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Considérations particulières**: 
 
-**Scénario du test 3.5.1:**
+**Scénario du test 4.3.2:**
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
