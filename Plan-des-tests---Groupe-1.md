@@ -148,7 +148,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|OUI|Cliquer sur Create dans l'onglet Admin|N\A|Affichage de la fenêtre de création de projets|
+|1|OUI|Cliquer sur Create dans l'onglet Admin|Nom du projet et facultativement la description|Affichage de la fenêtre de création de projets|
 |2|OUI|Cliquer de nouveau sur Create|N\A|Le projet est sauvegardé et s'affiche dans la liste des projets|
 
 
@@ -194,3 +194,25 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 ### Test 4.4 - Statistiques de projet
 
+#### Test 4.1 - Test d'affichage du nom de projet 
+
+**Objectif** : Vérifier si le nombre de projet s'affiche correctement et si ce nombre correspond réellement au nombre de projets dans la liste de projet 
+
+**Références**: [Cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#60-historique-):
+
+**Technique**: Test de la boîte noire
+
+**Critère de succès**: Le nombre de projets affichés doit au nombre de projets dans la liste de projets. Ce nombre doit suivre les modifications que subit la liste de projets (Suppression, Ajout)
+
+**Considérations particulières**: Seul un administrateur peut voir l'onglet Admin qui permet de peut créer un projet
+
+#### Scénario du test 2.1
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|OUI|Créer un nouveau projets sous l'onglet Admin|N\A|Incrémentation du nombre de projets affichés|
+|2|OUI|Supprimé un projet déjà créé|N\A|Le nombre de projet affichés doit décrémenter|
+|3|OUI|Plusieurs projets sont créés ou supprimés|N\A|Le nombre de projets affichés doit pouvoir se mettre à jour en temps réél|
+
+
+**Résumé du test**: L'utilisateur créé un nouveau projet. Il faut que le nombre de projets affichés soit incrémenté de 1. En revanche, si un projet est supprimé de la liste, le nombre de projets doit décrémenté de 1. Nous supposons qu'on ne peut créer ou supprimer un projet en même temps pour cela. Mais si plusieurs projets sont supprimés, l'affichage doit également suivre. La mise à jour devrait pouvoir se faire également en temps réél si les modifications proviennent de différents administrateurs
