@@ -339,21 +339,21 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 #### Test 4.1.1 - Création d'un projet
 
-**Objectif** : Vérifier s'il est possible pour un administrateur de l'application de créer un projet via l’interface 3.2.1 Gestion de projet
+**Objectif** : Vérifier qu'il soit possible pour un administrateur de l'application de créer un projet via l’interface 3.2.1 Gestion de projet
 
 **Références**: [Cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#322-cr%C3%A9ation-dun-projet-createproject):
 
 **Technique**: Test de la boîte noire
 
-**Critère de succès**: Le projet doit pouvoir être sauvegardé avec avec les bonnes informations et être disponible pour accès après sa création
+**Critère de succès**: Le projet doit pouvoir être sauvegardé avec les bonnes informations et être accessible après sa création
 
-**Considérations particulières**: Seul un administrateur peut voir l'onglet Admin qui permet de peut créer un projet
+**Considérations particulières**: Seul un administrateur peut voir l'onglet Admin qui permet de créer un projet
 
 #### Scénario du test 4.1.1
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|OUI|Cliquer sur Create dans l'onglet Admin|Nom du projet et facultativement la description|Affichage de la fenêtre de création de projets|
+|1|OUI|Cliquer sur Create dans l'onglet Admin|Nom du projet et description(facultatif)|Affichage de la fenêtre de création de projets|
 |2|OUI|Cliquer de nouveau sur Create|N\A|Le projet est sauvegardé et s'affiche dans la liste des projets|
 
 
@@ -395,7 +395,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |4|non|Retourner sur l'interface de sélection de projet|N\A|N\A|
 |5|oui|Sélectionner le même projet qu'à l'étape 1|N\A|'Finish'|
 
-**Résumé du test**: L'utilisateur sélectionne un projet dont il est l'un des administrateurs et clique sur le dropdown pour l'état d'un projet. Sélectionne l'état 'Finish' et l'état devrait maintenant être 'Finish'. L'utilisateur sauvegarde le projet et l'état est sauvegardé dans la base de données. L'utilisateur retourne sur l'interface de sélection de projet et la 'state' devrait être 'Finish' du projet sélectionné au début du test.
+**Résumé du test**: L'utilisateur sélectionne un projet dont il est administrateur et clique sur le dropdown pour l'état d'un projet. Sélectionne l'état 'Finish' et l'état devrait maintenant être 'Finish'. L'utilisateur sauvegarde le projet et l'état est sauvegardé dans la base de données. L'utilisateur retourne sur l'interface de sélection de projet et la 'state' devrait être 'Finish' du projet sélectionné au début du test.
 
 #### Test 4.3.2 L'état du projet
 **Objectif** : Vérifier qu'il est possible de modifier l'état d'un projet
@@ -418,13 +418,13 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |2|non|Modifier la valeur de l'état de projet|state = 3|N\A|
 |3|non|Faire appel à la fonction pour sauvegarder le projet dans la base de données|N\A|N\A|
 |4|oui|Faire appel à la fonction pour obtenir un projet|N\A|projet étape 1 == projet étape 4|
-|5|oui|Vérifier que l'état égale la valeur mise à l'étape 2|N\A|state = 3|
+|5|oui|Vérifier que l'état soit égal à la valeur insérée à l'étape 2|N\A|state = 3|
 
 #### - Test 4.3.3 Date de création de projet
 
-**Objectif** : Vérifier qu'une date de création est rajouter suite à la création d'un projet
+**Objectif** : Vérifier qu'une date de création est ajoutée suite à la création d'un projet
 
-**Résumé du test**: Vérifier qu'une date de création est rajoutée et apparait dans la liste de projets
+**Résumé du test**: Vérifier qu'une date de création est ajoutée et apparaît dans la liste de projets
 
 **Technique**: Test fonctionnel
  
@@ -440,7 +440,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |1|non|Sélectioner l'option 'create project'|N\A|N\A|
 |2|non|Saisir les données demandées par l'application|Nom du projet et description du projet|N\A|
 |3|non|Confirmer la création du projet|N\A|N\A|
-|4|oui|Être sur l'interface de la liste de projet|N\A|Une date de création devrait exister pour le projet créé|
+|4|oui|Naviguer sur l'interface de la liste de projet|N\A|Une date de création devrait exister pour le projet créé|
 
 ### Test 4.4 - Statistiques de projet
 
@@ -452,22 +452,22 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Technique**: Test de la boîte noire
 
-**Critère de succès**: Le nombre de projets affichés doit au nombre de projets dans la liste de projets. Ce nombre doit suivre les modifications que subit la liste de projets (Suppression, Ajout)
+**Critère de succès**: Le nombre de projets affichés doit correspondre au nombre de projets dans la liste de projets. Ce nombre doit suivre les modifications apportées à la liste de projets (Suppression, Ajout)
 
-**Considérations particulières**: Seul un administrateur peut voir l'onglet Admin qui permet de peut créer un projet
+**Considérations particulières**: Seul un administrateur peut voir l'onglet Admin qui permet de créer un projet
 
 #### Scénario du test 4.4.1
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|OUI|Créer un nouveau projets sous l'onglet Admin|N\A|Incrémentation du nombre de projets affichés|
-|2|OUI|Supprimé un projet déjà créé|N\A|Le nombre de projet affichés doit décrémenter|
+|1|OUI|Créer un nouveau projet sous l'onglet Admin|N\A|Incrémentation du nombre de projets affichés|
+|2|OUI|Supprimer un projet déjà créé|N\A|Le nombre de projets affichés doit être décrémenté|
 |3|OUI|Plusieurs projets sont créés ou supprimés|N\A|Le nombre de projets affichés doit pouvoir se mettre à jour en temps réél|
 
 
-**Résumé du test**: L'utilisateur créé un nouveau projet. Il faut que le nombre de projets affichés soit incrémenté de 1. En revanche, si un projet est supprimé de la liste, le nombre de projets doit décrémenté de 1. Nous supposons qu'on ne peut créer ou supprimer un projet en même temps pour cela. Mais si plusieurs projets sont supprimés, l'affichage doit également suivre. La mise à jour devrait pouvoir se faire également en temps réél si les modifications proviennent de différents administrateurs
+**Résumé du test**: L'utilisateur créé un nouveau projet. Il faut que le nombre de projets affichés soit incrémenté de 1. En revanche, si un projet est supprimé de la liste, le nombre de projets soit décrémenté de 1. Nous supposons qu'on ne peut créer ou supprimer un projet en même temps pour cela. Mais si plusieurs projets sont supprimés, l'affichage doit également suivre. La mise à jour devrait pouvoir se faire également en temps réél si les modifications proviennent de différents administrateurs
 
-#### Test 4.4.2 - Test du fonctionnement de lHistorique  
+#### Test 4.4.2 - Test du fonctionnement de l'historique  
 
 **Objectif** : Vérifier si l'historique de toutes les modifications aux fiches d'annotation sont gardées 
 
@@ -475,7 +475,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Technique**: Test de la boîte noire
 
-**Critère de succès**: Les informations (Date et heure de la modification, id de l'annotation, nom d'utilisateur et action effectuée) sur l'historique sont correctement enregistrées et gardées
+**Critère de succès**: Les informations (date et heure de la modification, id de l'annotation, nom d'utilisateur et action effectuée) sur l'historique sont correctement enregistrées et gardées
 
 **Considérations particulières**: L'historique ne peut pas être modifié par aucun utilisateur.
 
@@ -486,4 +486,4 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |1|OUI|Modifier et sauvegarder un projet|N\A|Affichage de l'historique|
 
 
-**Résumé du test**: L'utilisateur fait une modification sur un projet. Il le sauvegarde. l'historique devrait pouvoir en registrer les informations suivantes à savoir Date et heure de la modification, id de l'annotation, nom d'utilisateur et action effectuée et les affichers.
+**Résumé du test**: L'utilisateur fait une modification sur un projet. Il le sauvegarde. l'historique devrait pouvoir enregistrer les informations suivantes à savoir date et heure de la modification, id de l'annotation, nom d'utilisateur et action effectuée et les afficher.
