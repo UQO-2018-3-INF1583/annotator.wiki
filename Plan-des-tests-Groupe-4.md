@@ -16,7 +16,7 @@
 
 _Scénario de test 1.a_
 
-| Étape | Point de contrôle ? | Description | Valeur à saisir | Valeurs attendues |
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
 | ------------- | ------------- | ---------- | --------- | -------- |
 |  1  |  | Un administrateur du système se connecte.  |  | Connexion réussie  |
 |  2  |  | Cet administrateur accède à l’interface de gestion d’utilisateurs.   |  |  La fenêtre de la gestion d’utilisateur s’ouvre  |
@@ -24,7 +24,7 @@ _Scénario de test 1.a_
 
 _Scénario de test 1.b_
 
-| Étape | Point de contrôle ? | Description | Valeur à saisir | Valeurs attendues |
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
 | ------------- | ------------- | ---------- | --------- | -------- |
 |  1  |  | Un administrateur du système se connecte.  |  |   |
 |  2  |  | Cet administrateur accède à l’interface de gestion d’utilisateurs.   |  |    |
@@ -191,3 +191,30 @@ _Scénario de test 6.a_
 | 1  | Non  | Aller sur l’interface login |   |  |
 | 2  | Non  | Choisir une des options de connexion avec les médias sociaux  |  | Redirection vers un formulaire d’authentification de l’utilisateur |
 | 3  | Oui  | Remplir le formulaire avec les informations d’authentification  | Voir les données ci-dessus | Connexion à l’application |
+
+**7. Vérification de la modification de rôle**
+
+**Type de test** : Test d’interface, test à boîte noire parce qu’on ne regarde pas de code.
+
+**Objectif** : Vérifier que la modification de rôle marche
+
+**Référence au cahier de charges** : 3.4
+
+**Technique pour tester** : On utilise l’interface de gestion d’utilisateurs pour modifier le rôle d’un utilisateur puis on vérifie pour voir si la modification a fonctionné.
+
+**Critère de succès** : Utiliser des fonctionnalités d’utilisateurs d’un rôle supérieur ne fonctionne pas
+
+**Considérations particulières** : Il faut être connecté à Internet. Ne pas utiliser des utilisateurs réels.
+
+_Scénario de test 7.a_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  |  | Créer un nouveau compte.  |  | Création d’un nouveau compte de Visiteur |
+| 2  |  | Vérifier si le compte à le niveau de permission correspondant.  |  | L’accès et la lecture aux différents projets du système est possible. |
+| 3  |  | Se déconnecter  |  | Redirection vers la page d’accueil |
+| 4  |  | Se connecter en tant qu’administrateur  |  |  |
+| 5  |  | Aller à l’interface de gestion d’utilisateurs, modifier le rôle du compte nouvellement créé. |  |  |
+| 6  |  | Se déconnecter du système et se reconnecter en tant que le compte créé. |  | Connecté en tant que membre du nouveau compte |
+| 7  |  | Vérifier si le compte à le niveau de permissions d’un membre. |  | Avoir le niveau d’autorisation d’un membre (pouvoir demander de devenir annotateur) |
+| 8  |  | Vérifier si le compte ne peut pas accomplir les tâches privilégiées. |  | Impossibilité de créer un nouveau projet, d'annoter des documents existants |
