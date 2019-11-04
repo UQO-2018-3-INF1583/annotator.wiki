@@ -96,3 +96,27 @@ _Scénario de test 3.a_
 | 1  | Oui | Aller sur l’interface de création de compte  |   | Accès à l’interface |
 | 2  | Oui | Remplir le formulaire avec les données mentionnées dans le formulaire | Voir les données ci-dessus  | Les données sont bien remplies dans leurs cases appropriées |
 | 3 | Oui | Cliquer sur le bouton enregistrer |  | Le compte est créé avec succès ce qui doit affirmer que l'utilisateur a été correctement enregistré en vérifiant dans la base de données. |
+
+**3.1. Annulation de la création d’un compte lors de sa création**
+
+**Type de test** : Test d’interface
+
+**Objectif** : Vérifier que l'on peut annuler la création de compte lors de sa création avec l'interface (utilisateur)
+
+**Référence au cahier de charges** : 2.1.1 et 3.1
+
+**Technique pour tester** : On utilise l’interface de création de compte pour essayer d’annuler la création du compte.
+
+**Données** : Nom,prénom, courriel et mot de passe
+
+**Critère de succès** : On veut que la création de compte soit annuler et que l’utilisateur soit redirigé dans la page de login
+
+**Considérations particulières** : Il faut que le bouton enregistrer existe dans la page login pour charger l’interface d’enregistrement des utilisateurs
+
+_Scénario de test 3.1.a_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  | Oui | Aller sur l’interface de création de compte  |   | Accès à l’interface |
+| 2  | Oui | Remplir le formulaire avec les données mentionnées dans le formulaire | Voir les données ci-dessus  | Les données sont bien remplies dans leurs cases appropriées |
+| 3 | Oui | Cliquer sur le bouton cancel |  | La création de compte est annulée et l'utilisateur est dirigé vers la page principale le login.
