@@ -353,8 +353,8 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|OUI|Cliquer sur Create dans l'onglet Admin|Nom du projet et description(facultatif)|Affichage de la fenêtre de création de projets|
-|2|OUI|Cliquer de nouveau sur Create|N\A|Le projet est sauvegardé et s'affiche dans la liste des projets|
+|1|oui|Cliquer sur Create dans l'onglet Admin|Nom du projet et description(facultatif)|Affichage de la fenêtre de création de projets|
+|2|oui|Cliquer de nouveau sur Create|N\A|Le projet est sauvegardé et s'affiche dans la liste des projets|
 
 
 **Résumé du test**: L'utilisateur clique sur l'onglet Admin. Il clique ensuite sur le bouton Create. La fenêtre "Create a new project" s'ouvre. L'utilisateur saisit le nom du projet et son descriptif. Il clique sur Create. La fenêtre de création de projet disparait et le projet s'affiche dans la liste des projets.
@@ -435,6 +435,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 **Considérations particulières**: 
 
 **Scénario du test 4.3.3:**
+
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
 |1|non|Sélectioner l'option 'create project'|N\A|N\A|
@@ -460,9 +461,9 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|OUI|Créer un nouveau projet sous l'onglet Admin|N\A|Incrémentation du nombre de projets affichés|
-|2|OUI|Supprimer un projet déjà créé|N\A|Le nombre de projets affichés doit être décrémenté|
-|3|OUI|Plusieurs projets sont créés ou supprimés|N\A|Le nombre de projets affichés doit pouvoir se mettre à jour en temps réél|
+|1|oui|Créer un nouveau projet sous l'onglet Admin|N\A|Incrémentation du nombre de projets affichés|
+|2|oui|Supprimer un projet déjà créé|N\A|Le nombre de projets affichés doit être décrémenté|
+|3|oui|Plusieurs projets sont créés ou supprimés|N\A|Le nombre de projets affichés doit pouvoir se mettre à jour en temps réél|
 
 
 **Résumé du test**: L'utilisateur créé un nouveau projet. Il faut que le nombre de projets affichés soit incrémenté de 1. En revanche, si un projet est supprimé de la liste, le nombre de projets soit décrémenté de 1. Nous supposons qu'on ne peut créer ou supprimer un projet en même temps pour cela. Mais si plusieurs projets sont supprimés, l'affichage doit également suivre. La mise à jour devrait pouvoir se faire également en temps réél si les modifications proviennent de différents administrateurs
@@ -483,7 +484,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|OUI|Modifier et sauvegarder un projet|N\A|Affichage de l'historique|
+|1|oui|Modifier et sauvegarder un projet|N\A|Affichage de l'historique|
 
 
 **Résumé du test**: L'utilisateur fait une modification sur un projet. Il le sauvegarde. l'historique devrait pouvoir enregistrer les informations suivantes à savoir date et heure de la modification, id de l'annotation, nom d'utilisateur et action effectuée et les afficher.
