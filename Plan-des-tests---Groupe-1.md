@@ -32,3 +32,205 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |5|oui|Sélectionner le même projet qu'à l'étape 1|N\A|'Finish'|
 
 **Résumé du test**: L'utilisateur sélectionne un projet dont il est l'un des administrateurs et clique sur le dropdown pour l'état d'un projet. Sélectionne l'état 'Finish' et l'état devrait maintenant être 'Finish'. L'utilisateur sauvegarde le projet et l'état est sauvegardé dans la base de données. L'utilisateur retourne sur l'interface de sélection de projet et la 'state' devrait être 'Finish' du projet sélectionné au début du test.
+
+
+### Test 1.2 - Test des Entités
+
+**Objectif** :
+
+**Références**:
+
+**Technique**:
+
+**Critère de succès**:
+
+**Considérations particulières**:
+
+#### Scénario du test 1.2
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+
+**Résumé du test**:
+
+### Test 1.3 - Test des Relations
+
+**Objectif** :
+
+**Références**:
+
+**Technique**:
+
+**Critère de succès**:
+
+**Considérations particulières**:
+
+#### Scénario du test 1.3
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+
+**Résumé du test**:
+
+### Test 1.4 - Test des Évènements
+
+**Objectif** :
+
+**Références**:
+
+**Technique**:
+
+**Critère de succès**:
+
+**Considérations particulières**:
+
+#### Scénario du test 1.4
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+
+**Résumé du test**:
+
+### Test 1.5 - Test des Attributs
+
+**Objectif** :
+
+**Références**:
+
+**Technique**:
+
+**Critère de succès**:
+
+**Considérations particulières**:
+
+#### Scénario du test 1.5
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+
+**Résumé du test**:
+
+## 2. Gestion de projet (Project Manager)
+
+### Test 2.1 - Création d'un projet
+
+**Objectif** :
+
+**Références**:
+
+**Technique**:
+
+**Critère de succès**:
+
+**Considérations particulières**:
+
+#### Scénario du test 2.1
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+
+**Résumé du test**:
+
+### Test 2.2 - Barre de recherche
+
+**Objectif** :
+
+**Références**:
+
+**Technique**:
+
+**Critère de succès**:
+
+**Considérations particulières**:
+
+#### Scénario du test 2.2
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+
+**Résumé du test**:
+
+### Test 2.3 - Paramètres de projet
+
+**Objectif** :
+
+**Références**:
+
+**Technique**:
+
+**Critère de succès**:
+
+**Considérations particulières**:
+
+#### Scénario du test 2.3
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+
+**Résumé du test**:
+
+### Test 2.4 - Statistiques de projet
+
+**Objectif** :
+
+**Références**:
+
+**Technique**:
+
+**Critère de succès**:
+
+**Considérations particulières**:
+
+#### Scénario du test 2.4
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|2|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+
+**Résumé du test**:
+
+
+
+
+
+
+
