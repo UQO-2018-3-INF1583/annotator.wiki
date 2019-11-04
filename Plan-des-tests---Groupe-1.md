@@ -144,7 +144,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Considérations particulières**: Seul un administrateur peut voir l'onglet Admin qui permet de peut créer un projet
 
-#### Scénario du test 2.1
+#### Scénario du test 4.1.1
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
@@ -194,7 +194,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 ### Test 4.4 - Statistiques de projet
 
-#### Test 4.1 - Test d'affichage du nom de projet 
+#### Test 4.4.1 - Test d'affichage du nom de projet 
 
 **Objectif** : Vérifier si le nombre de projet s'affiche correctement et si ce nombre correspond réellement au nombre de projets dans la liste de projet 
 
@@ -206,7 +206,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Considérations particulières**: Seul un administrateur peut voir l'onglet Admin qui permet de peut créer un projet
 
-#### Scénario du test 2.1
+#### Scénario du test 4.4.1
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
@@ -217,7 +217,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Résumé du test**: L'utilisateur créé un nouveau projet. Il faut que le nombre de projets affichés soit incrémenté de 1. En revanche, si un projet est supprimé de la liste, le nombre de projets doit décrémenté de 1. Nous supposons qu'on ne peut créer ou supprimer un projet en même temps pour cela. Mais si plusieurs projets sont supprimés, l'affichage doit également suivre. La mise à jour devrait pouvoir se faire également en temps réél si les modifications proviennent de différents administrateurs
 
-#### Test 4.2 - Test du fonctionnement de lHistorique  
+#### Test 4.4.2 - Test du fonctionnement de lHistorique  
 
 **Objectif** : Vérifier si l'historique de toutes les modifications aux fiches d'annotation sont gardées 
 
@@ -229,7 +229,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Considérations particulières**: L'historique ne peut pas être modifié par aucun utilisateur.
 
-#### Scénario du test 2.1
+#### Scénario du test 4.4.2
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
