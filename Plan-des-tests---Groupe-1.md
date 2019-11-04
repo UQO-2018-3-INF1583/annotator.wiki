@@ -33,11 +33,9 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 ## 3. Gestionnaire de projet (Project)
 
-### Test 3.1 - Entité
+### Test 3.1 - Entités
 
-
-
-#### Test 3.1.1 - Ajout d'entité
+#### Test 3.1.1 - Ajout d'entités
 
 **Objectif** : Vérifier si l'ajout d'une entité dans un projet est réalisé.
 
@@ -63,17 +61,17 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 
 
-#### Test 3.1.2 - Modification d'entité
+#### Test 3.1.2 - Modification d'entités
 
 **Objectif** : Vérifier si la modification d'une entité dans un projet est réalisée.
 
-**Résumé du test**: Un administrateur de projet modifie les valeurs d'une entité parmi la liste des entitées affiché dans l'interface de gestion de projet. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de modifier l'entité en appuyant sur le bouton correspondant. Par conséquent, cette entité est mise à jour parmis la liste des entitées.
+**Résumé du test**: Un administrateur de projet modifie les valeurs d'une entité parmi la liste des entitées affiché dans l'interface de gestion de projet. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de modifier l'entité en appuyant sur le bouton correspondant. Par conséquent, cette entité est mise à jour parmi la liste des entités.
 
 **Technique**: Test fonctionnel
  
 **Références**: [5.3.4 : Gestion de projet - Entités - Modification](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.3)
 
-**Critère de succès**: L'entité modifié est enregistré dans la base de données et les valeurs sont affiché dans la liste d'entités de l'interface.
+**Critère de succès**: L'entité modifiée est enregistrée dans la base de données et les valeurs sont affichées dans la liste d'entités de l'interface.
 
 **Considérations particulières**: La modification d'entité est seulement possible si l'utilisateur est un administrateur de projet.
 
@@ -85,11 +83,11 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entité n'est pas disponible si l'utilisateur n'est pas une administrateur|
 |1|oui|Entrer les valeurs d'entité dans les champs appropriés de modification d'entité|les champs type, labels, bgColor, borderColor d'une entité|Vérifier que les valeurs respectes leur type de données respectif|
 |2|oui|Cliquer sur le bouton de modification d'entité pour modifier l'entité correspondante|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
-|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité modifié affiche ses nouvelles valeurs parmi la liste des entités|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité modifiée affiche ses nouvelles valeurs parmi la liste des entités|
 
 
 
-#### Test 3.1.3 - Suppresion d'entité
+#### Test 3.1.3 - Suppresion d'entités
 
 **Objectif** : Vérifier si la suppresion d'une entité dans un projet est réalisé.
 
@@ -112,21 +110,90 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |2|oui|Cliquer sur le bouton de suppression d'entité pour enlever l'entité au projet|N\A|L'entité ne fait plus partie des données du projet|
 |4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité supprimée ne se retrouve plus parmi la liste des entités|
 
-
-
-### Test 3.2 - Attribut
-
-
-
-### Test 3.3 - Relation
+### Test 3.2 - Attributs
 
 
 
-### Test 3.4 - Évènement
+### Test 3.3 - Relations
 
-### Test 3.5 - L'État du projet 
+#### Test 3.1.1 - Ajout de Relations
 
-#### Test 3.5.1 L'état du projet (interface)
+**Objectif** : Vérifier si l'ajout d'une relation dans un projet est réalisé.
+
+**Résumé du test**: Un administrateur de projet entre les valeurs d'une nouvelle relation dans les champs respectifs de la création de relations. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de créer la relation en appuyant sur le bouton correspondant. Par conséquent, cette relation se retrouve parmi la liste des relations et les champs de création de relations sont remis à vide.
+
+**Technique**: Test fonctionnel
+ 
+**********Références**: [5.3.2 : Gestion de projet - Relations - Ajout](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.4)********
+
+**Critère de succès**: La nouvelle relation qui vient d'être créée a été ajoutée à la liste des relations qu'on peut consulter dès l'interface.
+
+**Considérations particulières**: L'ajout de relations est seulement possible si l'utilisateur est un administrateur de projet.
+
+**Scénario du test 3.1.1:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|1|oui|Entrer les valeurs de relation dans les champs appropriés de l'ajout de relations|les champs type, labels, bgColor, borderColor d'une relation|Vérifier que les valeurs respectent leur type de données respectif|
+|2|oui|Cliquer sur le bouton d'ajout de relation pour ajouter la relation au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|la relation nouvellement créé se retrouve parmi la liste des relations|
+
+#### Test 3.1.2 - Modification de relations
+
+**Objectif** : Vérifier si la modification d'une relation dans un projet est réalisée.
+
+**Résumé du test**: Un administrateur de projet modifie les valeurs d'une relation parmi la liste des relations affiché dans l'interface de gestion de projet. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de modifier la relation en appuyant sur le bouton correspondant. Par conséquent, cette relation est mise à jour parmis la liste des relations.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [5.3.4 : Gestion de projet - Relations - Modification](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.4)
+
+**Critère de succès**: La relation modifiée est enregistrée dans la base de données et les valeurs sont affichées dans la liste de relations de l'interface.
+
+**Considérations particulières**: La modification de relations est seulement possible si l'utilisateur est un administrateur de projet.
+
+**Scénario du test 3.1.2:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|1|oui|Entrer les valeurs de relation dans les champs appropriés de modification de relation|les champs type, labels, bgColor, borderColor d'une relation|Vérifier que les valeurs respectes leur type de données respectif|
+|2|oui|Cliquer sur le bouton de modification de relations pour modifier la relation correspondante|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|La relation modifiée affiche ses nouvelles valeurs parmi la liste des relations|
+
+
+
+#### Test 3.1.3 - Suppresion de relations
+
+**Objectif** : Vérifier si la suppresion d'une relation dans un projet est réalisé.
+
+**Résumé du test**: Un administrateur de projet appuie sur le bouton de suppression correspondant à une relation spécifique dans le but de l'éliminer. Par conséquent, cette relation est retirée de la liste des relations.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [5.3.3 : Gestion de projet - Relations - Suppression](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.4)
+
+**Critère de succès**: La relation supprimée est retirée des données du projet et la liste de relations n'affiche plus cette relation parmi la liste des relations de l'interface de projet.
+
+**Considérations particulières**: La suppression de relation est seulement possible si l'utilisateur est un administrateur de projet.
+
+**Scénario du test 3.1.3:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|2|oui|Cliquer sur le bouton de suppression de relations pour enlever la relation du projet|N\A|La relation ne fait plus partie des données du projet|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|La relation supprimée ne se retrouve plus parmi la liste des relations|
+
+### Test 3.4 - Évènements
+
+### Test 3.5 - État des projets 
+
+#### Test 3.5.1 Modification de l'état d'un projet (interface)
 **Objectif** : Vérifier qu'il est possible pour un administrateur de projet de modifier l'état d'un projet
 
 **Résumé du test**: Un administrateur de projet modifie l'état du projet en utilisant le dropdown de choix dans l'interface de gestionnaire de projet
