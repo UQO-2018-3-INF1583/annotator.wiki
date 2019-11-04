@@ -445,28 +445,28 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 ### Test 4.4 - Statistiques de projet
 
-#### Test 4.4.1 - Test d'affichage du nom de projet 
+#### Test 4.4.1 - Affichage du nombre d'annotateurs assignés à un projet 
 
-**Objectif** : Vérifier si le nombre de projets s'affiche correctement et si ce nombre correspond réellement au nombre de projets dans la liste de projet 
+**Objectif** : Vérifier si le nombre d'annotateurs assignés à un projet s'affiche correctement et si ce nombre correspond réellement au nombre réel. 
 
-**Références**: [Cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#60-historique-):
+**Références**: N/A, Nouvelle fonction
 
 **Technique**: Test de la boîte noire
 
-**Critère de succès**: Le nombre de projets affichés doit correspondre au nombre de projets dans la liste de projets. Ce nombre doit suivre les modifications apportées à la liste de projets (Suppression, Ajout)
+**Critère de succès**: Le nombre d'annotateurs affichés pour un projet doit correspondre au nombre d'annotateurs réel.
 
-**Considérations particulières**: seul un administrateur peut voir l'onglet Admin qui permet de créer un projet
+**Considérations particulières**: Cette statistique devrait être disponible dès l'interface de gestion de projets
 
 #### Scénario du test 4.4.1
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Créer un nouveau projet sous l'onglet Admin|N\A|Incrémentation du nombre de projets affichés|
-|2|oui|Supprimer un projet déjà créé|N\A|Le nombre de projets affichés doit être décrémenté|
-|3|oui|Plusieurs projets sont créés ou supprimés|N\A|Le nombre de projets affichés doit pouvoir se mettre à jour en temps réel|
+|1|non|Créer un nouveau projet sous l'onglet Admin|N\A|N/A|
+|2|oui|Ajout de X annotateurs |N\A|Pour chaque annotateur ajouté, le nombre d'annotateurs devrait s'actualiser dans les statistiques|
+|3|oui|Naviguer à l'interface de gestion de projets|N\A|Le nombre d'annotateurs qu'on y a aperçoit devrait être le même que lorsqu'on consulte l'interface spécifique au projet en question.|
 
 
-**Résumé du test**: L'utilisateur crée un nouveau projet. Il faut que le nombre de projets affichés soit incrémenté de 1. En revanche, si un projet est supprimé de la liste, le nombre de projets est décrémenté de 1. Nous supposons qu'on ne peut créer ou supprimer un projet en même temps pour cela. Mais si plusieurs projets sont supprimés, l'affichage doit également suivre. La mise à jour devrait pouvoir se faire également en temps réel si les modifications proviennent de différents administrateurs.
+**Résumé du test**: L'utilisateur crée un nouveau projet. Il y a ajoute X annotateurs. Pour chaque annotateur ajouté ou supprimée par la suite, le nombre d'annotateurs devrait être modifié vis-à-vis du projet en question dans l'interface de gestion de projets.
 
 #### Test 4.4.2 - Test du fonctionnement de l'historique  
 
