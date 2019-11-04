@@ -150,9 +150,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |--- |--- |--- |--- |--- |
 |1|OUI|Cliquer sur Create dans l'onglet Admin|N\A|Affichage de la fenêtre de création de projets|
 |2|OUI|Cliquer de nouveau sur Create|N\A|Le projet est sauvegardé et s'affiche dans la liste des projets|
-|3|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|4|POINT DE CONTRÔLE|ACTION|N\A|N\A|
-|5|POINT DE CONTRÔLE|ACTION|N\A|N\A|
+
 
 **Résumé du test**: L'utilisateur clique sur l'onglet Admin. Il clique ensuite sur le bouton Create. La fenêtre "Create a new project" s'ouvre. L'utilisateur saisit le nom du projet et son descriptif. Il clique sur Create. La fenêtre de création de projet disparait et le projet s'affiche dans la liste des projets.
 
