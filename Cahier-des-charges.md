@@ -451,21 +451,21 @@ Afin de faciliter la revue et le visionnement des annotations, des options de fi
 
 1. Lorsque l’utilisateur charge le document, au début de son travail avec celui-ci, les filtres du document doivent être en état actif si le document possède des annotations de ces filtres. Et la case du filtre est cochée indiquant que le filtre est actif. 
 
-2. Les filtres vont masquer ou montrer seulement leurs annotations respectives lorsque l'utilisateur va les cocher ou decocher. 
+2. Les filtres vont masquer ou montrer seulement leurs annotations respectives lorsque l'utilisateur va les cocher ou décocher.
 
 #### 4.1.4.2 Logique de sélection <a name="4.3.2"></a>
 
 Pour afficher une relation, il faut avoir coché le type des deux entités de la relation, ainsi que le type de la relation elle-même.
 
-#### 4.1.5 Fonctions de l'interface graphique des annotations <a name="4.1.5"></a>
+### 4.1.5 Fonctions de l'interface graphique des annotations <a name="4.1.5"></a>
 
-1. La fenetre de gestion d'annotations s'affiche lorsque l'utilisateur selectinne un segment de texte. La fenetre montre les donees de collections du document et du projet. Les donnees de collections sont les types d'annotations que l'utilisateur peut utiliser pour annoter le document. Les types d'annotations se categorisent en des entites ou des evenemnts. Les evenemnts sont les relations entre deux entites. Et plusieurs annotaions dans le texte peuvent faire partie du meme type d'annotation. Dans la fenetre on peut voir la liste de types d'annotations d'entites et la liste de types d'annotations d'evenemnts. 
+1. La fenêtre de gestion d'annotations s'affiche lorsque l'utilisateur sélectionne un segment de texte. La fenêtre montre les données de collections du document et du projet. Les données de collections sont les types d'annotations que l'utilisateur peut utiliser pour annoter le document. Les types d'annotations se catégorisent en des entités ou des évènements. Les évènements sont les relations entre deux entités. Et plusieurs annotations dans le texte peuvent faire partie du même type d'annotation. Dans la fenêtre on peut voir la liste de types d'annotations d'entités et la liste de types d'annotations d'évènements.
 
-2. L'utilisateur pourra annoter le texte en sélectionnant un segment du texte. Si le segment de texte n'est pas déjà annoté, l'utilisateur pourra choisir le type d'annotation d'entite puis annoter le segment. Si le segment est déjà annoté l'utilisateur pourra enlever l'annotation ou mettre une annotation d'evenement entre deux entites.
+2. L'utilisateur pourra annoter le texte en sélectionnant un segment du texte. Si le segment de texte n'est pas déjà annoté, l'utilisateur pourra choisir le type d'annotation d'entité puis annoter le segment. Si le segment est déjà annoté l'utilisateur pourra enlever l'annotation ou mettre une annotation d'évènement entre deux entités.
 
-2.1 Lorsque l'utilisateur annote un segment de texte, le segment de texte prends la couleur du type de l'annotation de la fenetre des gesions d'annotations. Et une etiquette designant le nom de l'annotation va apparaitre au dessus du segment de texte annote. 
+3. Lorsque l'utilisateur annote un segment de texte, le segment de texte prends la couleur du type de l'annotation de la fenêtre des gestions d'annotations. Et une étiquette désignant le nom de l'annotation va apparaitre au-dessus du segment de texte annoté.
 
-2.2. L'utilisateur pourra annoter les annotations de la categorie de types entites avec une annotation de la categorie de types evenement. En cliquant sur un segment deja annote, la fenetre de gestions d'annotations s'ouvre et l'utilisateur peut choisir l'evenemnt a mettre sur cette annotation. Ainsi l'utilisateur pourra relier plusieurs annotations d'evenemnt ensembles et creer des relations. 
+4. L'utilisateur pourra annoter les annotations de la catégorie de types entités avec une annotation de la catégorie de types évènement. En cliquant sur un segment déjà annoté, la fenêtre de gestions d'annotations s'ouvre et l'utilisateur peut choisir l'évènement à mettre sur cette annotation. Ainsi l'utilisateur pourra catégoriser plusieurs annotations d'évènement ensembles et créer des relations.
 
 
 ### 4.2 <mark>Donnees<a name="donnees"></a></mark>
