@@ -1,50 +1,39 @@
-Test pour vérifier que le rôle affiché est correct (Interface User Manager)
+**1. Tests d'interface utilisateur**
 
-Test pour vérifier que le groupe d'un utilisateur changé est le bon (Interface User Manager)
+     a. Tests de l'interface de gestion des utilisateurs
 
-Test pour vérifier que la modification de rôle marche (Interface User Manager)
+**Type de test** : Test d’interface, test à boîte noire parce qu’on ne regarde pas de code.
 
-Test pour vérifier que la méthode isAnnotator renvoie faux si le projet n'existe pas
+**Objectif** : Vérifier que le rôle affiché est correct
 
-Test pour vérifier que la méthode isAnnotator renvoie faux quand l'utilisateur n'est pas connecté avec un projet spécifique
+**Référence au cahier de charges** : 3.4 interface administratration du système
 
-Test pour vérifier que la méthode isAnnotator renvoie faux si un utilisateur n'est pas membre d'un projet
+**Technique pour tester** : On utilise l’interface de gestion d’utilisateurs pour vérifier l’affichage du rôle.
 
-Test pour vérifier que la méthode isAnnotator renvoie vrai si on rajoute la tâche d'annotateur à quelqu'un et que l'on relance la modification 
+**Critère de succès** : Tous les affichages de rôles correspondent aux valeurs attendues.
 
-Test pour vérifier que la méthode isAdmin renvoie faux si le projet n'existe pas
+**Considérations particulières** : Il faut être connecté à Internet, il faut aussi qu’il y ait au moins un compte de chaque rôle.
 
-Test pour vérifier que la méthode isAdmin  renvoie faux quand l'utilisateur n'est pas connecté avec un projet spécifique
+_Scénario de test 1.a_
 
-Test pour vérifier que la méthode isAdmin  renvoie faux si un utilisateur n'est pas membre d'un projet
+| Étape | Point de contrôle ? | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+|  1  |  | Un administrateur du système se connecte.  | N/A | Connexion réussie  |
+|  2  |  | Cet administrateur accède à l’interface de gestion d’utilisateurs.   | N/A |  La fenêtre de la gestion d’utilisateur s’ouvre  |
+|  3  |  | Vérifier que la colonne qui représente le rôle dans la ligne correspondante à un visiteur affiche « Visiteur » | |  |
 
-Test pour vérifier que la méthode isAdmin  renvoie vrai si on rajoute la tâche d'annotateur à quelqu'un et que l'on relance la modification 
+_Scénario de test 1.b_
 
-Test pour vérifier que la méthode canActivate renvoie vrai si le tableau de paramètre de rôles est vide
+| Étape | Point de contrôle ? | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+|  1  |  | Un administrateur du système se connecte.  |  |   |
+|  2  |  | Cet administrateur accède à l’interface de gestion d’utilisateurs.   |  |    |
+|  3  |  | Vérifier que la colonne qui représente le rôle dans la ligne correspondante à un membre affiche « Membre » | |  |
 
-Test pour vérifier que la méthode canActivate renvoie vrai si le tableau de paramètre de rôles est null
+_Scénario de test 1.c_
 
-Test pour vérifier que la méthode canActivate renvoie faux si un rôle est envoyé et que l'utilisateur n'a pas le rôle
-
-Test pour vérifier que la méthode canActivate renvoie vrai si un rôle est envoyé et que l'utilisateur a le rôle
-
-Test pour vérifier que la méthode canActivate renvoie faux si un rôle envoyé n'existe pas dans l'application
-
-Test pour vérifier que l'on peut créer un compte avec l'interface 
-
-Test pour vérifier que l'on peut créer un compte avec le réseau social 
-
-Test pour vérifier que l'on peut se connecter  avec un compte 
-
-Test pour vérifier que l'on peut se connecter  avec un compte de réseau social
-
-Test pour vérifier que l'0n ne peyt pas deux utilistateur avec la même identité
-
-Test pour vérifier qu'il puisse créer un projet
-
-Test pour vérifier qu'il puisse assigner un utilisateur à une tâche d'administrateur de projet
-
-Test pour vérifier qu'il puisse assigner un utilisateur à une tâche d'annotateur
-
-Test pour vérifier qu'il puisse supprimer un utilisateur système 
-
+| Étape | Point de contrôle ? | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+|  1  |  | Un administrateur du système se connecte.  |  |   |
+|  2  |  | Cet administrateur accède à l’interface de gestion d’utilisateurs.   |  |    |
+|  3  | Oui | Vérifier que la colonne qui représente le rôle dans la ligne correspondante à un administrateur affiche « Administrateur » | |  |
