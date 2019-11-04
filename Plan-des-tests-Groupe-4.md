@@ -167,3 +167,27 @@ _Scénario de test 5.a_
 | 1  |  | Aller sur l’interface de création de compte  |   | Accès à l’interface  |
 | 2  |  | Remplir le formulaire et enregistrer  | Voir les données ci-dessus | Le compte est créé et nous sommes connectés au site  |
 | 3  |  | Refaire les étapes 2 avec le même utilisateur  | Voir les données ci-dessus | L’interface renvoie une erreur |
+
+**6. Vérification de la connexion via un compte de réseau social**
+
+**Type de test** : Test d’interface
+
+**Objectif** : Vérifier que la connectivité d’un compte avec un compte de réseau sociale fonctionne
+
+**Référence au cahier de charges** : 2.1.1
+
+**Technique pour tester** : En utilisant l’interface login
+
+**Données** : Nom de l’utilisateur,courriel et mot de passe
+
+**Critère de succès** : Connexion à l’application via un réseau social
+
+**Considérations particulières** : La machine doit être connectée à Internet et l’utilisateur doit avoir un compte de réseau social actif
+
+_Scénario de test 6.a_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  | Non  | Aller sur l’interface login |   |  |
+| 2  | Non  | Choisir une des options de connexion avec les médias sociaux  |  | Redirection vers un formulaire d’authentification de l’utilisateur |
+| 3  | Oui  | Remplir le formulaire avec les informations d’authentification  | Voir les données ci-dessus | Connexion à l’application |
