@@ -233,7 +233,7 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 |--- |--- |--- |--- |--- |
 |1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas connecté|
 |1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas administrateur|
-|1|oui|Entrer les valeurs de relation dans les champs appropriés de modification de relation type, labels, dashArray, Color, args d'une relation|Vérifier que les valeurs respectent leur type de données respectif|
+|1|oui|Entrer les valeurs de relation dans les champs appropriés de modification de relation|Les champs type, labels, dashArray, Color, args d'une relation|Vérifier que les valeurs respectent leur type de données respectif|
 |2|oui|Cliquer sur le bouton de modification de relations pour modifier la relation correspondante|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
 |4|non|Retourner sur l'interface du gestionnaire du projet|N\A|La relation modifiée affiche ses nouvelles valeurs parmi la liste des relations|
 
@@ -308,7 +308,7 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 |--- |--- |--- |--- |--- |
 |1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas connecté|
 |1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas une administrateur|
-|1|oui|Entrer les valeurs d'évènement dans les champs appropriés de modification d'évènement||les champs type, labels, bgColor, borderColor, arcs d'un évènement|Vérifier que les valeurs respectes leur type de données respectif|
+|1|oui|Entrer les valeurs d'évènement dans les champs appropriés de modification d'évènement|les champs type, labels, bgColor, borderColor, arcs d'un évènement|Vérifier que les valeurs respectes leur type de données respectif|
 |2|oui|Cliquer sur le bouton de modification d'évènement pour modifier l'évènement correspondant|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
 |4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'évènement modifié affiche ses nouvelles valeurs parmi la liste des évènements|
 
