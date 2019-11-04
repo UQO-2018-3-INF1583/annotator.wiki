@@ -116,7 +116,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 ### Test 3.3 - Relations
 
-#### Test 3.1.1 - Ajout de Relations
+#### Test 3.3.1 - Ajout de Relations
 
 **Objectif** : Vérifier si l'ajout d'une relation dans un projet est réalisé.
 
@@ -124,13 +124,13 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Technique**: Test fonctionnel
  
-**Références**: [5.3.2 : Gestion de projet - Relations - Ajout](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.4)
+**Références**: [5.5.2 : Gestion de projet - Relations - Ajout](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.5)
 
 **Critère de succès**: La nouvelle relation qui vient d'être créée a été ajoutée à la liste des relations qu'on peut consulter dès l'interface.
 
 **Considérations particulières**: L'ajout de relations est seulement possible si l'utilisateur est un administrateur de projet.
 
-**Scénario du test 3.1.1:**
+**Scénario du test 3.3.1:**
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
@@ -140,7 +140,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |2|oui|Cliquer sur le bouton d'ajout de relation pour ajouter la relation au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
 |4|non|Retourner sur l'interface du gestionnaire du projet|N\A|la relation nouvellement créé se retrouve parmi la liste des relations|
 
-#### Test 3.1.2 - Modification de relations
+#### Test 3.3.2 - Modification de relations
 
 **Objectif** : Vérifier si la modification d'une relation dans un projet est réalisée.
 
@@ -148,13 +148,13 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Technique**: Test fonctionnel
  
-**Références**: [5.3.4 : Gestion de projet - Relations - Modification](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.4)
+**Références**: [5.5.4 : Gestion de projet - Relations - Modification](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.5)
 
 **Critère de succès**: La relation modifiée est enregistrée dans la base de données et les valeurs sont affichées dans la liste de relations de l'interface.
 
 **Considérations particulières**: La modification de relations est seulement possible si l'utilisateur est un administrateur de projet.
 
-**Scénario du test 3.1.2:**
+**Scénario du test 3.3.2:**
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
@@ -166,7 +166,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 
 
-#### Test 3.1.3 - Suppresion de relations
+#### Test 3.3.3 - Suppresion de relations
 
 **Objectif** : Vérifier si la suppresion d'une relation dans un projet est réalisé.
 
@@ -174,13 +174,13 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Technique**: Test fonctionnel
  
-**Références**: [5.3.3 : Gestion de projet - Relations - Suppression](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.4)
+**Références**: [5.5.3 : Gestion de projet - Relations - Suppression](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.5)
 
 **Critère de succès**: La relation supprimée est retirée des données du projet et la liste de relations n'affiche plus cette relation parmi la liste des relations de l'interface de projet.
 
 **Considérations particulières**: La suppression de relation est seulement possible si l'utilisateur est un administrateur de projet.
 
-**Scénario du test 3.1.3:**
+**Scénario du test 3.3.3:**
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
