@@ -345,6 +345,28 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |4|oui|Faire appel à la fonction pour obtenir un projet|N\A|projet étape 1 == projet étape 4|
 |5|oui|Vérifier que l'état égale la valeur mise à l'étape 2|N\A|state = 3|
 
+#### - Test 4.3.3 Date de création de projet
+
+**Objectif** : Vérifier qu'une date de création est rajouter suite à la création d'un projet
+
+**Résumé du test**: Vérifier qu'une date de création est rajoutée et apparait dans la liste de projets
+
+**Technique**: Test fonctionnel
+ 
+**Références**:
+
+**Critère de succès**: Une date de projet a été créé et est associée à une projet 
+
+**Considérations particulières**: 
+
+**Scénario du test 4.3.3:**
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|non|Sélectioner l'option 'create project'|N\A|N\A|
+|2|non|Saisir les données demandées par l'application|Nom du projet et description du projet|N\A|
+|3|non|Confirmer la création du projet|N\A|N\A|
+|4|oui|Être sur l'interface de la liste de projet|N\A|Une date de création devrait exister pour le projet créé|
+
 ### Test 4.4 - Statistiques de projet
 
 #### Test 4.4.1 - Test d'affichage du nom de projet 
