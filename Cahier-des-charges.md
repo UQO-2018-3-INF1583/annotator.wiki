@@ -444,6 +444,14 @@ L'utilisateur va pouvoir lire et annoter le texte en utilisant les filtres dispo
 
 2. L'utilisateur pourra annoter le texte en sélectionnant un segment du texte. Si le segment de texte n'est pas déjà annoté, l'utilisateur pourra choisir le type d'annotation puis annoter le segment. Si le segment est déjà annoté l'utilisateur pourra enlever l'annotation.
 
+2.1 L'utilisateur pourra annoter le segment de texte en selectionnant l'annotation desiree. Le segment de texte va allors prendre la couleur de la nouvelle annotation et avoir l'etiquette de cette anotation en haut de lui. 
+
+2.2 L'utilisateur pourra additionner les annotations sur un segment de texte et l'annoter avec plusieurs types d'annotations. La couleur du segemnt de texte va changer selon le filtre selectionne. Les etiquettes vont se mettre un au dessus d el'autre. 
+
+2.3 L'utilisateur pourra supprimer une annotation en cliquant sur l'etiquette d'une annotation et en cliquant "Delete" sur la fenetre des annotations. 
+
+2.4 Lors de la lecture du texte, les filtre vont seulemnt montrer leurs annotations respectives.
+
 3. Les couleurs des annotations doivent être les mêmes dans le texte que celles du tableau de filtres.
 
 4. Quand un utilisateur supprime la dernière annotation d'un certain type, le tableau de filtres doit se mettre à jour et décocher le filtre de cette annotation dans le tableau de filtres de ce document.
