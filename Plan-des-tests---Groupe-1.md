@@ -57,7 +57,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entité n'est pas disponible si l'utilisateur n'est pas une administrateur|
 |1|oui|Entrer les valeurs d'entité dans les champs appropriés de l'ajout d'entité|les champs type, labels, bgColor, borderColor d'une entité|Vérifier que les valeurs respectent leur type de données respectif|
 |2|oui|Cliquer sur le bouton d'ajout d'entité pour ajouter l'entité au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
-|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité nouvellement créé se retrouve parmi la liste des entités|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité nouvellement créée se retrouve parmi la liste des entités|
 
 
 
@@ -65,7 +65,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Objectif** : Vérifier si la modification d'une entité dans un projet est réalisée.
 
-**Résumé du test**: Un administrateur de projet modifie les valeurs d'une entité parmi la liste des entitées affiché dans l'interface de gestion de projet. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de modifier l'entité en appuyant sur le bouton correspondant. Par conséquent, cette entité est mise à jour parmi la liste des entités.
+**Résumé du test**: Un administrateur de projet modifie les valeurs d'une entité parmi la liste des entitées affichée dans l'interface de gestion de projet. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de modifier l'entité en appuyant sur le bouton correspondant. Par conséquent, cette entité est mise à jour parmi la liste des entités.
 
 **Technique**: Test fonctionnel
  
@@ -112,8 +112,6 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 ### Test 3.2 - Attributs
 
-
-
 ### Test 3.3 - Relations
 
 #### Test 3.3.1 - Ajout de Relations
@@ -138,13 +136,13 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas une administrateur|
 |1|oui|Entrer les valeurs de relation dans les champs appropriés de l'ajout de relations|les champs type, labels, bgColor, borderColor d'une relation|Vérifier que les valeurs respectent leur type de données respectif|
 |2|oui|Cliquer sur le bouton d'ajout de relation pour ajouter la relation au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
-|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|la relation nouvellement créé se retrouve parmi la liste des relations|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|la relation nouvellement créée se retrouve parmi la liste des relations|
 
 #### Test 3.3.2 - Modification de relations
 
 **Objectif** : Vérifier si la modification d'une relation dans un projet est réalisée.
 
-**Résumé du test**: Un administrateur de projet modifie les valeurs d'une relation parmi la liste des relations affiché dans l'interface de gestion de projet. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de modifier la relation en appuyant sur le bouton correspondant. Par conséquent, cette relation est mise à jour parmis la liste des relations.
+**Résumé du test**: Un administrateur de projet modifie les valeurs d'une relation parmi la liste des relations affichée dans l'interface de gestion de projet. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de modifier la relation en appuyant sur le bouton correspondant. Par conséquent, cette relation est mise à jour parmi la liste des relations.
 
 **Technique**: Test fonctionnel
  
@@ -191,6 +189,76 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 ### Test 3.4 - Évènements
 
+#### Test 3.4.1 - Ajout d'évènements
+
+**Objectif** : Vérifier si l'ajout d'un évènement dans un projet est réalisé.
+
+**Résumé du test**: Un administrateur de projet entre les valeurs d'un nouvel évènement  dans les champs respectifs de la création d'évènements. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de créer l'évènement en appuyant sur le bouton correspondant. Par conséquent, cet évènement se retrouve parmi la liste des évènements et les champs de création d'évènements sont remis à vide.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [5.6.2 : Gestion de projet - Évènements - Ajout](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.6)
+
+**Critère de succès**: Le nouvel évènement qui vient d'être créé a été ajouté à la liste des évènements qu'on peut consulter dès l'interface.
+
+**Considérations particulières**: L'ajout d'évènements est seulement possible si l'utilisateur est un administrateur de projet.
+
+**Scénario du test 3.3.1:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|1|oui|Entrer les valeurs d'évènement dans les champs appropriés de l'ajout d'évènements|les champs type, labels, bgColor, borderColor d'un évènement|Vérifier que les valeurs respectent leur type de données respectif|
+|2|oui|Cliquer sur le bouton d'ajout d'évènements pour ajouter l'évènement au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|l'évènement nouvellement créé se retrouve parmi la liste des évènements|
+
+#### Test 3.3.2 - Modification d'évènements
+
+**Objectif** : Vérifier si la modification d'un évènement dans un projet est réalisée.
+
+**Résumé du test**: Un administrateur de projet modifie les valeurs d'un évènement parmi la liste des évènements affichée dans l'interface de gestion de projet. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de modifier l'évènement en appuyant sur le bouton correspondant. Par conséquent, cet évènement est mis à jour parmi la liste des évènements.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [5.6.4 : Gestion de projet - Évènements - Modification](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.6)
+
+**Critère de succès**: L'évènement modifié est enregistré dans la base de données et les valeurs sont affichées dans la liste d'évènements de l'interface.
+
+**Considérations particulières**: La modification d'évènements est seulement possible si l'utilisateur est un administrateur de projet.
+
+**Scénario du test 3.3.2:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|1|oui|Entrer les valeurs d'évènement dans les champs appropriés de modification d'évènement|les champs type, labels, bgColor, borderColor d'un évènement|Vérifier que les valeurs respectes leur type de données respectif|
+|2|oui|Cliquer sur le bouton de modification d'évènement pour modifier l'évènement correspondant|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'évènement modifié affiche ses nouvelles valeurs parmi la liste des évènements|
+
+#### Test 3.3.3 - Suppresion d'évènements
+
+**Objectif** : Vérifier si la suppresion d'un évènement dans un projet est réalisé.
+
+**Résumé du test**: Un administrateur de projet appuie sur le bouton de suppression correspondant à un évènement spécifique dans le but de l'éliminer. Par conséquent, cet évènement est retiré de la liste des évènements.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [5.6.3 : Gestion de projet - Évènements - Suppression](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.6)
+
+**Critère de succès**: L'évènement supprimé est retiré des données du projet et la liste d'évènements n'affiche plus cet évènement parmi la liste des évènements de l'interface de projet.
+
+**Considérations particulières**: La suppression d'évènements est seulement possible si l'utilisateur est un administrateur de projet.
+
+**Scénario du test 3.3.3:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|2|oui|Cliquer sur le bouton de suppression d'évènement pour enlever l'évènement du projet|N\A|L'évènement ne fait plus partie des données du projet|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'évènement supprimé ne se retrouve plus parmi la liste des évènements|
 
 ### Test 4.1 - Création de projet
 
@@ -224,7 +292,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Objectif** : Vérifier que la valeur de la barre de recherche permet de filtrer l'affichage des projets si cette valeur de recherche ne correspond pas au titre ou à la description de chaque projet.
 
-#### Test 4.2.2 - Triage
+#### Test 4.2.2 - Tri
 
 #### Test 4.2.3 - Type d'affichage
 
