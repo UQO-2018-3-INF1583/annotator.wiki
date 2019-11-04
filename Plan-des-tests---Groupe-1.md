@@ -377,7 +377,7 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 **Objectif** : Vérifier qu'il est possible pour un utilisateur de l'application de modifier l'état du projet à travers l'interface Gestion de projet
  
-**Références**: [référence au cahier des charges]
+**Références**: 5.1.2. - État du projet
  
 **Technique**: Test fonctionnel
 
@@ -404,7 +404,7 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 **Technique**: Test unitaire
  
-**Références**:
+**Références**: 5.1.2. - État du projet
 
 **Critère de succès**: L'état du projet est modifié dans la base de données
 
