@@ -112,6 +112,81 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 ### Test 3.2 - Attributs
 
+#### Test 3.2.1 - Ajout d'attributs
+
+**Objectif** : Vérifier si l'ajout d'un attribut dans un projet est réalisé.
+
+**Résumé du test**: Un administrateur de projet entre les valeurs d'un nouvel attribut dans les champs respectifs de la création d'attributs. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de créer l'attribut en appuyant sur le bouton correspondant. Par conséquent, cet attribut se retrouve parmi la liste des attributs et les champs de création d'attributs sont remis à vide.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [5.4.2 : Gestion de projet - Attributs - Ajout](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.4)
+
+**Critère de succès**: Le nouvel attribut qui vient d'être créé a été ajouté à la liste des attributs qu'on peut consulter dès l'interface.
+
+**Considérations particulières**: L'ajout d'attributs est seulement possible si l'utilisateur est un administrateur de projet.
+
+**Scénario du test 3.2.1:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|1|oui|Entrer les valeurs d'attribut dans les champs appropriés de l'ajout d'attribut|les champs type, labels, bgColor, borderColor d'un attribut|Vérifier que les valeurs respectent leur type de données respectif|
+|2|oui|Cliquer sur le bouton d'ajout d'attribut pour ajouter l'attribut au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'attribut nouvellement créé se retrouve parmi la liste des attributs|
+
+
+
+#### Test 3.2.2 - Modification d'attributs
+
+**Objectif** : Vérifier si la modification d'un attribut dans un projet est réalisée.
+
+**Résumé du test**: Un administrateur de projet modifie les valeurs d'un attribut parmi la liste des attributs affichée dans l'interface de gestion de projet. Si toutes ces valeurs sont valides, l'interface permet à l'utilisateur de modifier l'attribut en appuyant sur le bouton correspondant. Par conséquent, cet attribut est mis à jour parmi la liste des attributs.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [5.4.4 : Gestion de projet - Attributs - Modification](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.4)
+
+**Critère de succès**: L'attribut modifié est enregistré dans la base de données et les valeurs sont affichées dans la liste d'attributs de l'interface.
+
+**Considérations particulières**: La modification d'attribut est seulement possible si l'utilisateur est un administrateur de projet.
+
+**Scénario du test 3.2.2:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'attribut n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'attribut n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|1|oui|Entrer les valeurs d'attribut dans les champs appropriés de modification d'attribut|les champs type, labels, bgColor, borderColor d'un attribut|Vérifier que les valeurs respectes leur type de données respectif|
+|2|oui|Cliquer sur le bouton de modification d'attribut pour modifier l'attribut correspondante|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'attribut modifié affiche ses nouvelles valeurs parmi la liste des attributs|
+
+
+
+#### Test 3.2.3 - Suppresion d'attributs
+
+**Objectif** : Vérifier si la suppresion d'un attribut dans un projet est réalisé.
+
+**Résumé du test**: Un administrateur de projet appuie sur le bouton de suppression correspondant à un attribut spécifique dans le but de l'éliminer. Par conséquent, cet attribut est retirée de la liste des attributs.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [5.4.3 : Gestion de projet - Attributs - Suppression](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#5.4)
+
+**Critère de succès**: L'attribut supprimé est retiré des données du projet et la liste d'attributs n'affiche plus cet attribut parmi la liste des attributs de l'interface de projet.
+
+**Considérations particulières**: La suppression d'attribut est seulement possible si l'utilisateur est un administrateur de projet.
+
+**Scénario du test 3.2.3:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'attribut n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'attribut n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|2|oui|Cliquer sur le bouton de suppression d'attribut pour enlever l'attribut du projet|N\A|L'attribut ne fait plus partie des données du projet|
+|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'attribut supprimé ne se retrouve plus parmi la liste des attributs|
+
 ### Test 3.3 - Relations
 
 #### Test 3.3.1 - Ajout de Relations
@@ -203,7 +278,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Considérations particulières**: L'ajout d'évènements est seulement possible si l'utilisateur est un administrateur de projet.
 
-**Scénario du test 3.3.1:**
+**Scénario du test 3.4.1:**
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
@@ -213,7 +288,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |2|oui|Cliquer sur le bouton d'ajout d'évènements pour ajouter l'évènement au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
 |4|non|Retourner sur l'interface du gestionnaire du projet|N\A|l'évènement nouvellement créé se retrouve parmi la liste des évènements|
 
-#### Test 3.3.2 - Modification d'évènements
+#### Test 3.4.2 - Modification d'évènements
 
 **Objectif** : Vérifier si la modification d'un évènement dans un projet est réalisée.
 
@@ -227,7 +302,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Considérations particulières**: La modification d'évènements est seulement possible si l'utilisateur est un administrateur de projet.
 
-**Scénario du test 3.3.2:**
+**Scénario du test 3.4.2:**
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
@@ -237,7 +312,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 |2|oui|Cliquer sur le bouton de modification d'évènement pour modifier l'évènement correspondant|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
 |4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'évènement modifié affiche ses nouvelles valeurs parmi la liste des évènements|
 
-#### Test 3.3.3 - Suppresion d'évènements
+#### Test 3.4.3 - Suppresion d'évènements
 
 **Objectif** : Vérifier si la suppresion d'un évènement dans un projet est réalisé.
 
@@ -251,7 +326,7 @@ Voici notre inventaire de tests. En parenthèse se retrouve les références au 
 
 **Considérations particulières**: La suppression d'évènements est seulement possible si l'utilisateur est un administrateur de projet.
 
-**Scénario du test 3.3.3:**
+**Scénario du test 3.4.3:**
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
