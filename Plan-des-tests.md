@@ -34,7 +34,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 |1|Non|L’utilisateur 1 se connecte à l’application|Identifiant et mot de passe valides.||
 |2|Oui|L’utilisateur 2 se connecte également à l’application|Identifiant et mot de passe valides.|Confirmation que l'utilisateur 2 est connecté.|
 |3|Non|L’utilisateur 1 sélectionne un projet|||
-|4|Non|L’utilisateur 1 sélectionne le même projet|||
+|4|Non|L’utilisateur 2 sélectionne le même projet|||
 |5|Non|L’utilisateur 1 sélectionne un document à annoter|||
 |6|Oui|L’utilisateur 2 sélectionne le même  document que l'utilisateur 1||L'application signale que le document est déjà utilisé.|
 
