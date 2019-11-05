@@ -283,7 +283,7 @@ Boîte noire, on ne regarde pas le code
 
 ### Références au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
 
-Section 4.1.5 :  Fonctions de l&#39;interface graphique des annotations
+Section 4.1.5 :  Fonctions de l'interface graphique pour l’édition des annotations
 
 Fonction 1 :  La fenêtre de gestion d&#39;annotations s&#39;affiche lorsque l&#39;utilisateur sélectionne un segment de texte. La fenêtre montre les données de collections du document et du projet […]
 
@@ -324,7 +324,7 @@ Boîte noire, on ne regarde pas le code
 
 ### Référence au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
 
-Section 4.1.5 : Fonctions de l&#39;interface graphique des annotations.
+Section 4.1.5 : Fonctions de l'interface graphique pour l’édition des annotations
 
 Fonction 2 :  L&#39;utilisateur pourra annoter le texte en sélectionnant un segment du texte. Si le segment de texte n&#39;est pas déjà annoté, l&#39;utilisateur pourra choisir le type d&#39;annotation d&#39;entité puis annoter le segment. Si le segment est déjà annoté l&#39;utilisateur pourra enlever l&#39;annotation ou mettre une annotation d&#39;évènement entre deux entités.
 
@@ -416,7 +416,7 @@ Boîte noire, on ne regarde pas le code
 
 ### Référence au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
 
-Section 4.1.5 : Fonctions de l&#39;interface graphique des annotations.
+Section 4.1.5 : Fonctions de l'interface graphique pour l’édition des annotations
 
 Fonction 6 :  L&#39;utilisateur peut faire des liens entre deux segments de texte annotés avec des flèches. En cliquant sur un segment avec la souris puis en déplaçant le curseur vers un autre segment de texte annoté, une flèche va apparaitre. Et lorsque le bout de la flèche va toucher l&#39;étiquette de l&#39;autre annotation, la flèche va se stabiliser et créer une relation entre ces deux segments.
 
