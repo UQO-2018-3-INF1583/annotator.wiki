@@ -1,5 +1,3 @@
-# Plan de tests – groupe 2
-
 # Tests pour la section 4.1.4.1 : Éléments de l&#39;interface graphique des filtres
 
 ## 1) Test pour vérifier que l&#39;interface du tableau de filtres s&#39;affiche
@@ -272,7 +270,7 @@ S&#39;assurer que seulement les filtres actifs vont être affichées dans le tex
   3. Critère de validation : L&#39;utilisateur peut facilement masquer des annotations.
 
 
-#Tests pour la section 4.1.5 : Fonctions de l&#39;interface graphique pour l&#39;édition des annotations
+# Tests pour la section 4.1.5 : Fonctions de l&#39;interface graphique pour l&#39;édition des annotations
 
 
 ## 1) Test pour vérifier que la fenêtre de gestion d&#39;annotations s&#39;affiche et montre les types d&#39;annotations disponibles
