@@ -1,13 +1,16 @@
 # 1. Introduction
 ## 1.1 Description du projet
-L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil cTakes (exemple d'un fichier produit par cTakes) ou d'annoter les fichiers texte. Durant son fonctionnement, UQO-annotator sera similaire à l'outil Brat. Ses fonctionnalités incluent la création/suppression d'annotations et la gestion d'annotateur par projet.  L’application n’est pas réservée à un seul domaine d’application, elle sera utile dans plusieurs contextes où l’utilisation des annotations sera nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir des textes écrits. Notre équipe a pour but premier d’implémenter une manière d’avoir plusieurs annotateurs en même temps pour le même fichier.
+L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil cTakes (exemple d'un fichier produit par cTakes) ou d'annoter les fichiers texte.
+Durant son fonctionnement, UQO-annotator sera similaire à l'outil Brat. Ses fonctionnalités incluent la création/suppression d'annotations et la gestion d'annotateur par projet.  L’application n’est pas réservée à un seul domaine d’application, elle sera utile dans plusieurs contextes où l’utilisation des annotations sera nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir des textes écrits. Notre équipe a pour but premier d’implémenter une manière d’avoir plusieurs annotateurs en même temps pour le même fichier.
 ## 1.2 Buts du plan de tests
 
 Le but de ce plan de test est de valider l’ensemble des opérations d'annotation et les filtres d’affichage pour chaque membre du projet, tel qu’un annotateur ou un administrateur du projet. De plus, ce plan de test s'assurera que le fonctionnement est conforme aux exigences du cahier de charge.
 ## 1.3 Portée du plan de tests
 
 Nom: UQO-annotator
+
 Date: 2019-11-30
+
 Numéro de version: 0.0.0
 La finalité de ce test est de vérifier et valider le bon fonctionnement de la communication entre notre application et la base de données ainsi que le filtrage des informations en fonction de l’utilisateur qui fait les requêtes. Le but est de confirmer que les données(annotations) envoyées par chaque membre auront une visibilité restreinte grâce aux filtres implémentés lors de la phase de conception.
 
@@ -16,21 +19,21 @@ La finalité de ce test est de vérifier et valider le bon fonctionnement de la 
 Ref-1 : Cahier des charges (version 2.2), projet Application UQO-annotator, UQO, Département d'informatique et d'ingénierie, october 2018 - quelle section en particulier? 
 pt ajouter un lien direct au cahier de charges?
 #2. Inventaire des tests
-Effectuer l’inventaire des éléments à tester dans le logiciel ainsi que les caractéristiques. Il s’agit de ce qui doit être testé. 
-Par exemple, dans une application de gestion des dossiers étudiants, on pourrait vouloir tester que les notes doivent être entre 0 et 100 ou qu’une annulation de cours entraîne la suppression du cours dans un dossier.
-Identifiez et numérotez les tests à effectuer en utilisant le préfixe TS.]
-Les tests à effectuer
-** *TS.1(section 8.1 du cahier de charges) Vérification de sauvegarde des attributs associés à chaque annotation dans la base de données.
-*TS.2(8.2.1) Vérifier que chaque annotateur du projet puisse voir seulement ses propres annotations.
-*TS.3 (8.2.2) Vérifier que l’administrateur du projet puisse voir toutes les annotations du projet.
-*TS.4 (8.2.2) Vérifier que l’administrateur du projet puisse traiter et valider les annotations du projet.
-*TS.5(2.1.1 - 8.2.2) Vérifier que l’affichage des annotations validées soit visible uniquement lorsque l’administrateur du projet a validé le document.
-*TS.6(2.1.1) Vérifier l’accès des lecteurs qui ne sont pas membres du projet initial et final en relation avec la section utilisateurs du cahier de charges**
-#3. Stratégie de tests
 
-##3.1.1 Intégrité de données / test unitaires
+Les tests à effectuer: 
 
-Objectif:
+* TS.1(section 8.1 du cahier de charges) Vérification de sauvegarde des attributs associés à chaque annotation dans la base de données.
+* TS.2(8.2.1) Vérifier que chaque annotateur du projet puisse voir seulement ses propres annotations.
+* TS.3 (8.2.2) Vérifier que l’administrateur du projet puisse voir toutes les annotations du projet.
+* TS.4 (8.2.2) Vérifier que l’administrateur du projet puisse traiter et valider les annotations du projet.
+* TS.5(2.1.1 - 8.2.2) Vérifier que l’affichage des annotations validées soit visible uniquement lorsque l’administrateur du projet a validé le document.
+* TS.6(2.1.1) Vérifier l’accès des lecteurs qui ne sont pas membres du projet initial et final en relation avec la section utilisateurs du cahier de charges.
+
+# 3. Stratégie de tests
+
+## 3.1.1 Intégrité de données / test unitaires
+
+#### Objectif:
 
 TS.1 Vérification de sauvegarde des attributs associés à chaque annotation dans la base de données.
 Technique:
@@ -38,36 +41,30 @@ créer une annotation
 vérifier si l'annotation dans la base de données est la même que l'annotation sauvegardée préalablement.
 
 Critère de succès:
-[Comment déterminer que le logiciel passe le test?]
 Les attributs associés aux annotations envoyés en écriture à la base de donnée correspondent à ceux qu’on a reçu lors de la requête.
 Considérations particulières:
-[Notes spécifiques à ce type de test]
 Protéger l’Intégrité des données.
 
-##3.1.2 tests Fonctionnels
+## 3.1.2 Tests Fonctionnels
 
-Objectif:
-[Que doit-on tester?]
+#### Objectif:
+
 TS.2 Vérifier que chaque annotateur du projet puisse voir seulement ses propres annotations.
 Technique:
-[Comment doit-on tester?]
 Se créer deux profils annotateur 
 Annoter le même document avec chacun des profils
 Vérifier la permission de visibilité de chaque profil.(exclusivité des annotations à chaque profil individuel)
 
 Critère de succès:
-[Comment déterminer que le logiciel passe le test?]
 Chaque annotateur ne voit que ses propres annotations.
 Considérations particulières:
-[Notes spécifiques à ce type de test]
 Protéger l'accès des annotateurs afin qu’ils ne puissent pas visualiser l'annotation l’un de l’autre. le but de cette contrainte est d’éviter d’influencer un annotateur avec une opinion extérieure.
 
 
-Objectif:
-[Que doit-on tester?]
+#### Objectif:
 TS.3 Vérifier que l’administrateur du projet puisse voir tous les annotations du projet.
 Technique:
-[Comment doit-on tester?]
+
 Créer au moins deux profils d’annotateur.
 Annoter le même document avec chacun des profils
 Vérifier si l’administrateur du projet est capable de voir toutes les annotations .
@@ -78,7 +75,7 @@ Considérations particulières:
 Donner aux administrateur les droits d'accès en lecture et écriture aux projets.Ceci inclut la possibilité de visionner toutes les annotations courantes au projet.
 
 
-Objectif:
+#### Objectif:
 TS.4 Vérifier que l’administrateur du projet puisse traiter(valider et rejeter) les annotations du projet.
 Technique:
 Vérifier si l’administrateur voit tous les annotations des annotateurs.
@@ -90,7 +87,7 @@ L’administrateur est capable de valider ou rejeter une annotation puis la sauv
 Considérations particulières:
 Donner aux administrateur les droits d'accès en lecture et écriture aux projets.
 
-Objectif:
+#### Objectif:
 TS.5 Vérifier que l’affichage des annotations validées soit visible uniquement lorsque l’administrateur du projet a validé le document.
 Technique:
 Création d'un profil de lecteur.
@@ -105,7 +102,7 @@ Considérations particulières:
 Donner aux membres les droits d'accès de lecture aux projets après avoir été validé par les administrateurs.
 
 
-Objectif:
+#### Objectif:
 TS.6 Vérifier l’accès des lecteurs qui ne sont pas membres du projet initial et final en relation avec la section utilisateurs du cahier de charges
 
 Technique:
@@ -120,20 +117,17 @@ Considérations particulières:
 -test fonctionnel vérifiant le fonctionnement du filtre associé au bouton de visionnement des corpus.
 
 
-
-
-3.1.7 Outils
+### 3.1.7 Outils
 
 OUT1.SonarQube
 OUT2.Make
 
-#4. Cas de tests
-##4.1 <Cas 1>
+# 4. Cas de tests
+## 4.1 <Cas 1>
 Implémenter les nouvelles fonctionnalités:
-###4.1.1 Objet du test
-[Indiquez à quels tests de l’inventaire (section 2) ce cas de test fait référence. Il peut y en avoir plus d’un. De plus, expliquez ce qu’on veut contrôler par ce test.]
+### 4.1.1 Objet du test
 Fait références à l’implémentation de nouvelles fonctionnalités dans l’interface d’annotation : Par ce test on veut contrôler toute les entités ,les attributs, les relations et événements ajoutés dans l’interface brat.
- ###4.1.3 Scénario de test
+### 4.1.3 Scénario de test
 [Étapes précises à appliquer par le testeur, avec les données de tests. Numérotez chacune des étapes à effectuer par le testeur. 
 Les points de contrôle indiquent les endroits où vous devez comparer les résultats obtenus par vos tests et les valeurs attendues, représentant une exécution sans problèmes.]
 Étape
@@ -154,7 +148,7 @@ non
 l’utilisateur ajoute une relation ou un événement.
 une nouvelle relation ou un nouvel événement.
 
-###4.1.3 Points de contrôle
+### 4.1.3 Points de contrôle
 [Inscrivez les valeurs obtenues aux différents points de contrôles.]
 Point de contrôle
 Valeur observée
@@ -171,13 +165,11 @@ oui
 l’utilisateur sélectionne une zone de texte
 l’interface brat s’ouvre et on retrouve toutes les données (entités et attributs) qui se sont ajoutées  sur celle qui existaient déjà.
 
-##4.2 <Cas 2> Mise en place des filtres
-[Indiquez à quels tests de l’inventaire (section 2) ce cas de test fait référence. Il peut y en avoir plus d’un. De plus, expliquez ce qu’on veut contrôler par ce test.]
+## 4.2 <Cas 2> Mise en place des filtres
 Fait référence à tous les filtres qui doivent être ajoutés dans le fichier annotateur.component.ts. : par ce test, on veut contrôler l’affichage de toutes les annotations qui n’ont pas été traitées ou validées par l’administrateur ainsi que,  l’affichage de toutes les  annotations des différents annotateurs dépendant du UserID.
 
-###4.2.1 Scénario de test
-[Étapes précises à appliquer par le testeur, avec les données de tests. Numérotez chacune des étapes à effectuer par le testeur. 
-Les points de contrôle indiquent les endroits où vous devez comparer les résultats obtenus par vos tests et les valeurs attendues, représentant une exécution sans problèmes.]
+### 4.2.1 Scénario de test
+
 Étape
 Point de contrôle?
 [Oui / Non]
@@ -197,7 +189,6 @@ l'administrateur affiche des annotations qui  dépendent de UserID.
 une nouvelle annotation de l’utilisateur identifié   
 
 ###4.2.2 Points de contrôle
-[Inscrivez les valeurs obtenues aux différents points de contrôles.]
 Point de contrôle
 Valeur observée
 Valeur attendue
