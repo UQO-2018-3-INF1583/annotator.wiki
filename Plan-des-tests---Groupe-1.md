@@ -20,18 +20,23 @@ Dans un premier temps, le rapport décrit la modification de la création d’un
 
 Voici notre inventaire de tests. En parenthèse se retrouvent les références au cahier de charges pour chaque test.
 
+
 <ol>
-  <li><a href="#1">Introduction</a></li>
+  <li><a href="## 1. Introduction">Introduction</a></li>
+  <ol>
+    <li><a href="### 1.1 Description du projet">Description du projet</a></li>
+    <li><a href="### 1.2 Objectif du plan de tests">Objectif du plan de tests</a></li>  
+    <li><a href="### 1.3 Portée du plan de tests">Portée du plan de tests</a></li> 
+  </ol>
+  <li><a href="#2">Inventaire des tests</a></li>  
+  <li><a href="#3">Gestionnaire de projet</a></li>
   <ol>
     <li><a href="#1.1">Description du projet</a></li>
     <li><a href="#1.2">Objectif du plan de tests</a></li>  
     <li><a href="#1.3">Portée du plan de tests</a></li> 
   </ol>
-  <li><a href="#2">Inventaire des tests</a></li>  
-  <li><a href="#3">Gestionnaire de projet</a></li>  
-</ol>
 
-[TOC]
+</ol>
 
 ## 3. Gestionnaire de projet (Project)
 
