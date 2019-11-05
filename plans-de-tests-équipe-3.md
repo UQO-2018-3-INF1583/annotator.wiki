@@ -188,7 +188,7 @@ non
 l'administrateur affiche des annotations qui  dépendent de UserID.
 une nouvelle annotation de l’utilisateur identifié   
 
-###4.2.2 Points de contrôle
+### 4.2.2 Points de contrôle
 Point de contrôle
 Valeur observée
 Valeur attendue
