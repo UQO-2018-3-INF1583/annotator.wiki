@@ -447,15 +447,15 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 #### Test 4.4.1 - Affichage du nombre d'annotateurs assignés à un projet 
 
-**Objectif** : Vérifier si le nombre d'annotateurs assignés à un projet s'affiche correctement et si ce nombre correspond réellement au nombre réel. 
+**Objectif** : Vérifier si le nombre d'annotateurs assignés à un projet s'affiche correctement et si ce nombre correspond au nombre réel. 
 
-**Références**: N/A, Nouvelle fonction
+**Références**: N/A, nouvelle fonctionnalité
 
 **Technique**: Test de la boîte noire
 
-**Critère de succès**: Le nombre d'annotateurs affichés pour un projet doit correspondre au nombre d'annotateurs réel.
+**Critère de succès**: Le nombre d'annotateurs affiché pour un projet doit correspondre au nombre d'annotateurs réel.
 
-**Considérations particulières**: Cette statistique devrait être disponible dès l'interface de gestion de projets
+**Considérations particulières**: Cette statistique doit être disponible dès l'interface de gestion de projets
 
 #### Scénario du test 4.4.1
 
@@ -463,28 +463,30 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 |--- |--- |--- |--- |--- |
 |1|non|Créer un nouveau projet sous l'onglet Admin|N\A|N/A|
 |2|oui|Ajout de X annotateurs |N\A|Pour chaque annotateur ajouté, le nombre d'annotateurs devrait s'actualiser dans les statistiques|
-|3|oui|Naviguer à l'interface de gestion de projets|N\A|Le nombre d'annotateurs qu'on y a aperçoit devrait être le même que lorsqu'on consulte l'interface spécifique au projet en question.|
+|3|oui|Naviguer à l'interface de gestion de projets|N\A|Le nombre d'entités qu'on y a aperçoit devrait être le même que celui qu'on retrouve à l'interface spécifique au projet|
 
 
-**Résumé du test**: L'utilisateur crée un nouveau projet. Il y a ajoute X annotateurs. Pour chaque annotateur ajouté ou supprimée par la suite, le nombre d'annotateurs devrait être modifié vis-à-vis du projet en question dans l'interface de gestion de projets.
+**Résumé du test**: L'utilisateur crée un nouveau projet. Il y a ajoute X annotateurs. Pour chaque annotateur ajouté ou supprimé par la suite, le nombre d'annotateurs devrait être modifié vis-à-vis du projet en question dans l'interface de gestion de projets.
 
-#### Test 4.4.2 - Test du fonctionnement de l'historique  
+#### Test 4.4.2 - Affichage du nombre d'entités
 
-**Objectif** : Vérifier si l'historique de toutes les modifications aux fiches d'annotation est gardé 
+**Objectif** : Vérifier si le nombre d'entités assignées à un projet s'affiche correctement et si ce nombre correspond au nombre réel.
 
-**Références**: [Cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#60-historique-):
+**Références**: N/A, nouvelle fonctionnalité
 
 **Technique**: Test de la boîte noire
 
-**Critère de succès**: Les informations (date et heure de la modification, id de l'annotation, nom d'utilisateur et action effectuée) sur l'historique sont correctement enregistrées et gardées
+**Critère de succès**: Le nombre d'entités affiché pour un projet doit correspondre au nombre d'entités réel.
 
-**Considérations particulières**: L'historique ne peut pas être modifié par aucun utilisateur.
+**Considérations particulières**: Cette statistique doit être disponible dès l'interface de gestion de projets
 
 #### Scénario du test 4.4.2
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Modifier et sauvegarder un projet|N\A|Affichage de l'historique|
+|1|non|Créer un nouveau projet sous l'onglet Admin|N\A|N/A|
+|2|oui|Ajout de X entités |N\A|Pour chaque entité ajoutée, le nombre d'entités devrait s'actualiser dans les statistiques|
+|3|oui|Naviguer à l'interface de gestion de projets|N\A|Le nombre d'entités qu'on y a aperçoit devrait être le même que celui qu'on retrouve à l'interface spécifique au projet.|
 
 
-**Résumé du test**: L'utilisateur fait une modification sur un projet. Il le sauvegarde. l'historique devrait pouvoir enregistrer les informations suivantes à savoir date et heure de la modification, id de l'annotation, nom d'utilisateur et action effectuée et les afficher.
+**Résumé du test**: L'utilisateur crée un nouveau projet. Il y a ajoute X entités. Pour chaque entité ajoutée ou supprimée par la suite, le nombre d'entités devrait être modifié vis-à-vis du projet en question dans l'interface de gestion de projets.
