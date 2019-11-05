@@ -23,7 +23,7 @@ Afin de faciliter la revue et le visionnement des annotations, des options de fi
 
 2. Les filtres vont masquer ou montrer seulement leurs annotations respectives lorsque l'utilisateur va les cocher ou décocher.
 
-#### 4.1.4.2 Logique de sélection <a name="4.3.2"></a>
+#### 4.1.4.3 Logique de sélection <a name="4.3.2"></a>
 
 Pour afficher une relation, il faut avoir coché le type des deux entités de la relation, ainsi que le type de la relation elle-même.
 
