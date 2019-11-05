@@ -16,7 +16,7 @@ Ce plan de test évalue le fonctionnement de l'interface de gestion de projet et
 
 ## 2. Inventaire des tests <a name="inventaire-tests"></a>
 
-Voici notre inventaire de tests. En parenthèse se retrouvent les références au cahier de charges pour chaque test.
+Voici notre inventaire de tous les tests effectués dans ce plan de tests.
 
 <ol>
   <li><a href="#introduction">Introduction</a></li>
@@ -26,20 +26,64 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
     <li><a href="#porte-projet">Portée du plan de tests</a></li> 
   </ol>
   <li><a href="#inventaire-tests">Inventaire des tests</a></li>  
-  <li><a href="#3">Gestionnaire de projet</a></li>
+  <li><a href="#gestionnaire-projet">Gestionnaire de projet</a></li>
   <ol>
-    <li><a href="#1.1">Description du projet</a></li>
-    <li><a href="#1.2">Objectif du plan de tests</a></li>  
-    <li><a href="#1.3">Portée du plan de tests</a></li> 
+    <li><a href="#entite">Entités</a></li>
+    <ol>
+      <li><a href="#ajout-entite">Ajout d'entités</a></li>
+      <li><a href="#modifier-entite">Modification d'entités</a></li>  
+      <li><a href="#suppression-entite">Suppresion d'entités</a></li>  
+    </ol>
+    <li><a href="#attribut">Attributs</a></li>
+    <ol>
+      <li><a href="#ajout-attribut">Ajout d'attributs</a></li>
+      <li><a href="#modifier-attribut">Modification d'attributs</a></li>  
+      <li><a href="#suppression-attribut">Suppresion d'attributs</a></li>  
+    </ol>
+    <li><a href="#relation">Relations</a></li>  
+    <ol>
+      <li><a href="#ajout-relation">Ajout de relations</a></li>
+      <li><a href="#modifier-relation">Modification de relations</a></li>  
+      <li><a href="#suppression-relation">Suppresion de relations</a></li>  
+    </ol>
+    <li><a href="#evenement">Événements</a></li>  
+    <ol>
+      <li><a href="#ajout-evenement">Ajout d'événements</a></li>
+      <li><a href="#modifier-evenement">Modification d'événements</a></li>  
+      <li><a href="#suppression-evenement">Suppresion d'événements</a></li>  
+    </ol>
   </ol>
-
+  <li><a href="#administrateur-projet">Administrateur de projet</a></li>
+    <ol>
+      <li><a href="#creation-projet">Création de projet</a></li>
+      <ol>
+        <li><a href="#creation-de-projet">Création d'un projet</a></li>
+      </ol>
+      <li><a href="#menu-recherche">Menu de recherche</a></li>
+      <ol>
+        <li><a href="#barre-recherche">Barre de recherche</a></li>
+        <li><a href="#trier-affichage">Trier l'affichage</a></li>
+        <li><a href="#type-affichage">Type d'affichage</a></li>
+      </ol>
+      <li><a href="#parametre-projet">Paramètres de projet</a></li>
+      <ol>
+        <li><a href="#changement-etat">Changement d'état d'un projet</a></li>
+        <li><a href="#etat-projet">L'état du projet</a></li>
+        <li><a href="#date-creation">Date de création de projets</a></li>
+      </ol>
+      <li><a href="#statistique-projet">Statistiques de projet</a></li>  
+      <ol>
+        <li><a href="#nombre-annotateur">Affichage du nombre d'annotateurs assignés à un projet</a></li>
+        <li><a href="#nombre-type">Affichage du nombre de déclarations de type</a></li>
+      </ol>
+    </ol>
 </ol>
 
-## 3. Gestionnaire de projet (Project)
+## 3. Gestionnaire de projet (Project) <a name="gestionnaire-projet"></a>
 
-### Test 3.1 - Entités
+### Test 3.1 - Entités <a name="entite"></a>
 
-#### Test 3.1.1 - Ajout d'entités
+#### Test 3.1.1 - Ajout d'entités <a name="ajout-entite"></a>
 
 **Objectif** : Vérifier si l'ajout d'une entité dans un projet est réalisé.
 
@@ -57,15 +101,15 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'entités n'est pas disponible si l'utilisateur n'est pas connecté|
-|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entités n'est pas disponible si l'utilisateur n'est pas administrateur|
-|1|oui|Entrer les valeurs d'entité dans les champs appropriés de l'ajout d'entité|les champs type, labels, bgColor, borderColor d'une entité|Vérifier que les valeurs respectent leur type de données respectif|
-|2|oui|Cliquer sur le bouton d'ajout d'entité pour ajouter l'entité au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
-|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité nouvellement créée se retrouve parmi la liste des entités|
+|1|oui|Se connecter en tant qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'entités n'est pas disponible si l'utilisateur n'est pas connecté|
+|2|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entités n'est pas disponible si l'utilisateur n'est pas administrateur|
+|3|oui|Entrer les valeurs d'entité dans les champs appropriés de l'ajout d'entité|les champs type, labels, bgColor, borderColor d'une entité|Vérifier que les valeurs respectent leur type de données respectives|
+|4|oui|Cliquer sur le bouton d'ajout d'entité pour ajouter l'entité au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|5|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité nouvellement créée se retrouve parmi la liste des entités|
 
 
 
-#### Test 3.1.2 - Modification d'entités
+#### Test 3.1.2 - Modification d'entités <a name="modifier-entite"></a>
 
 **Objectif** : Vérifier si la modification d'une entité dans un projet est réalisée.
 
@@ -83,15 +127,15 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'entités n'est pas disponible si l'utilisateur n'est pas connecté|
-|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entités n'est pas disponible si l'utilisateur n'est pas administrateur|
-|1|oui|Entrer les valeurs d'entité dans les champs appropriés de modification d'entité|les champs type, labels, bgColor, borderColor d'une entité|Vérifier que les valeurs respectent leur type de données respectif|
-|2|oui|Cliquer sur le bouton de modification d'entité pour modifier l'entité correspondante|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
-|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité modifiée affiche ses nouvelles valeurs parmi la liste des entités|
+|1|oui|Se connecter en tant qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'entités n'est pas disponible si l'utilisateur n'est pas connecté|
+|2|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entités n'est pas disponible si l'utilisateur n'est pas administrateur|
+|3|oui|Entrer les valeurs d'entité dans les champs appropriés de modification d'entité|les champs type, labels, bgColor, borderColor d'une entité|Vérifier que les valeurs respectent leur type de données respectives|
+|4|oui|Cliquer sur le bouton de modification d'entité pour modifier l'entité correspondante|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|5|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité modifiée affiche ses nouvelles valeurs parmi la liste des entités|
 
 
 
-#### Test 3.1.3 - Suppresion d'entités
+#### Test 3.1.3 - Suppresion d'entités <a name="suppression-entite"></a>
 
 **Objectif** : Vérifier si la suppression d'une entité dans un projet est réalisée.
 
@@ -109,14 +153,14 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'entités n'est pas disponible si l'utilisateur n'est pas connecté|
-|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entités n'est pas disponible si l'utilisateur n'est pas administrateur|
-|2|oui|Cliquer sur le bouton de suppression d'entité pour enlever l'entité au projet|N\A|L'entité ne fait plus partie des données du projet|
+|1|oui|Se connecter en tant qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'entités n'est pas disponible si l'utilisateur n'est pas connecté|
+|2|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'entités n'est pas disponible si l'utilisateur n'est pas administrateur|
+|3|oui|Cliquer sur le bouton de suppression d'entité pour enlever l'entité au projet|N\A|L'entité ne fait plus partie des données du projet|
 |4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'entité supprimée ne se retrouve plus parmi la liste des entités|
 
-### Test 3.2 - Attributs
+### Test 3.2 - Attributs <a name="attribut"></a>
 
-#### Test 3.2.1 - Ajout d'attributs
+#### Test 3.2.1 - Ajout d'attributs <a name="ajout-attribut"></a>
 
 **Objectif** : Vérifier si l'ajout d'un attribut dans un projet est réalisé.
 
@@ -134,15 +178,13 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas connecté|
-|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas administrateur|
-|1|oui|Entrer les valeurs d'attribut dans les champs appropriés de l'ajout d'attribut|les champs type, values d'un attribut|Vérifier que les valeurs respectent leur type de données respectif. Plusieurs values peuvent être rentrées en les séparant par des virgules|
-|2|oui|Cliquer sur le bouton d'ajout d'attribut pour ajouter l'attribut au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
-|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'attribut nouvellement créé se retrouve parmi la liste des attributs|
+|1|oui|Se connecter en tant qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas connecté|
+|2|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas administrateur|
+|3|oui|Entrer les valeurs d'attribut dans les champs appropriés de l'ajout d'attribut|les champs type, values d'un attribut|Vérifier que les valeurs respectent leur type de données respectives. Plusieurs values peuvent être rentrées en les séparant par des virgules|
+|4|oui|Cliquer sur le bouton d'ajout d'attribut pour ajouter l'attribut au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|5|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'attribut nouvellement créé se retrouve parmi la liste des attributs|
 
-
-
-#### Test 3.2.2 - Modification d'attributs
+#### Test 3.2.2 - Modification d'attributs <a name="modifier-attribut"></a>
 
 **Objectif** : Vérifier si la modification d'un attribut dans un projet est réalisée.
 
@@ -160,15 +202,13 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas connecté|
-|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas administrateur|
-|1|oui|Entrer les valeurs d'attribut dans les champs appropriés de modification d'attribut|les champs type, values d'un attribut|Vérifier que les valeurs respectent leur type de données respectif. Plusieurs values peuvent être rentrées en les séparant par des virgules|
-|2|oui|Cliquer sur le bouton de modification d'attribut pour modifier l'attribut correspondante|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
-|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'attribut modifié affiche ses nouvelles valeurs parmi la liste des attributs|
+|1|oui|Se connecter en tant qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas connecté|
+|2|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas administrateur|
+|3|oui|Entrer les valeurs d'attribut dans les champs appropriés de modification d'attribut|les champs type, values d'un attribut|Vérifier que les valeurs respectent leur type de données respectives. Plusieurs values peuvent être rentrées en les séparant par des virgules|
+|4|oui|Cliquer sur le bouton de modification d'attribut pour modifier l'attribut correspondante|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|5|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'attribut modifié affiche ses nouvelles valeurs parmi la liste des attributs|
 
-
-
-#### Test 3.2.3 - Suppresion d'attributs
+#### Test 3.2.3 - Suppresion d'attributs <a name="suppression-attribut"></a>
 
 **Objectif** : Vérifier si la suppression d'un attribut dans un projet est réalisée.
 
@@ -186,14 +226,14 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas connecté|
-|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas administrateur|
-|2|oui|Cliquer sur le bouton de suppression d'attribut pour enlever l'attribut du projet|N\A|L'attribut ne fait plus partie des données du projet|
+|1|oui|Se connecter en tant qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas connecté|
+|2|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'attributs n'est pas disponible si l'utilisateur n'est pas administrateur|
+|3|oui|Cliquer sur le bouton de suppression d'attribut pour enlever l'attribut du projet|N\A|L'attribut ne fait plus partie des données du projet|
 |4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'attribut supprimé ne se retrouve plus parmi la liste des attributs|
 
-### Test 3.3 - Relations
-
-#### Test 3.3.1 - Ajout de Relations
+### Test 3.3 - Relations <a name="relation"></a>
+ 
+#### Test 3.3.1 - Ajout de Relations <a name="ajout-relation"></a>
 
 **Objectif** : Vérifier si l'ajout d'une relation dans un projet est réalisé.
 
@@ -211,13 +251,13 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas connecté|
+|1|oui|Se connecter en tant qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas connecté|
 |1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas administrateur|
-|1|oui|Entrer les valeurs de relation dans les champs appropriés de l'ajout de relations|les champs type, labels, dashArray, Color, args d'une relation|Vérifier que les valeurs respectent leur type de données respectif|
-|2|oui|Cliquer sur le bouton d'ajout de relation pour ajouter la relation au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|2|oui|Entrer les valeurs de relation dans les champs appropriés de l'ajout de relations|les champs type, labels, dashArray, Color, args d'une relation|Vérifier que les valeurs respectent leur type de données respectives|
+|3|oui|Cliquer sur le bouton d'ajout de relation pour ajouter la relation au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
 |4|non|Retourner sur l'interface du gestionnaire du projet|N\A|la relation nouvellement créée se retrouve parmi la liste des relations|
 
-#### Test 3.3.2 - Modification de relations
+#### Test 3.3.2 - Modification de relations <a name="modifier-relation"></a>
 
 **Objectif** : Vérifier si la modification d'une relation dans un projet est réalisée.
 
@@ -235,15 +275,13 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas connecté|
-|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas administrateur|
-|1|oui|Entrer les valeurs de relation dans les champs appropriés de modification de relation|Les champs type, labels, dashArray, Color, args d'une relation|Vérifier que les valeurs respectent leur type de données respectif|
-|2|oui|Cliquer sur le bouton de modification de relations pour modifier la relation correspondante|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
-|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|La relation modifiée affiche ses nouvelles valeurs parmi la liste des relations|
+|1|oui|Se connecter en tant qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas connecté|
+|2|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas administrateur|
+|3|oui|Entrer les valeurs de relation dans les champs appropriés de modification de relation|Les champs type, labels, dashArray, Color, args d'une relation|Vérifier que les valeurs respectent leur type de données respectives|
+|4|oui|Cliquer sur le bouton de modification de relations pour modifier la relation correspondante|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|5|non|Retourner sur l'interface du gestionnaire du projet|N\A|La relation modifiée affiche ses nouvelles valeurs parmi la liste des relations|
 
-
-
-#### Test 3.3.3 - Suppresion de relations
+#### Test 3.3.3 - Suppresion de relations <a name="suppression-relation"></a>
 
 **Objectif** : Vérifier si la suppression d'une relation dans un projet est réalisée.
 
@@ -261,14 +299,14 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas connecté|
-|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas administrateur|
-|2|oui|Cliquer sur le bouton de suppression de relations pour enlever la relation du projet|N\A|La relation ne fait plus partie des données du projet|
+|1|oui|Se connecter en tant qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas connecté|
+|2|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création de relations n'est pas disponible si l'utilisateur n'est pas administrateur|
+|3|oui|Cliquer sur le bouton de suppression de relations pour enlever la relation du projet|N\A|La relation ne fait plus partie des données du projet|
 |4|non|Retourner sur l'interface du gestionnaire du projet|N\A|La relation supprimée ne se retrouve plus parmi la liste des relations|
 
-### Test 3.4 - Évènements
+### Test 3.4 - Évènements <a name="evenement"></a>
 
-#### Test 3.4.1 - Ajout d'évènements
+#### Test 3.4.1 - Ajout d'évènements <a name="ajout-evenement"></a>
 
 **Objectif** : Vérifier si l'ajout d'un évènement dans un projet est réalisé.
 
@@ -286,13 +324,13 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas connecté|
-|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas administrateur|
-|1|oui|Entrer les valeurs d'évènement dans les champs appropriés de l'ajout d'évènements|les champs type, labels, bgColor, borderColor, arcs d'un évènement|Vérifier que les valeurs respectent leur type de données respectif|
-|2|oui|Cliquer sur le bouton d'ajout d'évènements pour ajouter l'évènement au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
-|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|l'évènement nouvellement créé se retrouve parmi la liste des évènements|
+|1|oui|Se connecter en tant qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas connecté|
+|2|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas administrateur|
+|3|oui|Entrer les valeurs d'évènement dans les champs appropriés de l'ajout d'évènements|les champs type, labels, bgColor, borderColor, arcs d'un évènement|Vérifier que les valeurs respectent leur type de données respective|
+|4|oui|Cliquer sur le bouton d'ajout d'évènements pour ajouter l'évènement au projet|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|5|non|Retourner sur l'interface du gestionnaire du projet|N\A|l'évènement nouvellement créé se retrouve parmi la liste des évènements|
 
-#### Test 3.4.2 - Modification d'évènements
+#### Test 3.4.2 - Modification d'évènements <a name="modifier-evenement"></a>
 
 **Objectif** : Vérifier si la modification d'un évènement dans un projet est réalisée.
 
@@ -310,13 +348,13 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas connecté|
-|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas une administrateur|
-|1|oui|Entrer les valeurs d'évènement dans les champs appropriés de modification d'évènement|les champs type, labels, bgColor, borderColor, arcs d'un évènement|Vérifier que les valeurs respectes leur type de données respectif|
-|2|oui|Cliquer sur le bouton de modification d'évènement pour modifier l'évènement correspondant|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
-|4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'évènement modifié affiche ses nouvelles valeurs parmi la liste des évènements|
+|1|oui|Se connecter en tant qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas connecté|
+|2|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas une administrateur|
+|3|oui|Entrer les valeurs d'évènement dans les champs appropriés de modification d'évènement|les champs type, labels, bgColor, borderColor, arcs d'un évènement|Vérifier que les valeurs respectes leur type de données respective|
+|4|oui|Cliquer sur le bouton de modification d'évènement pour modifier l'évènement correspondant|N\A|Vérifier que tous champs sont remplis, valides et non dupliqués|
+|5|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'évènement modifié affiche ses nouvelles valeurs parmi la liste des évènements|
 
-#### Test 3.4.3 - Suppresion d'évènements
+#### Test 3.4.3 - Suppresion d'évènements <a name="suppression-evenement"></a>
 
 **Objectif** : Vérifier si la suppression d'un évènement dans un projet est réalisée.
 
@@ -334,14 +372,16 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Se connecter en temps qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas connecté|
-|1|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas administrateur|
-|2|oui|Cliquer sur le bouton de suppression d'évènement pour enlever l'évènement du projet|N\A|L'évènement ne fait plus partie des données du projet|
+|1|oui|Se connecter en tant qu'utilisateur sur la plateforme|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas connecté|
+|2|oui|Sur l'interface d'administration de projet, sélectionner (ou créer un projet) où l'utilisateur est un administrateur de projet|N\A|Vérifier que la section de création d'évènements n'est pas disponible si l'utilisateur n'est pas administrateur|
+|3|oui|Cliquer sur le bouton de suppression d'évènement pour enlever l'évènement du projet|N\A|L'évènement ne fait plus partie des données du projet|
 |4|non|Retourner sur l'interface du gestionnaire du projet|N\A|L'évènement supprimé ne se retrouve plus parmi la liste des évènements|
 
-### Test 4.1 - Création d'un projet
+## 4. Administrateur de projet (projectManager) <a name="administrateur-projet"></a>
 
-#### Test 4.1.1 - Création d'un projet
+### Test 4.1 - Création d'un projet <a name="creation-projet"></a>
+
+#### Test 4.1.1 - Création d'un projet <a name="creation-de-projet"></a>
 
 **Objectif** : Vérifier qu'il soit possible pour un administrateur de l'application de créer un projet via l’interface 3.2.1 Gestion de projet
 
@@ -363,21 +403,74 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 **Résumé du test**: L'utilisateur clique sur l'onglet Admin. Il clique ensuite sur le bouton Create. La fenêtre "Create a new project" s'ouvre. L'utilisateur saisit le nom du projet et son descriptif. Il clique sur Create. La fenêtre de création de projets disparaît et le projet s'affiche dans la liste des projets.
 
+### Test 4.2 - Menu de recherche <a name="menu-recherche"></a>
 
-
-### Test 4.2 - Menu de recherche
-
-#### Test 4.2.1 - Barre de recherche
+#### Test 4.2.1 - Barre de recherche <a name="barre-recherche"></a>
 
 **Objectif** : Vérifier que la valeur de la barre de recherche permet de filtrer l'affichage des projets si cette valeur de recherche ne correspond pas au titre ou à la description de chaque projet.
 
-#### Test 4.2.2 - Tri
+**Résumé du test**: Le test permet de vérifier que l'espace de saisie d'une valeur de recherche fonctionne correctement et les projets ayant une valeur correspondante sont affichées.
 
-#### Test 4.2.3 - Type d'affichage
+**Technique**: Test fonctionnel
+ 
+**Références**: [3.2 : Manipulation des projets](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#3.2)
 
-### Test 4.3 - Paramètres de projet
+**Critère de succès**: Le test est un succès si et seulement si les projets ayant un titre ou une description incluant la valeur de recherche sont affiché. 
 
-#### Test 4.3.1 - Changement d'état d'un projet (interface)
+**Considérations particulières**: Aucune, tous les utilisateurs peuvent changer l’affichage des projets. 
+
+**Scénario du test 4.2.1:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|oui|Sur l'interface d'administration de projet, entrer une valeur dans la barre de recherche|N\A|Vérifier que la valeur de recherche est identique au paramètre de recherche de Firebase|
+|2|oui|L'interface d'administration de projet affiche les projets ayant un titre ou une description incluant la valeur de recherche|N\A|Valider que seulement les projets recherchés sont affichés|
+
+#### Test 4.2.2 - Triage <a name="trier-affichage"></a>
+
+**Objectif** : Vérifier que le paramètre de triage permet de trier l'affichage des projets dans l'ordre choisit par ce dernier.
+
+**Résumé du test**: Le test permet de vérifier que le paramètre de triage fonctionne correctement et les projets sont triés dans l'ordre choisit par ce dernier paramètre.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [3.2 : Manipulation des projets](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#3.2)
+
+**Critère de succès**: Le test est un succès si et seulement si les projets sont affiché selon l'ordre du paramètre. 
+
+**Considérations particulières**: Aucune, tous les utilisateurs peuvent changer l’affichage des projets. 
+
+**Scénario du test 3.2.3:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|non|Sur l'interface d'administration de projet, choisir un ordre de triage.|N\A|N\A|
+|2|oui|L'interface d'administration de projet affiche les projets dans l'ordre déterminé par la valeur|N\A|Valider que l'affichage des projets s'effectue dans l'ordre choisit|
+
+#### Test 4.2.3 - Type d'affichage <a name="type-affichage"></a>
+
+**Objectif** : Vérifier que le paramètre de type d'affichage permet de modifier l'affichage des projets dans l'ordre choisit par ce dernier.
+
+**Résumé du test**: Le test permet de vérifier que le paramètre de modification d'affichage fonctionne correctement et que l'affichage des projets est simplifié ou détaillé selon ce dernier paramètre.
+
+**Technique**: Test fonctionnel
+ 
+**Références**: [3.2 : Manipulation des projets](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#3.2)
+
+**Critère de succès**: Le test est un succès si et seulement si l'affichage des projets est selon le paramètre d'affichage sélectionné. 
+
+**Considérations particulières**: Aucune, tous les utilisateurs peuvent changer l’affichage des projets. 
+
+**Scénario du test 3.2.3:**
+
+|Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
+|--- |--- |--- |--- |--- |
+|1|non|Sur l'interface d'administration de projet, appuyer sur le bouton vue simplifié ou vue détaillé pour modifier l'apparence de l'affichage des projets.|N\A|N\A|
+|2|oui|L'interface d'administration de projet affiche les projets selon la vue sélectionnée.|N\A|Valider que l'affichage des projets s'effectue selon la vue sélectionnée.|
+
+### Test 4.3 - Paramètres de projet <a name="parametre-projet"></a>
+
+#### Test 4.3.1 - Changement d'état d'un projet (interface) <a name="changement-etat"></a>
 
 **Objectif** : Vérifier qu'il est possible pour un utilisateur de l'application de modifier l'état du projet à travers l'interface Gestion de projet
  
@@ -401,7 +494,8 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 **Résumé du test**: L'utilisateur sélectionne un projet dont il est administrateur et clique sur le dropdown pour l'état d'un projet. Sélectionne l'état 'Finish' et l'état devrait maintenant être 'Finish'. L'utilisateur sauvegarde le projet et l'état est sauvegardé dans la base de données. L'utilisateur retourne sur l'interface de sélection de projets et la 'state' devrait être 'Finish' du projet sélectionné au début du test.
 
-#### Test 4.3.2 L'état du projet
+#### Test 4.3.2 L'état du projet <a name="etat-projet"></a>
+
 **objectif** : Vérifier qu'il est possible de modifier l'état d'un projet
 
 **Résumé du test**: Possibilité de modifier l'état d'un projet à travers des fonctionnalités
@@ -424,7 +518,7 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 |4|oui|Faire appel à la fonction pour obtenir un projet|N\A|projet étape 1 == projet étape 4|
 |5|oui|Vérifier que l'état soit égal à la valeur insérée à l'étape 2|N\A|state = 3|
 
-#### - Test 4.3.3 Date de création de projets
+#### - Test 4.3.3 Date de création de projets <a name="date-creation"></a>
 
 **Objectif** : Vérifier qu'une date de création est ajoutée suite à la création d'un projet
 
@@ -447,9 +541,9 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 |3|non|Confirmer la création du projet|N\A|N\A|
 |4|oui|Naviguer sur l'interface de la liste de projet|N\A|Une date de création devrait exister pour le projet créé|
 
-### Test 4.4 - Statistiques de projet
+### Test 4.4 - Statistiques de projet <a name="statistique-projet"></a>
 
-#### Test 4.4.1 - Affichage du nombre d'annotateurs assignés à un projet 
+#### Test 4.4.1 - Affichage du nombre d'annotateurs assignés à un projet <a name="nombre-annotateur"></a>
 
 **Objectif** : Vérifier si le nombre d'annotateurs assignés à un projet s'affiche correctement et si ce nombre correspond au nombre réel. 
 
@@ -472,15 +566,15 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 
 **Résumé du test**: L'utilisateur crée un nouveau projet. Il y a ajoute X annotateurs. Pour chaque annotateur ajouté ou supprimé par la suite, le nombre d'annotateurs devrait être modifié vis-à-vis du projet en question dans l'interface de gestion de projets.
 
-#### Test 4.4.2 - Affichage du nombre d'entités
+#### Test 4.4.2 - Affichage du nombre de déclarations de type <a name="nombre-type"></a>
 
-**Objectif** : Vérifier si le nombre d'entités assignées à un projet s'affiche correctement et si ce nombre correspond au nombre réel.
+**Objectif** : Vérifier si le nombre de déclarations de type assignées à un projet s'affiche correctement et si ce nombre correspond au nombre réel.
 
 **Références**: N/A, nouvelle fonctionnalité
 
 **Technique**: Test de la boîte noire
 
-**Critère de succès**: Le nombre d'entités affiché pour un projet doit correspondre au nombre d'entités réel.
+**Critère de succès**: Le nombre de déclarations de type affiché pour un projet doit correspondre aux déclarations de type réel.
 
 **Considérations particulières**: Cette statistique doit être disponible dès l'interface de gestion de projets
 
@@ -489,8 +583,8 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
 |1|non|Créer un nouveau projet sous l'onglet Admin|N\A|N/A|
-|2|oui|Ajout de X entités |N\A|Pour chaque entité ajoutée, le nombre d'entités devrait s'actualiser dans les statistiques|
-|3|oui|Naviguer à l'interface de gestion de projets|N\A|Le nombre d'entités qu'on y a aperçoit devrait être le même que celui qu'on retrouve à l'interface spécifique au projet.|
+|2|oui|Ajout de X entités |N\A|Pour chaque entité ajoutée, le déclaration de type devrait s'actualiser dans les statistiques|
+|3|oui|Naviguer à l'interface de gestion de projets|N\A|Le déclaration de type qu'on y a aperçoit devrait être le même que celui qu'on retrouve à l'interface spécifique au projet.|
 
 
-**Résumé du test**: L'utilisateur crée un nouveau projet. Il y a ajoute X entités. Pour chaque entité ajoutée ou supprimée par la suite, le nombre d'entités devrait être modifié vis-à-vis du projet en question dans l'interface de gestion de projets.
+**Résumé du test**: L'utilisateur crée un nouveau projet. Il y a ajoute X entités. Pour chaque entité ajoutée ou supprimée par la suite, le déclaration de type devrait être modifié vis-à-vis du projet en question dans l'interface de gestion de projets.
