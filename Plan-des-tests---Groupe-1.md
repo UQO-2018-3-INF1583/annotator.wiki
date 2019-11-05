@@ -444,7 +444,7 @@ Voici notre inventaire de tous les tests effectués dans ce plan de tests.
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|non|Sur l'interface d'administration de projet, choisir un ordre de triage.|N\A|N\A|
+|1|non|Sur l'interface d'administration de projet, choisir un ordre de triage.|Ordre de triage|N\A|
 |2|oui|L'interface d'administration de projet affiche les projets dans l'ordre déterminé par la valeur|N\A|Valider que l'affichage des projets s'effectue dans l'ordre choisit|
 
 #### Test 4.2.3 - Type d'affichage <a name="type-affichage"></a>
@@ -465,7 +465,7 @@ Voici notre inventaire de tous les tests effectués dans ce plan de tests.
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|non|Sur l'interface d'administration de projet, appuyer sur le bouton vue simplifié ou vue détaillé pour modifier l'apparence de l'affichage des projets.|N\A|N\A|
+|1|non|Sur l'interface d'administration de projet, appuyer sur le bouton vue simplifié ou vue détaillé pour modifier l'apparence de l'affichage des projets.|Mode d'affichage|N\A|
 |2|oui|L'interface d'administration de projet affiche les projets selon la vue sélectionnée.|N\A|Valider que l'affichage des projets s'effectue selon la vue sélectionnée.|
 
 ### Test 4.3 - Paramètres de projet <a name="parametre-projet"></a>
