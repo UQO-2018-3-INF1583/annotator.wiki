@@ -8,7 +8,7 @@ Fonctionnel, on vérifie le fonctionnement d&#39;une composante.
 
 Boîte noire, on ne regarde pas le code
 
-### Référence au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
+### Référence au [cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#414-filtrer-des-annotations-):
 
 Section 4.1.4.1 :  Éléments de l&#39;interface graphique des filtres.
 
@@ -47,7 +47,7 @@ Fonctionnel, on vérifie le fonctionnement d&#39;une composante.
 
 Boîte noire, on ne regarde pas le code
 
-### Référence au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
+### Référence au [cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#414-filtrer-des-annotations-):
 
 Section4.1.4.1 : Éléments de l&#39;interface graphique des filtres
 
@@ -88,7 +88,7 @@ Fonctionnel, on vérifie le fonctionnement d&#39;une composante.
 
 Boîte noire, on ne regarde pas le code
 
-### Référence au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
+### Référence au [cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#414-filtrer-des-annotations-):
 
 Section4.1.4.1 :  Éléments de l&#39;interface graphique des filtres.
 
@@ -200,7 +200,7 @@ Fonctionnel, on vérifie le fonctionnement d&#39;une composante.
 
 Boîte noire, on ne regarde pas le code
 
-### Référence au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
+### Référence au [cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#414-filtrer-des-annotations-):
 
 Section 4.1.4.2 : Éléments logiques des filtres
 
@@ -237,7 +237,7 @@ Fonctionnel, on vérifie le fonctionnement d&#39;une composante.
 
 Boîte noire, on ne regarde pas le code
 
-### Référence au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
+### Référence au [cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#414-filtrer-des-annotations-):
 
 Section 4.1.4.1 Éléments de l&#39;interface graphique des filtres.
 
@@ -281,7 +281,7 @@ Fonctionnel, on vérifie le fonctionnement d&#39;une composante.
 
 Boîte noire, on ne regarde pas le code
 
-### Références au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
+### Références au [cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#414-filtrer-des-annotations-):
 
 Section 4.1.5 :  Fonctions de l'interface graphique pour l’édition des annotations
 
@@ -322,7 +322,7 @@ Fonctionnel, on vérifie le fonctionnement d&#39;une composante.
 
 Boîte noire, on ne regarde pas le code
 
-### Référence au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
+### Référence au [cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#414-filtrer-des-annotations-):
 
 Section 4.1.5 : Fonctions de l'interface graphique pour l’édition des annotations
 
@@ -414,7 +414,7 @@ Fonctionnel, on vérifie le fonctionnement d&#39;une composante.
 
 Boîte noire, on ne regarde pas le code
 
-### Référence au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
+### Référence au [cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#414-filtrer-des-annotations-):
 
 Section 4.1.5 : Fonctions de l'interface graphique pour l’édition des annotations
 
@@ -457,7 +457,7 @@ Fonctionnel, on vérifie le fonctionnement d&#39;une composante.
 
 Boîte noire, on ne regarde pas le code
 
-### Référence au [cahier des charges](https://github.com/UQO-2018-3-INF1583/annotator/wiki):
+### Référence au [cahier des charges](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges#414-filtrer-des-annotations-):
 
 Section 4.1.4.1 Éléments de l&#39;interface graphique des filtres.
 
