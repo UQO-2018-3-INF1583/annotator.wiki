@@ -31,6 +31,8 @@ Voici notre inventaire de tests. En parenthèse se retrouvent les références a
   <li><a href="#3">Gestionnaire de projet</a></li>  
 </ol>
 
+[TOC]
+
 ## 3. Gestionnaire de projet (Project)
 
 ### Test 3.1 - Entités
