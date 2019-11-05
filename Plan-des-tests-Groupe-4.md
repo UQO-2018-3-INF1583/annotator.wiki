@@ -252,3 +252,47 @@ _Scénario de test 7.1.b_
 | 3  |  | Créer un nouveau compte et le rendre membre.  |  | Nouveau compte membre ajouté. |
 | 4  |  | Assigner à ce compte le rôle annotateur par rapport au projet créé pendant l’étape 2.  |  |  |
 | 5  |  | Vérifier si on peut performer les tâches associées aux annotateurs à partir de ce nouveau compte  |  | Possibilité de créer une nouvelle annotation, modifier une annotation, visualiser toutes les annotations, etc. |
+
+**8. Restriction des accès**
+
+**Type de test** : Test unitaire
+
+**Objectif** : Vérifier le retour de la méthode de restriction d’accès
+
+**Référence au cahier de charges** : 2.1.3 (interface user manager)
+
+**Technique pour tester** : On va vérifier les sorties de la fonction canActivate qui permet la restriction des accès
+
+**Critère de succès** : Le rôle de l’utilisateur connecté se trouve dans le tableau des rôles qui ont accès à cette fonction.
+
+**Considérations particulières** : N/A
+
+_Scénario de test 8.a_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  | Non  | Connexion d’un utilisateur qui possède le rôle d’administrateur système grâce au service d’authentification  | Compte admin: testadmint1@hotmail.com | Utilisateur connecté |
+| 2  | Oui | On fournit à la méthode canActivate un objet json qui ne contient pas de tableau de rôle  | | La méthode doit renvoyer true |
+
+_Scénario de test 8.b_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  | Non  | Connexion d’un utilisateur qui possède le rôle d’administrateur système grâce au service d’authentification  | Compte admin: testadmint1@hotmail.com | Utilisateur connecté |
+| 2  | Oui | On fournit à la méthode canActivate un objet json qui contient un tableau de rôle  | Tableau de role [Rôle.Admin] | La méthode doit renvoyer true |
+
+_Scénario de test 8.c_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  | Non  | Connexion d’un utilisateur qui possède le rôle de membre grâce au service d’authentification  | | Utilisateur connecté |
+| 2  | Oui | On fournit à la méthode canActivate un objet json qui contient un tableau de rôle  | Tableau de role [Rôle.Admin] | La méthode doit renvoyer false |
+
+_Scénario de test 8.d_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  | Non  | Pas de connexion d’utilisateur | | Pas d'utilisateur connecté |
+| 2  | Oui | On fournit à la méthode canActivate un objet json qui contient un tableau de role | Tableau de role [Rôle.Admin] | La méthode doit renvoyer false |
+
+
