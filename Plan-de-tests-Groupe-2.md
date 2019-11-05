@@ -352,8 +352,8 @@ Vérifier que l&#39;utilisateur peut ajouter ou supprimer des annotations dans l
 #### Les données en entrée, les résultats attendus et les critères de validation:
 
 1. Données en entrée: N/A
-2. Les résultats attendus: Le segment de texte est annoté avec le type d&#39;annotation d&#39;entité.
-3. Critère de validation : L&#39;utilisateur peut facilement annoter le texte avec le type d&#39;annotation d&#39;entité.
+2. Les résultats attendus: Le segment de texte est annoté avec le type d&#39;annotation d&#39;entité desirée. 
+3. Critère de validation : L&#39;utilisateur peut facilement annoter le texte avec le type d&#39;annotation d&#39;entité desirée. 
 
 
 
