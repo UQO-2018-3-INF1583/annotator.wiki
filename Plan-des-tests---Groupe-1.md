@@ -423,7 +423,7 @@ Voici notre inventaire de tous les tests effectués dans ce plan de tests.
 
 |Étape|Point de contrôle?|Action|Valeurs à saisir|Valeurs attendues|
 |--- |--- |--- |--- |--- |
-|1|oui|Sur l'interface d'administration de projet, entrer une valeur dans la barre de recherche|N\A|Vérifier que la valeur de recherche est identique au paramètre de recherche de Firebase|
+|1|oui|Sur l'interface d'administration de projet, entrer une valeur dans la barre de recherche|Valeur de recherche|Vérifier que la valeur de recherche est identique au paramètre de recherche de Firebase|
 |2|oui|L'interface d'administration de projet affiche les projets ayant un titre ou une description incluant la valeur de recherche|N\A|Valider que seulement les projets recherchés sont affichés|
 
 #### Test 4.2.2 - Triage <a name="trier-affichage"></a>
