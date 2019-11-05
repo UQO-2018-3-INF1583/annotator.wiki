@@ -112,15 +112,15 @@ visionner un projet en tant que non-membre
 Critère de succès:
 le lecteur peut voir une version lisible annotée du corpus
 
-
 Considérations particulières:
--test fonctionnel vérifiant le fonctionnement du filtre associé au bouton de visionnement des corpus.
+test fonctionnel vérifiant le fonctionnement du filtre associé au bouton de visionnement des corpus.
 
 
 ### 3.1.7 Outils
 
 OUT1.SonarQube
 OUT2.Make
+OUT3.Jasmine
 
 # 4. Cas de tests
 ## 4.1 <Cas 1>
@@ -128,8 +128,7 @@ Implémenter les nouvelles fonctionnalités:
 ### 4.1.1 Objet du test
 Fait références à l’implémentation de nouvelles fonctionnalités dans l’interface d’annotation : Par ce test on veut contrôler toute les entités ,les attributs, les relations et événements ajoutés dans l’interface brat.
 ### 4.1.3 Scénario de test
-[Étapes précises à appliquer par le testeur, avec les données de tests. Numérotez chacune des étapes à effectuer par le testeur. 
-Les points de contrôle indiquent les endroits où vous devez comparer les résultats obtenus par vos tests et les valeurs attendues, représentant une exécution sans problèmes.]
+
 Étape
 Point de contrôle?
 [Oui / Non]
@@ -141,7 +140,7 @@ l’utilisateur ajoute une entité
 une nouvelle entité
 2
 non
-l’utilisateur ajoute une attribu
+l’utilisateur ajoute un attribu
 une nouvelle attribut
 3
 non
@@ -149,7 +148,6 @@ l’utilisateur ajoute une relation ou un événement.
 une nouvelle relation ou un nouvel événement.
 
 ### 4.1.3 Points de contrôle
-[Inscrivez les valeurs obtenues aux différents points de contrôles.]
 Point de contrôle
 Valeur observée
 Valeur attendue
