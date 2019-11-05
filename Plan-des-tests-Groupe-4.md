@@ -218,3 +218,37 @@ _Scénario de test 7.a_
 | 6  |  | Se déconnecter du système et se reconnecter en tant que le compte créé. |  | Connecté en tant que membre du nouveau compte |
 | 7  |  | Vérifier si le compte à le niveau de permissions d’un membre. |  | Avoir le niveau d’autorisation d’un membre (pouvoir demander de devenir annotateur) |
 | 8  |  | Vérifier si le compte ne peut pas accomplir les tâches privilégiées. |  | Impossibilité de créer un nouveau projet, d'annoter des documents existants |
+
+**7.1 Vérifier que la modification du groupe d’utilisateur**
+
+**Type de test** : Test d’interface, test à boîte noire parce qu’on ne regarde pas de code.
+
+**Objectif** : Vérifier que la modification du groupe d’utilisateur marche
+
+**Référence au cahier de charges** : 
+
+**Technique pour tester** : On utilise l’interface de gestion d’utilisateurs pour modifier le rôle d’un utilisateur puis on vérifie pour voir si la modification a fonctionné.
+
+**Critère de succès** : Changement de groupe réussi. Les nouveaux comptes peuvent annoter/gérer les projets.
+
+**Considérations particulières** :  Il faut être connecté à Internet. Ne pas utiliser des utilisateurs réels.
+
+_Scénario de test 7.1.a_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  |  | Se connecter en tant qu’administrateur.  |  |  |
+| 2  |  | Créer un nouveau projet.  |  | Le projet figure parmi la liste de projets. |
+| 3  |  | Créer un nouveau compte et le rendre membre.  |  | Nouveau compte membre ajouté. |
+| 4  |  | Assigner à ce compte le rôle administrateur de projet  |  |  |
+| 5  |  | Vérifier si on peut performer les tâches associées aux administrateurs de projet à partir de ce nouveau compte  |  | Possibilité de gérer les annotateurs du projet, les documents du projet, et la consolidation des annotations multiples, etc. |
+
+_Scénario de test 7.1.b_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  |  | Se connecter en tant qu’administrateur.  |  |  |
+| 2  |  | Créer un nouveau projet.  |  | Le projet figure parmi la liste de projets. |
+| 3  |  | Créer un nouveau compte et le rendre membre.  |  | Nouveau compte membre ajouté. |
+| 4  |  | Assigner à ce compte le rôle annotateur par rapport au projet créé pendant l’étape 2.  |  |  |
+| 5  |  | Vérifier si on peut performer les tâches associées aux annotateurs à partir de ce nouveau compte  |  | Possibilité de créer une nouvelle annotation, modifier une annotation, visualiser toutes les annotations, etc. |
