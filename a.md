@@ -12,7 +12,7 @@ Afin de faciliter la revue et le visionnement des annotations, des options de fi
 
 2. Quand un utilisateur supprime la dernière annotation d'un certain type, le tableau de filtres doit se mettre à jour et décocher le filtre de cette annotation dans le tableau de filtres de ce document.
 
-3. Lors d'un ajout ou d'une suppression d'une type d'annotation ( entite ou evenement ) par l'administarteur, l'interface graphique du tableau doit se mettre à jour et afficher le nouveau tableau de filtres.
+3. Lors d'un ajout ou d'une suppression d'une type d'annotation (entité ou évènement) par l'administrateur, l'interface graphique du tableau doit se mettre à jour et afficher le nouveau tableau de filtres.
 
 
 ![Implémentation des filtres dans l'interface](https://i.imgur.com/OOq8bqs.jpg)
