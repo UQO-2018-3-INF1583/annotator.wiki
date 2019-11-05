@@ -295,4 +295,44 @@ _Scénario de test 8.d_
 | 1  | Non  | Pas de connexion d’utilisateur | | Pas d'utilisateur connecté |
 | 2  | Oui | On fournit à la méthode canActivate un objet json qui contient un tableau de role | Tableau de role [Rôle.Admin] | La méthode doit renvoyer false |
 
+**8.1. Tests de la méthode isAdminProjet()**
 
+**Type de test** : Test fonctionnel
+
+**Objectif** : Vérifier si l’utilisateur connecté est un admin du projet fournit en paramètre
+
+**Référence au cahier de charges** : 
+
+**Technique pour tester** : On passe l’identifiant d’un projet à la méthode isAdminProject et on vérifie le retour de cette méthode
+
+**Critère de succès** : La méthode retourne true, si l’utilisateur est un annotateur du projet
+
+**Considérations particulières** : N/A
+
+_Scénario de test 8.1.a : Si l’utilisateur est un admin du projet_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  | Oui | Utilisation de la méthode de connexion du service d’authentification pour connecter un utilisateur | Compte utilisateur admin du projet id | L’utilisateur est connecté |
+| 2  | Oui | Appel de la méthode isAdminProject du service d’authentification.On lui fournit l’id du projet. | Id projet = | true |
+
+_Scénario de test 8.1.b : Si l’utilisateur n’est pas un admin du projet_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  | Oui | Utilisation de la méthode de connexion du service d’authentification pour connecter un utilisateur | Compte utilisateur qui n’est pas admin du projet id | L’utilisateur est connecté |
+| 2  | Oui | Appel de la méthode isAdminProject du service d’authentification.On lui fournit l’id du projet. | Id projet = | false |
+
+_Scénario de test 8.1.c : Si le projet n'existe pas_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  | Oui | Utilisation de la méthode de connexion du service d’authentification pour connecter un utilisateur | Compte utilisateur quelconque | L’utilisateur est connecté |
+| 2  | Oui | Appel de la méthode isAdminProject du service d’authentification.On lui fournit l’id du projet. | Id projet quelconque | false |
+
+_Scénario de test 8.1.d : Si l’utilisateur n’est pas connecté_
+
+| Étape | Point de contrôle ? <br> [Oui / Non] | Description | Valeur à saisir | Valeurs attendues |
+| ------------- | ------------- | ---------- | --------- | -------- |
+| 1  | Non | Pas de connexion via le service d’authentification |  |  |
+| 2  | Non | Appel de la méthode isAdminProject du service d’authentification.On lui fournit l’id du projet. | Id projet quelconque | false |
