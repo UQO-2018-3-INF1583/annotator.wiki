@@ -27,7 +27,7 @@ Afin de faciliter la revue et le visionnement des annotations, des options de fi
 
 Pour afficher une relation, il faut avoir coché le type des deux entités de la relation, ainsi que le type de la relation elle-même.
 
-### 4.1.5 Fonctions de l'interface graphique des annotations  <a name="4.1.5"></a>
+### 4.1.5 Fonctions de l'interface graphique pour l’édition des annotations  <a name="4.1.5"></a>
 
 Cette section spécifie le fonctionnement des outils d'annotation disponibles dans l'interface d'édition d'un document. Afin de faciliter l'ajout et la revue des annotations. 
 
