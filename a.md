@@ -27,7 +27,7 @@ Afin de faciliter la revue et le visionnement des annotations, des options de fi
 
 Pour afficher une relation, il faut avoir coché le type des deux entités de la relation, ainsi que le type de la relation elle-même.
 
-### 4.1.5 Fonctions des annotations dans l'interface graphique  <a name="4.1.5"></a>
+### 4.1.5 Fonctions de l'interface graphique des annotations  <a name="4.1.5"></a>
 
 1. La fenêtre de gestion d'annotations s'affiche lorsque l'utilisateur sélectionne un segment de texte. La fenêtre montre les données de collections du document et du projet. Les données de collections sont les types d'annotations que l'utilisateur peut utiliser pour annoter le document. Les types d'annotations se catégorisent en des entités ou des évènements. Les évènements sont les relations entre deux entités. Et plusieurs annotations dans le texte peuvent faire partie du même type d'annotation. Dans la fenêtre on peut voir la liste de types d'annotations d'entités et la liste de types d'annotations d'évènements.
 
