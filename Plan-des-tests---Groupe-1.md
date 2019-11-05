@@ -2,19 +2,19 @@
 
 ## 1. Introduction <a name="#Introduction"></a>
 
-### 1.1 Description du projet <a name="#Description du projet"></a>
+### 1.1 Description du projet <a name="Description du projet"></a>
 
 Le logiciel UQO-annotator est une application qui permet d’ajouter et de supprimer des annotations à un corpus composé de fichiers en format texte de façon similaire à l’outil brat. Plusieurs utilisateurs ayant divers privilèges sont responsables de créer et affecter ces annotations au corpus.  Tous ces éléments sont réunis dans ce qui est nommé un projet. L'équipe 1 de manipulation de projets a les responsabilités d'assurer le fonctionnement des interfaces de création, d'administration et de gestion de projets afin de maintenir la validité et l'intégrité de la structure de données des projets.
 
-### 1.2 Objectif du plan de tests <a name="#Objectif du plan de tests"></a>
+### 1.2 Objectif du plan de tests <a name="Objectif du plan de tests"></a>
 
 L'objectif de ce plan de tests est d'élaborer une multitude de tests qui examine les fonctionnalités implémentées antérieurement. Ces dernières se retrouvent sur les interfaces de gestion de projet et d'administration de projet. Les sections d'entité, d'attribut, de relations et d'évènement du gestionnaire de projet ont été mises à jour afin d'assurer que leur structure de données correspond aux données du système Brat. Par conséquent, les tests effectués permettent de valider le bon fonctionnement de cette interface. De plus, l'équipe a implémenté plusieurs modifications de l'interface d’administration des projets afin d'améliorer la convivialité de la plateforme et d'éliminer plusieurs lacunes. Les tests évaluent les quatre fonctionnalités implémentées précédemment de création de projet, de recherche de projet, de paramètres de projet et de statistiques de projet.
 
-### 1.3 Portée du plan de tests <a name="#Portée du plan de tests"></a>
+### 1.3 Portée du plan de tests <a name="Portée du plan de tests"></a>
 
 Ce plan de test évalue le fonctionnement de l'interface de gestion de projet et d'administration de projet. Dans un premier temps, il décrit les tests portant sur la création, la modification et la suppression pour chaque déclaration de type d'entité, d'attribut, de relation et d'évènement. Dans un deuxième temps, il explique les tests des fonctions implémentées sur l'interface d'administration de projet. On évalue la modification de l'intégration de la page de création d'un projet à cette dernière interface. Puis, on analyse les fonctions de recherche de projet afin d'assurer que l'affichage correspond bien aux paramètres de recherches. Ensuite, on étudie le fonctionnement des nouveaux paramètres de projets et de leur fonctionnement sur les interfaces. Enfin, il est question d'analyser les valeurs résultantes des méthodes statistiques de projets.
 
-## 2. Inventaire des tests <a name="#Inventaire des tests"></a>
+## 2. Inventaire des tests <a name="Inventaire des tests"></a>
 
 Voici notre inventaire de tests. En parenthèse se retrouvent les références au cahier de charges pour chaque test.
 
