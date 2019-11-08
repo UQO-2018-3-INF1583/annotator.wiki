@@ -16,8 +16,8 @@ La finalité de ce test est de vérifier et valider le bon fonctionnement de la 
 
 ## 1.4 Références
 
-Ref-1 : Cahier des charges (version 2.2), projet Application UQO-annotator, UQO, Département d'informatique et d'ingénierie, october 2018 - quelle section en particulier? 
-pt ajouter un lien direct au cahier de charges?
+Ref-1 : Cahier des charges (version 2.2), projet Application UQO-annotator, UQO, Département d'informatique et d'ingénierie, october 2018 
+
 #2. Inventaire des tests
 
 Les tests à effectuer: 
@@ -33,94 +33,64 @@ Les tests à effectuer:
 
 ## 3.1.1 Intégrité de données / test unitaires
 
-#### Objectif:
+#### Test 1
 
-TS.1 Vérification de sauvegarde des attributs associés à chaque annotation dans la base de données.
-Technique:
-créer une annotation
-vérifier si l'annotation dans la base de données est la même que l'annotation sauvegardée préalablement.
-
-Critère de succès:
-Les attributs associés aux annotations envoyés en écriture à la base de donnée correspondent à ceux qu’on a reçu lors de la requête.
-Considérations particulières:
-Protéger l’Intégrité des données.
+| Objectif                |            TS.1 Vérification de sauvegarde des attributs associés à chaque annotation dans la base de données.            |
+|------------------------------|:------------------------------------------------------------------------------------------------------------------------------------:|
+| Technique                    |  * créer une annotation 	 * vérifier si l'annotation dans la base de données est la même que l'annotation sauvegardée préalablement.  |
+| Critère de succès            | Les attributs associés aux annotations envoyés en écriture à la base de donnée correspondent à ceux qu’on a reçu lors de la requête. |
+| Considérations particulières |                                                   Protéger l’Intégrité des données.                                                  |
 
 ## 3.1.2 Tests Fonctionnels
 
-#### Objectif:
+#### Test 2
 
-TS.2 Vérifier que chaque annotateur du projet puisse voir seulement ses propres annotations.
-Technique:
-Se créer deux profils annotateur 
-Annoter le même document avec chacun des profils
-Vérifier la permission de visibilité de chaque profil.(exclusivité des annotations à chaque profil individuel)
+| Objectif                |                                                   TS.2 Vérifier que chaque annotateur du projet puisse voir seulement ses propres annotations. Technique                                                  |
+|------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Technique                    | * Se créer deux profils annotateur  	 * Annoter le même document avec chacun des profils 	 * Vérifier la permission de visibilité de chaque profil.(exclusivité des annotations à chaque profil individuel) |
+| Critère de succès            |                                                                           Chaque annotateur ne voit que ses propres annotations.                                                                          |
+| Considérations particulières |   Protéger l'accès des annotateurs afin qu’ils ne puissent pas visualiser l'annotation l’un de l’autre. Le but de cette contrainte est d’éviter d’influencer un annotateur avec une opinion extérieure.   |
 
-Critère de succès:
-Chaque annotateur ne voit que ses propres annotations.
-Considérations particulières:
-Protéger l'accès des annotateurs afin qu’ils ne puissent pas visualiser l'annotation l’un de l’autre. le but de cette contrainte est d’éviter d’influencer un annotateur avec une opinion extérieure.
+#### Test 3
 
+| Objectif                |                                                TS.3 Vérifier que l’administrateur du projet puisse voir tous les annotations du projet.                                                |
+|------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Technique                    | * Créer au moins deux profils d’annotateur. 	 * Annoter le même document avec chacun des profils. 	 * Vérifier si l’administrateur du projet est capable de voir toutes les annotations. |
+| Critère de succès            |                                                   L’administrateur du projet voit les annotations de tous les annotateurs du projet.                                                   |
+| Considérations particulières |           Donner aux administrateur les droits d'accès en lecture et écriture aux projets.Ceci inclut la possibilité de visionner toutes les annotations courantes au projet.          |
 
-#### Objectif:
-TS.3 Vérifier que l’administrateur du projet puisse voir tous les annotations du projet.
-Technique:
+#### Test 4
 
-Créer au moins deux profils d’annotateur.
-Annoter le même document avec chacun des profils
-Vérifier si l’administrateur du projet est capable de voir toutes les annotations .
+| Objectif                |                                     TS.4 Vérifier que l’administrateur du projet puisse traiter(valider et rejeter) les annotations du projet.                                    |
+|------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Technique                    | * Vérifier si l’administrateur voit tous les annotations des annotateurs. 	 * Vérifier si l’administrateur est capable d’interagir avec l’interface afin de valider ou rejeter une annotation. |
+| Critère de succès            |                                         L’administrateur est capable de valider ou rejeter une annotation puis la sauvegarder dans la base de données.                                        |
+| Considérations particulières |                                                        Donner aux administrateur les droits d'accès en lecture et écriture aux projets.                                                       |
 
-Critère de succès:
-L’administrateur du projet voit les annotations de tous les annotateurs du projet.
-Considérations particulières:
-Donner aux administrateur les droits d'accès en lecture et écriture aux projets.Ceci inclut la possibilité de visionner toutes les annotations courantes au projet.
+#### Test 5
 
+| Objectif                | TS.5 Vérifier que l’affichage des annotations validées soit visible uniquement lorsque l’administrateur du projet a validé le document. |
+|------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------:|
+| Technique                    |* Création d'un profil de lecteur. <br> <br>* Consulter le document.                                      |
+| Critère de succès            |                          Consulter le document final pour s'assurer que toutes les annotations sont affichées.                          |
+| Considérations particulières |               Donner aux membres les droits d'accès de lecture aux projets après avoir été validé par les administrateurs.              |
 
-#### Objectif:
-TS.4 Vérifier que l’administrateur du projet puisse traiter(valider et rejeter) les annotations du projet.
-Technique:
-Vérifier si l’administrateur voit tous les annotations des annotateurs.
-Vérifier si l’administrateur est capable d’interagir avec l’interface afin de valider ou rejeter une annotation.
+#### Test 6|
 
-Critère de succès:
-L’administrateur est capable de valider ou rejeter une annotation puis la sauvegarder dans la base de données
-
-Considérations particulières:
-Donner aux administrateur les droits d'accès en lecture et écriture aux projets.
-
-#### Objectif:
-TS.5 Vérifier que l’affichage des annotations validées soit visible uniquement lorsque l’administrateur du projet a validé le document.
-Technique:
-Création d'un profil de lecteur.
-Consulter le document.
-
-Critère de succès:
-Consulter le document final pour s'assurer que toutes les annotations sont affichées.
-Vérification de l’assignation de l’état validé du projet.
-
-
-Considérations particulières:
-Donner aux membres les droits d'accès de lecture aux projets après avoir été validé par les administrateurs.
-
-
-#### Objectif:
-TS.6 Vérifier l’accès des lecteurs qui ne sont pas membres du projet initial et final en relation avec la section utilisateurs du cahier de charges
-
-Technique:
-visionner un projet en tant que non-membre
-être incapable d’effectuer d’autres taches que la lecture du corpus.
-
-Critère de succès:
-le lecteur peut voir une version lisible annotée du corpus
-
-Considérations particulières:
-test fonctionnel vérifiant le fonctionnement du filtre associé au bouton de visionnement des corpus.
-
+| Objectif 	| TS.6 Vérifier l’accès des lecteurs qui ne sont pas membres du projet initial et final en relation avec la section utilisateurs du cahier de charges 	|
+|------------------------------	|:---------------------------------------------------------------------------------------------------------------------------------------------------:	|
+| Technique 	| * Visionner un projet en tant que non-membre.<br> <br>* Être incapable d’effectuer d’autres taches que la lecture du corpus. 	|
+| Critère de succès 	| Le lecteur peut voir une version lisible annotée du corpus. 	|
+| Considérations particulières 	| Test fonctionnel vérifiant le fonctionnement du filtre associé au bouton de visionnement des corpus. 	|
 
 ### 3.1.7 Outils
 
 OUT1.SonarQube
+
 OUT2.Make
+
 OUT3.Jasmine
+
 
 # 4. Cas de tests
 ## 4.1 <Cas 1>
@@ -129,75 +99,37 @@ Implémenter les nouvelles fonctionnalités:
 Fait références à l’implémentation de nouvelles fonctionnalités dans l’interface d’annotation : Par ce test on veut contrôler toute les entités ,les attributs, les relations et événements ajoutés dans l’interface brat.
 ### 4.1.3 Scénario de test
 
-Étape
-Point de contrôle?
-[Oui / Non]
-Description
-Valeur à saisir
-1
-non
-l’utilisateur ajoute une entité
-une nouvelle entité
-2
-non
-l’utilisateur ajoute un attribu
-une nouvelle attribut
-3
-non
-l’utilisateur ajoute une relation ou un événement.
-une nouvelle relation ou un nouvel événement.
+| Étape 	| Point de contrôle? 	| Description 	| Valeur à saisir 	|
+|-------	|:------------------:	|----------------------------------------------------	|----------------------------------------------	|
+| 1 	| non 	| L'utilisateur ajoute une entité 	| une nouvelle entité 	|
+| 2 	| non 	| L'utilisateur ajoute un attribut 	| un nouvel attribut 	|
+| 3 	| non 	| L'utilisateur ajoute une relation ou un évenement. 	| une nouvelle relation ou un nouvel évenement 	|
 
 ### 4.1.3 Points de contrôle
-Point de contrôle
-Valeur observée
-Valeur attendue
-non
-l'utilisateur sélectionne une nouvelle interface 
-l'entité est ajoutée dans l’interface
 
-
-non
-l’utilisateur ouvre une page d’annotation
-les relations et événements sont présent sur la nouvelle page
-oui
-l’utilisateur sélectionne une zone de texte
-l’interface brat s’ouvre et on retrouve toutes les données (entités et attributs) qui se sont ajoutées  sur celle qui existaient déjà.
+| Point de controle 	| Valeur Observée 	| Valeur attendue 	|
+|-------------------	|--------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------------------------	|
+| non 	| l'utilisateur sélectionne une nouvelle interface 	| l'entité est ajoutée dans l'interface 	|
+| non 	| l'utilisateur ouvre la page d'annotation 	| les relations et événements sont présents sur la nouvelle page 	|
+| oui 	| l'utilisateur sélectionne une zone de texte 	| l’interface brat s’ouvre et on retrouve toutes les données (entités et attributs) qui se sont ajoutées  sur celle qui existaient déjà. 	|
 
 ## 4.2 <Cas 2> Mise en place des filtres
 Fait référence à tous les filtres qui doivent être ajoutés dans le fichier annotateur.component.ts. : par ce test, on veut contrôler l’affichage de toutes les annotations qui n’ont pas été traitées ou validées par l’administrateur ainsi que,  l’affichage de toutes les  annotations des différents annotateurs dépendant du UserID.
 
 ### 4.2.1 Scénario de test
 
-Étape
-Point de contrôle?
-[Oui / Non]
-Description
-Valeur à saisir
-1
-oui
-l'administrateur  affiche une annotation non validee
-une nouvelle annotation non valide
-2
-oui
-l'administrateur affiche une annotation non traitée 
-une nouvelle annotation non traitée
-3
-non
-l'administrateur affiche des annotations qui  dépendent de UserID.
-une nouvelle annotation de l’utilisateur identifié   
+| Étape 	| Point de contrôle? 	| Description 	| Valeur à saisir 	|
+|-------	|:------------------:	|------------------------------------------------------------------	|----------------------------------------------------	|
+| 1 	| oui 	| l'administrateur  affiche une annotation non validee 	| une nouvelle annotation non valide 	|
+| 2 	| oui 	| l'administrateur affiche une annotation non traitée 	| une nouvelle annotation non traitée 	|
+| 3 	| non 	| L'administrateur affiche des annotations qui dépendent de UserID 	| une nouvelle annotation de l’utilisateur identifié 	| 
 
 ### 4.2.2 Points de contrôle
-Point de contrôle
-Valeur observée
-Valeur attendue
-oui
-l'administrateur sélectionne un fichier et l’ouvre
-l’annotation  non valide est affiché
 
 
-oui
-l'administrateur clique sur suppression de l’annotation non valide.
-la confirmation de la suppression de l’annotation non valide est affichée.
-non
-l’administrateur sélectionne l’annotation de l'user ID
-le fichier annotateur.component.ts s’ouvre et on retrouve toute les entités et attributs  ajoutés.
+| Point de contrôle 	| Valeur Observée 	| Valeur attendue 	|
+|-------------------	|---------------------------------------------------------------------	|----------------------------------------------------------------------------------------------------	|
+| oui 	| l'administrateur sélectionne un fichier et l’ouvre 	| l’annotation  non valide est affiché 	|
+| oui 	| l'administrateur clique sur suppression de l’annotation non valide. 	| la confirmation de la suppression de l’annotation non valide est affichée. 	|
+| oui 	| l’administrateur sélectionne l’annotation de l'user ID 	| le fichier annotateur.component.ts s’ouvre et on retrouve toute les entités et attributs  ajoutés. 	|
+
