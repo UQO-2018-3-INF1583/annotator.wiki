@@ -75,7 +75,7 @@ Les tests à effectuer:
 | Critère de succès            |                          Consulter le document final pour s'assurer que toutes les annotations sont affichées.                          |
 | Considérations particulières |               Donner aux membres les droits d'accès de lecture aux projets après avoir été validé par les administrateurs.              |
 
-#### Test 6|
+#### Test 6
 
 | Objectif 	| TS.6 Vérifier l’accès des lecteurs qui ne sont pas membres du projet initial et final en relation avec la section utilisateurs du cahier de charges 	|
 |------------------------------	|:---------------------------------------------------------------------------------------------------------------------------------------------------:	|
@@ -93,11 +93,11 @@ OUT3.Jasmine
 
 
 # 4. Cas de tests
-## 4.1 <Cas 1>
-Implémenter les nouvelles fonctionnalités:
+
+## 4.1 <Cas 1> Implémenter les nouvelles fonctionnalités:
 ### 4.1.1 Objet du test
 Fait références à l’implémentation de nouvelles fonctionnalités dans l’interface d’annotation : Par ce test on veut contrôler toute les entités ,les attributs, les relations et événements ajoutés dans l’interface brat.
-### 4.1.3 Scénario de test
+### 4.1.2 Scénario de test
 
 | Étape 	| Point de contrôle? 	| Description 	| Valeur à saisir 	|
 |-------	|:------------------:	|----------------------------------------------------	|----------------------------------------------	|
@@ -129,7 +129,36 @@ Fait référence à tous les filtres qui doivent être ajoutés dans le fichier 
 
 | Point de contrôle 	| Valeur Observée 	| Valeur attendue 	|
 |-------------------	|---------------------------------------------------------------------	|----------------------------------------------------------------------------------------------------	|
-| oui 	| l'administrateur sélectionne un fichier et l’ouvre 	| l’annotation  non valide est affiché 	|
+| oui 	| l'administrateur sélectionne un fichier et l’ouvre 	| l’annotation non valide est affiché 	|
 | oui 	| l'administrateur clique sur suppression de l’annotation non valide. 	| la confirmation de la suppression de l’annotation non valide est affichée. 	|
 | oui 	| l’administrateur sélectionne l’annotation de l'user ID 	| le fichier annotateur.component.ts s’ouvre et on retrouve toute les entités et attributs  ajoutés. 	|
+
+## 4.3 <Cas 3> valider la fonctionalité du visionement des annotations par l'admininstrateur de projet
+
+### 4.3.1 Objet du test
+* valider le visionnement de multiples annotations sur un seul document du corpus
+* rendre accessible/visible toutes les annotations à l'administrateur de projet
+* vérifier le processus de classification/triage des annotations
+* vérifier l'intégrétité de l'implémentation de la fonction pour créer le document "final/lisible"
+
+### 4.3.2 Scénario de test
+
+| Étape 	| Point de contrôle? 	| Description 	| Valeur à saisir 	|
+|-------	|:------------------:	|------------------------------------------------------------------	|----------------------------------------------------	|
+| 1 	| non 	| création et association de 2 annotateurs différents a un projet 	| N/A	|
+| 2 	| non 	| ajout d'annotations par les 2 annotateurs indépendament 	| N/A	|
+| 3 	| oui 	| valider l'ajout des annotations/documents annotés dans la BD 	| N/A 	| 
+| 4		| non 	| se connecter en tant qu'administrateur du projet | N/A |
+| 5		| oui	| ouvrir un document ayant plusieurs annotations | N/A	|
+
+### 4.3.3 Points de contrôle
+
+| Point de controle 	| Valeur Attendue 	|
+|-------------------	|---------------------------------------------------------------------	|
+|  | association de deux uid a un projet. Création de deux AnnotatedDocuments dans la base de données	|
+| 	| ajout des annotations au nouveau document par chaque (2) annotateurs 	|
+| 	| documents contiennent les annotations ajoutées	|
+|  | N/A |
+|  | acceder au document ayant plusieurs annotations et confirmer la présence de multiples annotations	|
+
 
