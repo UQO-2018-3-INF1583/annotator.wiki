@@ -11,7 +11,7 @@ Nom: UQO-annotator
 
 Date: 2019-11-30
 
-Numéro de version: 0.0.0
+Numéro de version: 0.4.0
 La finalité de ce test est de vérifier et valider le bon fonctionnement de la communication entre notre application et la base de données ainsi que le filtrage des informations en fonction de l’utilisateur qui fait les requêtes. Le but est de confirmer que les données(annotations) envoyées par chaque membre auront une visibilité restreinte grâce aux filtres implémentés lors de la phase de conception.
 
 ## 1.4 Références
