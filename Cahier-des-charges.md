@@ -264,7 +264,7 @@ Il doit pouvoir...
 
 #### **3.2.3** Gestion d'un projet (./project; id=<ID_DU_PROJET>)<a name="3.2.3"></a>
 
-![Gestion d'un projet](https://i.imgur.com/EFjuMhG.png "Gestion d'un projet")
+![Gestion d'un projet](https://i.imgur.com/SfoQDSi.png "Gestion d'un projet")
 
 <u>Interactions</u> : Cette interface a pour but de modifier et de visualiser les paramètres d’un projet spécifique. Si l’utilisateur est administrateur du projet en question, il lui sera possible d’y ajouter des éléments pour chaque paramètre via le bouton “+” qui apparaît lorsqu'un utilisateur est administrateur du projet. Dans ce cas-ci, l’administrateur pourrait ajouter un événement au projet intitulé Event2.
 
