@@ -246,7 +246,7 @@ Il doit pouvoir...
 
 ### **3.2** Manipulation des projets <a name="3.2"></a>
 
-#### **3.2.1** Administration des projets (./projectManager) <a name="3.1.1"></a>
+#### **3.2.1** Administration des projets <a name="3.1.1"></a>
 
 <a href="https://imgur.com/TA4WaJZ"><img src="https://i.imgur.com/TA4WaJZ.png" title="source: imgur.com" /></a>
 
@@ -254,7 +254,7 @@ Il doit pouvoir...
 
 <u>Relation avec les autres interfaces</u> : L’interface est associée à l’interface <u>3.2.3  Gestion d’un projet</u> par l’entremise du bouton **View**. 
 
-#### **3.2.2** Création d'un projet (./createProject)
+#### **3.2.2** Création d'un projet
 
 <a href="//imgur.com/a/EFjuMhG"><img src="https://i.imgur.com/kPCJcOj.png" title="source: imgur.com" /></a>
 
@@ -262,7 +262,7 @@ Il doit pouvoir...
 
 <u>Relation avec les autres interfaces</u> : Bien sûr, l’interface est associée avec l’interface 3.2.1 Administration des Projets ainsi qu’à l’interface 3.2.3 Gestion d’un projet.
 
-#### **3.2.3** Gestion d'un projet (./project; id=<ID_DU_PROJET>)<a name="3.2.3"></a>
+#### **3.2.3** Gestion d'un projet <a name="3.2.3"></a>
 
 ![Gestion d'un projet](https://i.imgur.com/SfoQDSi.png "Gestion d'un projet")
 
@@ -626,7 +626,7 @@ Les champs de données (nom et type de données) demandées à l’utilisateur (
 
 Cette section décrit le fonctionnement de l’interface de gestion de projet. Cette interface affiche les différents concepts associés à chaque projet. Chacun possède un nom et un descriptif décrivant le sujet du projet, un corpus contenant plusieurs documents annotés, des annotateurs et des administrateurs notant la liste des membres travaillant sur le projet, et, enfin, les entités, les attributs, les relations et les événements décrivant les règles d’annotations.
 
-Cette page se situe à l’adresse URL suivante : **./project;id="ID"**. Chaque projet possède un identificateur unique attribué lors de sa création. Il suffit d’effectuer une requête HTML Get avec le paramètre id valide pour retrouver la page du projet correspondant. L’interface d’administration des projets simplifie cette tâche.
+Chaque projet possède un identificateur unique attribué lors de sa création. Il suffit d’effectuer une requête HTML Get avec le paramètre id valide pour retrouver la page du projet correspondant. L’interface d’administration des projets simplifie cette tâche.
 
 Selon les paramètres de configuration, seuls les utilisateurs authentifiés peuvent accéder à cette page. Les annotateurs utilisent les entités, les attributs, les relations et les événements déclarés pour apporter des annotations au corpus. Les administrateurs des projets peuvent ajouter, modifier et supprimer ces derniers éléments.
 
