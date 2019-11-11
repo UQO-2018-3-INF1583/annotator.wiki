@@ -256,7 +256,7 @@ Il doit pouvoir...
 
 #### **3.2.2** Création d'un projet (./createProject)
 
-<a href="https://imgur.com/kPCJcOj"><img src="https://i.imgur.com/kPCJcOj.png" title="source: imgur.com" /></a>
+<a href="//imgur.com/a/EFjuMhG"><img src="https://i.imgur.com/kPCJcOj.png" title="source: imgur.com" /></a>
 
 <u>Interactions</u> : Cette interface permet la création d’un projet (titre  et  description). Dès sa création, le nouveau projet aura comme administrateur l’utilisateur qui l’a créé. Le nouveau projet viendra s’ajouter à l’interface 3.2.1 Administration des Projets et pourra dorénavant être consulté et modifié via l’interface 3.2.3 Gestion d’un projet. 
 
