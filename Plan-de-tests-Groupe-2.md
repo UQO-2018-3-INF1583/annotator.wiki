@@ -252,7 +252,7 @@ S&#39;assurer que seulement les filtres actifs vont être affichées dans le tex
   1. L&#39;utilisateur ouvre la page du document à annoter.
   2. Les filtres et les annotations dans le texte se chargent.
   3. Repérer une annotation d&#39;un filtre X dans le texte.
-  4. Faire un clic-droit sur la case du filtre X dans le tableau des filtres pour le désactiver.
+  4. Faire un clic-gauche sur la case du filtre X dans le tableau des filtres pour le désactiver.
   5. Vérifier que le texte ne possède pas d&#39;annotations de ce filtre ou de cette couleur.
 
 #### Contraintes liées à ce scénario :
