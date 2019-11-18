@@ -248,7 +248,7 @@ Il doit pouvoir...
 
 #### **3.2.1** Administration des projets <a name="3.1.1"></a>
 
-<a href="https://imgur.com/TA4WaJZ"><img src="https://i.imgur.com/TA4WaJZ.png" title="source: imgur.com" /></a>
+![Administration des projets](https://i.imgur.com/itCmpHg.png "Administration des projets")
 
 <u>Interaction</u> : Cette interface permet d’afficher la liste de projets. Pour chacun des projets, on peut y apercevoir son titre ainsi que sa description. Il sera possible de consulter ou modifier un projet particulier via l’interface 3.2.3 Gestion d’un projet en appuyant sur le bouton **View** ou de le supprimer en appuyant sur le bouton **Delete** (dans le cas où l’utilisateur est l’administrateur du projet). L’option de supprimer un projet est cependant limitée à l’utilisateur ayant créé le projet en question.
 
