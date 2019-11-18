@@ -663,7 +663,7 @@ En haut de l’interface se trouvent les trois champs: nom du projet, état du p
 
 Cette section permet à l'administrateur de projet d'ajouter de nouveaux fichiers et aux annotateurs de modifier ces derniers.
 
-5.2.1. En haut de la liste de fichiers, un bouton permet d'en ajouter des nouveaux. Une boîte de dialogue s'ouvre alors avec un champ pour inscrire le nom du fichier, ainsi qu'un endroit où l'utilisateur peut déposer le fichier à télécharger. Les boutons **Ajouter** et **Annuler** peuvent ensuite être sélectionnés. Le bouton **Ajouter** peut être appuyé seulement quand tous les champs sont remplis.
+5.2.1. En haut de la liste de fichiers, un bouton permet d'en ajouter des nouveaux. Une boîte de dialogue s'ouvre et un endroit où l'utilisateur peut déposer les fichiers à télécharger s'afficher ainsi qu'un champ pour inscrire les noms des fichiers. Dans le champs, les noms doivent être séparés par une virgule. Les boutons **Ajouter** et **Annuler** peuvent ensuite être sélectionnés. Le bouton **Ajouter** peut être appuyé seulement quand tous les champs sont remplis et que le nombre de fichiers correspond au nombre de valeurs inscrites dans le champ.
 
 5.2.2. La liste de fichiers affiche un bouton **Supprimer** pour les administrateurs, qui supprime ensuite le fichier de la liste.
 
