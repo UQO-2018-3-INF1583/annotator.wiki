@@ -640,7 +640,7 @@ En haut de l’interface se trouvent les trois champs: nom du projet, état du p
 
 5.1.1. - Nom d'un projet
 
-5.1.1.1. - Le nom d'un projet ne peut être modifier que par un administrateur de projet
+5.1.1.1. - Le nom d'un projet ne peut être modifié que par un administrateur de projet
 
 5.1.1.2. - Le nom d'un projet ne peut pas être vide ou des charactères vide (espace)
 
@@ -648,7 +648,7 @@ En haut de l’interface se trouvent les trois champs: nom du projet, état du p
 
 5.1.2. - État du projet
 
-5.1.2.1. - L'état d'un projet ne peut être modifier que par un administrateur de projet
+5.1.2.1. - L'état d'un projet ne peut être modifié que par un administrateur de projet
 
 5.1.2.2. - Un nouveau projet doit avoir l'état 'Nouveau'
 
@@ -661,75 +661,75 @@ En haut de l’interface se trouvent les trois champs: nom du projet, état du p
 
 ### 5.2 Corpus <a name="5.2"></a>
 
-Cette section permettra à l'administrateur de projet d'ajouter de nouveaux fichiers et aux annotateurs de modifier ces derniers.
+Cette section permet à l'administrateur de projet d'ajouter de nouveaux fichiers et aux annotateurs de modifier ces derniers.
 
-5.2.1. En haut de la liste de fichiers, un bouton permettra d'en ajouter des nouveaux. Une boîte de dialogue s'ouvrira avec un champ pour inscrire le nom du fichier, ainsi qu'un endroit où l'utilisateur pourra déposer le fichier à télécharger. Les boutons **Ajouter** et **Annuler** pourront être sélectionnés. Le bouton **Ajouter** peut être appuyé seulement quand tous les champs sont remplis.
+5.2.1. En haut de la liste de fichiers, un bouton permet d'en ajouter des nouveaux. Une boîte de dialogue s'ouvre alors avec un champ pour inscrire le nom du fichier, ainsi qu'un endroit où l'utilisateur peut déposer le fichier à télécharger. Les boutons **Ajouter** et **Annuler** peuvent ensuite être sélectionnés. Le bouton **Ajouter** peut être appuyé seulement quand tous les champs sont remplis.
 
-5.2.2. La liste de fichiers affichera un bouton **Supprimer** pour les administrateurs, qui supprimera le fichier de la liste.
+5.2.2. La liste de fichiers affiche un bouton **Supprimer** pour les administrateurs, qui supprime ensuite le fichier de la liste.
 
-5.2.3. Si un annotateur clique sur le bouton **View** d'un fichier, il sera redirigé vers la page d'annotation de ce dernier.
+5.2.3. Si un annotateur clique sur le bouton **View** d'un fichier, il est redirigé vers la page d'annotation de ce dernier.
 
-5.2.4 La liste des fichiers devra être ordonnée en ordre alphabétique.
+5.2.4 La liste des fichiers doit être ordonnée en ordre alphabétique.
 
 ### 5.3 Entités <a name="5.3"></a>
 
-Cette section permettra aux administrateurs de déterminer les entités disponibles pour un projet.
+Cette section permet aux administrateurs de déterminer les entités disponibles pour un projet.
 
-5.3.1. La liste affichera les entités du projet, en affichant la couleur choisie pour la catégorie en arrière-plan de la ligne.
+5.3.1. La liste affiche les entités du projet, en affichant la couleur choisie pour la catégorie en arrière-plan de la ligne.
 
-5.3.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle entité. Lorsque ce bouton est cliqué, une boîte de dialogue apparaîtra permettant de choisir le nom, le type, l’étiquette et la couleur de l’entité.
+5.3.2. Un bouton en haut de la liste permet d'ajouter une nouvelle entité. Lorsque ce bouton est cliqué, une boîte de dialogue apparaît permettant de choisir le nom, le type, l’étiquette et la couleur de l’entité.
 
-5.3.3. Un bouton sur chaque ligne permettra la suppression de l’entité.
+5.3.3. Un bouton sur chaque ligne permet la suppression de l’entité.
 
-5.3.4. Un bouton sur chaque ligne permettra la modification de l’entité (nom, type, étiquette ou couleur).
+5.3.4. Un bouton sur chaque ligne permet la modification de l’entité (nom, type, étiquette ou couleur).
 
-5.3.5. Les entités dans la liste seront disponibles dans l'interface de _Brat_ comme entity.
+5.3.5. Les entités dans la liste sont disponibles dans l'interface de _Brat_ comme entity.
 
-5.3.6. La liste sera affichée en ordre alphabétique.
+5.3.6. La liste est affichée en ordre alphabétique.
 
 ### 5.4 Attributs <a name="5.4"></a>
 
-Cette section permettra aux administrateurs de déterminer les attributs disponibles pour un projet.
+Cette section permet aux administrateurs de déterminer les attributs disponibles pour un projet.
 
-5.4.1. La liste affichera les attributs du projet et sera ordonnée en ordre alphabétique.
+5.4.1. La liste affiche les attributs du projet et est ordonnée en ordre alphabétique.
 
-5.4.2. Un bouton en haut de la liste permettra d'ajouter un nouvel attribut. Lorsque le bouton est cliqué, une boîte de dialogue apparaîtra permettant le choix du nom et du symbole représentant l'attribut, ainsi qu'un menu déroulant permettant le choix de la catégorie à laquelle il sera appliqué.
+5.4.2. Un bouton en haut de la liste permet d'ajouter un nouvel attribut. Lorsque le bouton est cliqué, une boîte de dialogue apparaît permettant le choix du nom et du symbole représentant l'attribut, ainsi qu'un menu déroulant permettant le choix de la catégorie à laquelle il est appliqué.
 
-5.4.3. Un bouton sur chaque ligne permettra la suppression de l'attribut.
+5.4.3. Un bouton sur chaque ligne permet la suppression de l'attribut.
 
-5.4.4. Un bouton sur chaque ligne permettra la modification de l'attribut (nom, symbole ou catégorie).
+5.4.4. Un bouton sur chaque ligne permet la modification de l'attribut (nom, symbole ou catégorie).
 
-5.4.5. La liste des attributs sera disponible dans l'interface de Brat comme attributs sur l'entity correspondant à la catégorie associée.
+5.4.5. La liste des attributs est disponible dans l'interface de Brat comme attributs sur l'entity correspondant à la catégorie associée.
 
 ### 5.5 Relations <a name="5.5"></a>
 
-Cette section permettra aux administrateurs de déterminer les relations disponibles pour un projet.
+Cette section permet aux administrateurs de déterminer les relations disponibles pour un projet.
 
-5.5.1. La liste affichera les relations du projet et sera ordonnée en ordre alphabétique.
+5.5.1. La liste affiche les relations du projet et est ordonnée en ordre alphabétique.
 
-5.5.2. Un bouton en haut de la liste permettra d'ajouter une nouvelle relation. Lorsque le bouton est cliqué, une boîte de dialogue apparaîtra permettant de choisir le nom et la couleur de la relation, ainsi que deux menus déroulants permettant le choix des catégories auxquelles elle sera appliquée.
+5.5.2. Un bouton en haut de la liste permet d'ajouter une nouvelle relation. Lorsque le bouton est cliqué, une boîte de dialogue apparaît permettant de choisir le nom et la couleur de la relation, ainsi que deux menus déroulants permettant le choix des catégories auxquelles elle est appliquée.
 
-5.5.3. Un bouton sur chaque ligne permettra la suppression de la relation.
+5.5.3. Un bouton sur chaque ligne permet la suppression de la relation.
 
-5.5.4. Un bouton sur chaque ligne permettra la modification de la relation (nom, couleur ou attributs).
+5.5.4. Un bouton sur chaque ligne permet la modification de la relation (nom, couleur ou attributs).
 
-5.5.5. Les relations dans la liste seront disponibles dans l'interface de Brat comme relations sur les entity correspondant aux catégories associées.
+5.5.5. Les relations dans la liste sont disponibles dans l'interface de Brat comme relations sur les entity correspondant aux catégories associées.
 
 5.5.6 Une relation est unique de nom pour un projet.
 
 ### 5.6 Événements <a name="5.6"></a>
 
-Cette section permettra aux administrateurs de déterminer les événements disponibles pour un projet.
+Cette section permet aux administrateurs de déterminer les événements disponibles pour un projet.
 
-5.6.1. La liste affichera les événements du projet, en affichant la couleur choisie pour l'événement en arrière-plan de la ligne.
+5.6.1. La liste affiche les événements du projet, en affichant la couleur choisie pour l'événement en arrière-plan de la ligne.
 
-5.6.2. Un bouton en haut de la liste permettra d'ajouter un nouvel événement. Lorsque le bouton est cliqué, un dialogue apparaîtra permettant le choix du nom et de la couleur de l’événement, ainsi que deux menus déroulants permettant le choix des catégories associées.
+5.6.2. Un bouton en haut de la liste permet d'ajouter un nouvel événement. Lorsque le bouton est cliqué, un dialogue apparaît permettant le choix du nom et de la couleur de l’événement, ainsi que deux menus déroulants permettant le choix des catégories associées.
 
-5.6.3. Un bouton sur chaque ligne permettra la suppression de l'événement.
+5.6.3. Un bouton sur chaque ligne permet la suppression de l'événement.
 
-5.6.4. Un bouton sur chaque ligne permettra la modification de l'événement (nom, couleur ou catégories).
+5.6.4. Un bouton sur chaque ligne permet la modification de l'événement (nom, couleur ou catégories).
 
-5.6.5. Les événements dans la liste seront disponibles dans l'interface de Brat comme events.
+5.6.5. Les événements dans la liste sont disponibles dans l'interface de Brat comme events.
 
 5.6.6.1 Un événement est unique de nom pour un projet.
 
@@ -742,17 +742,17 @@ Cette section permettra aux administrateurs de déterminer les événements disp
 5.6.9 Le nom d’un événement doit pouvoir être lisible en tout temps.
 
 5.6.10 La liste des évènements doit être en ordre alphabétique.
-Cette section permettra aux administrateurs de déterminer les événements disponibles pour un projet.
+Cette section permet aux administrateurs de déterminer les événements disponibles pour un projet.
 
-### 5.7 Annotateurs et Administrateurs <a name="5.7"></a>
+### 5.7 Annotateurs et Administrateurs <a name="5.7"></a>doidoivent êtredoivent êtrevent êtredoivent êtredoivent être
 
 Cette section permet aux administrateurs de système de déterminer quels utilisateurs remplissent les rôles d'annotateurs et d'administrateurs pour ce projet.
 
-5.7.1 Les listes afficheront les noms d'utilisateurs des annotateurs et Administrateurs respectivement
+5.7.1 Les listes affichent les noms d'utilisateurs des annotateurs et Administrateurs respectivement
 
-5.7.2 en haut des deux listes, un bouton permettra l'ajout d'un utilisateur à la liste. Cliquer sur le bouton fera apparaître un dialogue contenant une liste de tous les utilisateurs du système, permettant de choisir l'utilisateur à ajouter en cliquant sur son nom.
+5.7.2 en haut des deux listes, un bouton permet l'ajout d'un utilisateur à la liste. Cliquer sur le bouton fait apparaître un dialogue contenant une liste de tous les utilisateurs du système, permettant de choisir l'utilisateur à ajouter en cliquant sur son nom.
 
-5.7.3 Un bouton sur chaque ligne permettra de supprimer un utilisateur de la liste.
+5.7.3 Un bouton sur chaque ligne permet de supprimer un utilisateur de la liste.
 
 5.7.4 Un utilisateur supprimé ne devrait pas pouvoir ouvrir une session de nouveau.
 
