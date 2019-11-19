@@ -852,7 +852,7 @@ Cette section permettra de définir les tâches de validations qui incombent à 
 
 	8.3.3 On ne devrait trouver dans cette version finale aucune documentation , aucun commentaire, ni aucune information qui indique les annotations effectuées par les différents annotateurs du projet.
  
-                                               
+
 
   ## 9. Permission <a name="permission"></a>
 
