@@ -51,6 +51,12 @@ On peut voir que tout semble fonctionner comme il se devrait, selon le plan de t
 <a href="https://ibb.co/9YqRxQ2"><img src="https://i.ibb.co/bdrp4cL/dexieme-photo-dev-sys.png" alt="dexieme-photo-dev-sys" border="0"></a>)
 
 3) L'utilisateur sélectionne le texte à annoter (standard dummy) et la boite de dialogue pour créer une nouvelle annotation s'ouvre.
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XsrSm0k/APRES-3.png" alt="APRES-3" border="0"></a>
 
 
 4) On choisi le type d'annotation qu'on désire attribuer à notre texte et on valide.
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/xSV6dZj/APRES-4.png" alt="APRES-4" border="0"></a>
+
+5) On va voir une nouvelle annotation apparaitre.
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/HCjqygP/APRES-5.png" alt="APRES-5" border="0"></a>
+
