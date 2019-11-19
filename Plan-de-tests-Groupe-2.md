@@ -488,7 +488,7 @@ S&#39;assurer qu&#39;en cliquant sur un bouton d&#39;un filtre ou mot-clé spéc
 2. Les résultats attendus: Lorsque l&#39;utilisateur décoche une case d&#39;un filtre dans le tableau des filtres, les annotations de ce type vont se masquer dans le texte. Et lorsqu&#39;il coche une case, les annotations vont se rendre visibles.
 3. Critère de validation : L&#39;utilisateur peut facilement masquer ou rendre visible les annotations.
 
-## Test s&#39;assurant que la fonction showFilter() identifie le bon nombre ds&#39;éléments
+## Test s&#39;assurant que la fonction showFilter() identifie le bon nombre d&#39;éléments
 
 ### Le type de test :
 
@@ -516,3 +516,96 @@ Vérifier que la fonction showFilter() remplit l&#39;attribut filterElements ave
 1. Données en entrée: les éléments filtrable récupérés par le service.
 2. Les résultats attendus: le tableau d&#39;élément est rempli d&#39;autant d&#39;éléments que la donnée en entrée
 3. Critère de validation : le tableau d&#39;élément est rempli d&#39;autant d&#39;éléments que la donnée en entrée
+
+
+## Test s&#39;assurant que la fonction highlightFilter() change les éléments de filtre de la bonne couleur
+
+### Le type de test :
+
+Unitaire, on vérifie le fonctionnement ds&#39;une fonction du composant filter.
+
+Boîte blanche, on regarde le code
+
+### Les objectifs principaux du test:
+
+Vérifier que la fonction highlightFilter() modifie les éléments de la liste de filtrage pour que leur couleur de fond correspondent à la couleur de fond des annotations
+
+### Description de scénario 1 (défaut) :
+
+1. L&#39;utilisateur ouvre la page du document à annoter.
+2. Les filtres et les annotations se chargent, la fonction highlightFilter est appelée.
+3. La fonction modifie l'attribut background color des éléments
+
+#### Contraintes liées à ce scénario :
+
+1. Existence d&#39;au moins un type d&#39;annotation dans le document
+2. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
+
+#### Les données en entrée, les résultats attendus et les critères de validation :
+
+1. Données en entrée: les highlights récupérés par le service
+2. Les résultats attendus: chaque élément est modifié par une couleur identique à celle du highlight
+3. Critère de validation : chaque élément est modifié par une couleur identique à celle du highlight
+
+
+## Test s&#39;assurant que la fonction showElements() change bien l&#39;attribut &#39;Display&#39; de ceux-ci
+
+### Le type de test :
+
+Unitaire, on vérifie le fonctionnement ds&#39;une fonction du composant filter.
+
+Boîte blanche, on regarde le code
+
+### Les objectifs principaux du test:
+
+Vérifier que la fonction showElements() change l'attribut display des éléments et des highlights à Block pour chaque annotation qui doit être affichée
+
+### Description de scénario 1 (défaut) :
+
+1. L&#39;utilisateur ouvre la page du document à annoter.
+2. L&#39;utilisateur décoche puis recoche la case d'un filtre
+2. La fonction showElements() est appelée
+3. La fonction modifie l'attribut display des éléments et des highlights pour les afficher
+
+#### Contraintes liées à ce scénario :
+
+1. Existence d&#39;au moins un type d&#39;annotation dans le document
+2. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
+
+#### Les données en entrée, les résultats attendus et les critères de validation :
+
+1. Données en entrée: name = le nom du groupe d'élément à filtrer (le nom de l'annotation)
+2. Les résultats attendus: chaque élément est modifié pour pouvoir être affiché
+3. Critère de validation : chaque élément est modifié pour pouvoir être affiché
+
+
+
+## Test s&#39;assurant que la fonction hideElements() change bien l&#39;attribut &#39;Display&#39; de ceux-ci
+
+### Le type de test :
+
+Unitaire, on vérifie le fonctionnement ds&#39;une fonction du composant filter.
+
+Boîte blanche, on regarde le code
+
+### Les objectifs principaux du test:
+
+Vérifier que la fonction hideElements() change l'attribut display des éléments et des highlights à None pour chaque annotation qui doit être masquée
+
+### Description de scénario 1 (défaut) :
+
+1. L&#39;utilisateur ouvre la page du document à annoter.
+2. L&#39;utilisateur décoche la case d'un filtre
+2. La fonction hideElements() est appelée
+3. La fonction modifie l'attribut display des éléments et des highlights pour les masquer
+
+#### Contraintes liées à ce scénario :
+
+1. Existence d&#39;au moins un type d&#39;annotation dans le document
+2. Existence d&#39;un document et d&#39;un projet auquel l&#39;utilisateur a accès.
+
+#### Les données en entrée, les résultats attendus et les critères de validation :
+
+1. Données en entrée: name = le nom du groupe d'élément à filtrer (le nom de l'annotation)
+2. Les résultats attendus: chaque élément est modifié pour pouvoir être masqué
+3. Critère de validation : chaque élément est modifié pour pouvoir être masqué
