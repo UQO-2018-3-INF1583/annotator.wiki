@@ -761,14 +761,15 @@ Cette section permet aux administrateurs de système de déterminer quels utilis
 
 ### 6.0 Historique <a name="historique"></a>
 #### 6.1 Annotations <a name="annotarions"></a>
-L'application doit être en mesure de maintenir un historique de toutes modifications apportées à un fichier d'annotation.
+#### 6.1.1  L’application doit être en mesure de maintenir un historique de toutes modifications
+            apportées à un fichier d’annotation.
+           
+#### 6.1.2     L’historique implémenté dans l’application doit comprendre les informations suivantes:
 
-6.1.1 Une entrée à l'historique devra comprendre les informations suivantes
-
-- Date et heure de la modification
-- Identifiant unique de l'annotation
-- Nom de l'utilisateur
-- Action apportée (exemple: ajout, supprime, modifie)
+*Date et heure de la modification
+*Identifiant unique de l'annotateur
+*Nom de l'utilisateur
+*Action apportée (exemple: ajout, initialisation , modification et sauvegarde)   
 
 Exemple
 
@@ -776,36 +777,17 @@ Exemple
 | ------------------- | ------------ | -------- | -------- |
 | 2018-10-08 19:24:24 | bc32hk       | slaroche | modified |
 
-6.1.2 À chaque fois qu'une annotation est ajoutée, supprimée ou modifiée, une nouvelle entrée doit être créée dans l'historique.
+#### 6.1.3  Chaque fois qu’un annotateur place des entités, des relations, des événements et des attributs dans un nouveau document, une nouvelle référence est créée dans l’historique.
 
-6.1.3 L'historique devra être sauvegardé dans la base de données.
+* L’historique doit être sauvegardé  dans la base de données.
+* L’historique ne peut pas être modifié par un utilisateur.
 
-6.1.4 L'historique ne peut pas être modifié par aucun utilisateur.
+
 
 #### 6.2 Audit <a name="audit"></a>
-6.2.1 Grâce à une option, l'interface peut afficher à côté de chaque annotation dans le texte le nom de l'utilisateur l'ayant créé.
+#### 6.2.1   Grâce à une option, l’interface de travail de l’administrateur du projet  peut afficher à côté de chaque annotation dans le texte le nom de l’utilisateur l’ayant  créé. 
 
-![options : nom d'utilisateur](https://i.imgur.com/8NII2qh.jpg)
-
-Mock-up : affichage du nom de l'utilisateur ayant créé l'annotation.
-
-6.2.2 L'application permet de consulter l'historique complet des annotations pour un texte dans un format détaillé. Peut être affiché dans la même page que le texte.
-
-6.2.2.1 Il s’agit ici d’afficher l’ensemble des entrées (ajout, suppression ou modification) appliquées à toutes les annotations pour un texte donné.
-
-6.2.2.2 Un historique complet devra comprendre les informations suivantes.
-- Date et heure de la modification.
-- Identifiant unique de l'annotation.
-- Nom de l'utilisateur.
-- Action apportée (exemple: ajout, supprime, modifie).
-- Nom de l'utilisateur l'ayant créé l’annotation.
-- Le chemin du fichier log à la base de données.
-
-Exemple
-
-| Date et heure       | AnnotationID | User     | Action   | Owner    |       File          |
-| ------------------- | ------------ | -------- | -------- | -------- | --------------------|
-| 2018-10-08 19:24:24 | bc32hk       | slaroche | modified | Oswald   | /var/log/access.log |
+#### 6.2.2  L’application permet à l’administrateur du projet(expert) de consulter l'historique complet des annotations pour un texte dans le document que lui soumet l’annotateur. Peut être affiché dans la même page que le texte.
 
 
 ## 7. Gestion des pages d'annotation<a name="Gestiondespages"></a>
