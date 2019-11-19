@@ -609,3 +609,115 @@ Vérifier que la fonction hideElements() change l'attribut display des élément
 1. Données en entrée: name = le nom du groupe d'élément à filtrer (le nom de l'annotation)
 2. Les résultats attendus: chaque élément est modifié pour pouvoir être masqué
 3. Critère de validation : chaque élément est modifié pour pouvoir être masqué
+
+## Test s&#39;assurant que la fonction getFiltrableElements() récupère les éléments filtrables
+
+### Le type de test :
+
+Unitaire, on vérifie le fonctionnement d&#39;une fonction du service filter.
+
+### Les objectifs principaux du test:
+
+Vérifier que la fonction getFiltrableElements() récupère tous les éléments filtrables
+
+#### Les données en entrée, les résultats attendus et les critères de validation :
+
+1. Données en entrée: Une page HTML MOCK qui contient des annotations de brat
+2. Les résultats attendus: La fonction récupère tous les éléments filtrables
+3. Critère de validation : Les éléments filtrables du MOCK ont été identifiés
+
+## Test s&#39;assurant que la fonction getFiltrableElements() récupère le même nombre éléments que la fonction getHighlights();
+
+### Le type de test :
+
+Unitaire, on vérifie l'exactitude du nombre d'éléments récupéré
+
+### Les objectifs principaux du test:
+
+Vérifier que la fonction getFiltrableElements() récupère le même nombre d'éléments que la fonction getHighlights();
+
+#### Les données en entrée, les résultats attendus et les critères de validation :
+
+1. Données en entrée: Une page HTML MOCK qui contient des annotations de brat
+2. Les résultats attendus: Les fonctions récupèrent tous les éléments filtrables et tous les highlights
+3. Critère de validation : Les éléments filtrables du MOCK récupéré par getFiltrableElements() et égal à ceux récupérés par getHighlights()
+
+## Test s&#39;assurant que la fonction getFiltrableElements() récupère toutes les entités "Symptom"
+
+### Le type de test :
+
+Unitaire, on vérifie l'exactitude du nombre d'entités "Symptom" récupéré
+
+### Les objectifs principaux du test:
+
+Vérifier que la fonction getFiltrableElements() récupère toutes les entités "Symptom"
+
+#### Les données en entrée, les résultats attendus et les critères de validation :
+
+1. Données en entrée: Une page HTML MOCK qui contient des annotations de brat
+2. Les résultats attendus: La fonction récupère toutes les entités "Symptom"
+3. Critère de validation : Les entités "Symptom" du MOCK sont toutes identifiées
+
+## Test s&#39;assurant que la fonction getFiltrableElements() récupère toutes les entités "a"
+
+### Le type de test :
+
+Unitaire, on vérifie l'exactitude du nombre d'entités "a" récupéré
+
+### Les objectifs principaux du test:
+
+Vérifier que la fonction getFiltrableElements() récupère toutes les entités "a"
+
+#### Les données en entrée, les résultats attendus et les critères de validation :
+
+1. Données en entrée: Une page HTML MOCK qui contient des annotations de brat
+2. Les résultats attendus: La fonction récupère toutes les entités "a"
+3. Critère de validation : Les entités "a" du MOCK sont toutes identifiées
+
+## Test s&#39;assurant que la fonction getFiltrableElements() récupère toutes les entités "t"
+
+### Le type de test :
+
+Unitaire, on vérifie l'exactitude du nombre d'entités "t" récupéré
+
+### Les objectifs principaux du test:
+
+Vérifier que la fonction getFiltrableElements() récupère toutes les entités "t"
+
+#### Les données en entrée, les résultats attendus et les critères de validation :
+
+1. Données en entrée: Une page HTML MOCK qui contient des annotations de brat
+2. Les résultats attendus: La fonction récupère toutes les entités "t"
+3. Critère de validation : Les entités "t" du MOCK sont toutes identifiées
+
+## Test s&#39;assurant que la fonction getFiltrableElements() récupère toutes les entités "Medication"
+
+### Le type de test :
+
+Unitaire, on vérifie l'exactitude du nombre d'entités "Medication" récupéré
+
+### Les objectifs principaux du test:
+
+Vérifier que la fonction getFiltrableElements() récupère toutes les entités "Medication"
+
+#### Les données en entrée, les résultats attendus et les critères de validation :
+
+1. Données en entrée: Une page HTML MOCK qui contient des annotations de brat
+2. Les résultats attendus: La fonction récupère toutes les entités "Medication"
+3. Critère de validation : Les entités "Medication" du MOCK sont toutes identifiées
+
+## Test s&#39;assurant que la fonction getFiltrableElements() récupère toutes les entités "Titre"
+
+### Le type de test :
+
+Unitaire, on vérifie l'exactitude du nombre d'entités "Titre" récupéré
+
+### Les objectifs principaux du test:
+
+Vérifier que la fonction getFiltrableElements() récupère toutes les entités "Titre"
+
+#### Les données en entrée, les résultats attendus et les critères de validation :
+
+1. Données en entrée: Une page HTML MOCK qui contient des annotations de brat
+2. Les résultats attendus: La fonction récupère toutes les entités "Titre"
+3. Critère de validation : Les entités "Titre" du MOCK sont toutes identifiées
