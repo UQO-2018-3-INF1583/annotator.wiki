@@ -744,7 +744,7 @@ Cette section permet aux administrateurs de déterminer les événements disponi
 5.6.10 La liste des évènements doit être en ordre alphabétique.
 Cette section permet aux administrateurs de déterminer les événements disponibles pour un projet.
 
-### 5.7 Annotateurs et Administrateurs <a name="5.7"></a>doidoivent êtredoivent êtrevent êtredoivent êtredoivent être
+### 5.7 Annotateurs et Administrateurs <a name="5.7"></a>
 
 Cette section permet aux administrateurs de système de déterminer quels utilisateurs remplissent les rôles d'annotateurs et d'administrateurs pour ce projet.
 
