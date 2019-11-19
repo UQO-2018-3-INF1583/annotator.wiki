@@ -16,7 +16,7 @@ La finalité de ce test est de vérifier et valider le bon fonctionnement de la 
 
 ## 1.4 Références
 
-Ref-1 : Cahier des charges (version 2.2), projet Application UQO-annotator, UQO, Département d'informatique et d'ingénierie, october 2018 
+Ref-1 : Cahier des charges (version 2.2), projet Application UQO-annotator, UQO, Département d'informatique et d'ingénierie, octobre 2018 
 
 #2. Inventaire des tests
 
