@@ -824,44 +824,53 @@ Positionnée sous la section de création, une liste des pages d'annotation exis
 
 Les annotations ajoutées à un projet par l'annotateur devront être sauvegardées automatiquement dans un fichier séparé du texte annoté. Ce fichier doit être nommé et classé de manière à identifier le projet auquel il est attaché.
 
-## 8. Annotateurs unique ou multiple <a name="annotateurs">
+ ## 8. Annotateur unique ou multiple
+L'application doit être en mesure de gérer les cas où un ou plusieurs annotateurs décident de travailler sur le même texte. Chaque annotateur devrait avoir les permissions nécessaires avant de pouvoir annoter un texte.
+	 ### 8.1 Annotateur unique
 
-  L'application doit être en mesure de gérer les cas où un ou plusieurs annotateurs décident de travailler sur le même texte. Chaque annotateur devrait avoir les permissions nécessaires avant de pouvoir annoter un texte.
+Cette section permettra de définir la manière dont l’annotateur unique s’acquittera de ses tâches
 
-  ### 8.1 Annotateur unique <a name="annotateurunique"></a>
+8.1.1 Lorsqu’un annotateur désire travailler sur un document, il prend une copie de ce dernier et ajoute ses annotations.
 
-  Lorsqu’un annotateur désire travailler sur un document, il prend une copie de ce dernier et ajoute ses annotations.  À tout moment il peut sauvegarder son travail et continuer ses annotations à un moment ultérieur.  Lorsque l’annotateur aura terminé ses annotations, il soumettra son travail à l’administrateur du projet (Expert) qui pourra valider les annotations et ainsi rendre le document final disponible/public en lecture seulement aux utilisateurs. Le document final ne fera aucune mention de l’annotateur.Seul l’expert a l’information quant aux auteurs des annotations de chaque copie du corpus.
+8.1.2 À tout moment il peut sauvegarder son travail et continuer ses annotations à un moment ultérieur.
 
- 8.1.1 role de l'annotateur 
+8.1.3 Lorsque l’annotateur aura terminé ses annotations, il soumettra son travail à l’administrateur du projet (Expert) qui pourra valider les annotations et ainsi rendre le document final disponible/public en lecture seulement aux utilisateurs.
 
- On peut se référer à la [section 2.2](https://github.com/UQO-2019-INF1583/annotator/wiki/Cahier-des-charges/_edit#2121-annotateur-) du cahier de charges puisque le rôle est documenté a cet endroit.
-* Au niveau de la base de données l'annotateur fourni son UserID pour créer un document lié a celui-ci
-* Il est impératif que l'annotateur soit membre du projet
+8.1.4 Le document final ne fera aucune mention de l’annotateur.
 
+8.1.5 Seul l’expert ( administrateur du projet) détient l’information quant aux auteurs des annotations de chaque copie du corpus.
 
-  ### 8.2 Annotateurs multiples  <a name="annotateurmul"></a>
+ ### 8.2 Annotateurs multiples
 
-  Quand plusieurs annotateurs doivent annoter un document, ils auront chacun une copie du document original sur laquelle ils pourront travailler.  Chaque annotateur aura un accès total (lecture du document et écriture des annotations) à sa propre copie, mais ne pourra pas accéder aux copies des autres annotateurs. Il est important de noter qu’un annotateur ne devrait en aucun cas pouvoir éditer le corpus lui-même.
+Cette section permettra de définir la manière dont les annotateurs multiples pourront accomplir leurs tâches
 
- 8.2.1 documents annotés 
+8.2.1 Quand plusieurs annotateurs doivent annoter un document, ils auront chacun une copie du document original sur laquelle ils pourront travailler.
 
- Chaque document annoté devra ainsi respecter certaines contraintes: 
-* le document associé a l'annotateur n'est visible et modifiable que par son propriétaire et l'administrateur de projet
-* chaque annotateur a son document uniquement si il est associé au projet
-* annoter son document en temps réel sans influencer le travail des autres
+8.2.2 Chaque annotateur aura un accès total (lecture du document et écriture des annotations) à sa propre copie, mais ne pourra pas accéder aux copies des autres annotateurs.
 
- 8.2.2 combinaison des annotations
+8.2.3 Il est important de noter qu’un annotateur ne devrait en aucun cas pouvoir éditer le corpus lui-même.
 
- Lorsque l’examen du document intermédiaire est terminé, l’administrateur du projet génère la version finale qui contient toutes les annotations approuvées. On ne devrait trouver dans cette version finale aucune documentation , aucun commentaire, ni aucune information qui indique les annotations effectuées par les différents annotateurs du projet. 
+8.2.4 Chaque document annoté devra ainsi respecter certaines contraintes:
+* Le document associé à l'annotateur n'est visible et modifiable que par son propriétaire et l'administrateur du projet.
+* Chaque annotateur a son document uniquement s’il est associé au projet.
+* Annoter son document en temps réel sans influencer le travail des autres.
+* Pour accéder à un document et faire des annotations tout utilisateur doit être un annotateur du projet.
 
- L'administrateur du projet doit pouvoir : 
-* voir chaque annotation de son corpus
-* comparer les annotations sur toutes les relations
-* valider/choisir l'annotation la plus pertinente
-* valider la combinaison des documents en un corpus lisible
+ ### 8.3 Validations des annotations
+Cette section permettra de définir les tâches de validations qui incombent à l’administrateur du projet
+
+	8.3.1 L'administrateur du projet doit pouvoir :
+
+* Voir chaque annotation de son corpus.
+* Comparer les annotations sur toutes les relations.
+* Valider/choisir ou refuser les annotations.
+* Combiner, dans le cas des annotateurs multiples, les documents annotés en un corpus lisible.
+
+	8.3.2 Une fois qu’il a combiné les documents annotés, l’administrateur du projet génère la version finale qui contient toutes les annotations approuvées.
+
+	8.3.3 On ne devrait trouver dans cette version finale aucune documentation , aucun commentaire, ni aucune information qui indique les annotations effectuées par les différents annotateurs du projet.
  
                                                
-<img src="https://raw.githubusercontent.com/AliJM0369/Annotateur/master/AnnotateurMultiple.png" />
 
   ## 9. Permission <a name="permission"></a>
 
