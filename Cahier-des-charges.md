@@ -438,12 +438,13 @@ Afin de faciliter la revue et le visionnement des annotations, des options de fi
 
 #### 4.1.4.1 Éléments de l'interface graphique des filtres <a name="4.3.1"></a>
 
-1.  Le tableau de filtres se trouve à droite de l'écran puis offre une liste de filtres disponibles pour le document en question. 
+1. Quand l’utilisateur ouvre l’interface d’édition d’un document, une liste de filtres disponibles doit apparaître à droite de l’écran dans un délais raisonnable (c’est-à-dire quand les données de Brat sont disponibles). Le tableau de filtres contient les éléments annotés dans le document et ceux-ci sont surligner avec la même couleur que l’annotation. 
 
-2. Quand un utilisateur supprime la dernière annotation d'un certain type, le tableau de filtres doit se mettre à jour et décocher le filtre de cette annotation dans le tableau de filtres de ce document.
+2. Quand un utilisateur ajoute une annotation, et que celle-ci se trouve à être la première de son type, l’interface graphique doit se mettre à jour, sans qu’il ait à rafraîchir la page, et ajouter celle-ci au tableau afin que l’utilisateur puisse interagir avec.
 
-3. Lors d'un ajout ou d'une suppression d'une type d'annotation (entité ou évènement) par l'administrateur, l'interface graphique du tableau doit se mettre à jour et afficher le nouveau tableau de filtres.
+3. Quand un utilisateur supprime la dernière annotation d'un certain type, le tableau de filtres doit se mettre à jour et décocher le filtre de cette annotation dans le tableau de filtres de ce document.
 
+4. Lors d'un ajout ou d'une suppression d'une type d'annotation (entité ou évènement) par l'administrateur, l'interface graphique du tableau doit se mettre à jour et afficher le nouveau tableau de filtres.
 
 ![Implémentation des filtres dans l'interface](https://i.imgur.com/OOq8bqs.jpg)
 
