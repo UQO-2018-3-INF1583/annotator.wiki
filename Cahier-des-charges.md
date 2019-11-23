@@ -442,9 +442,10 @@ Afin de faciliter la revue et le visionnement des annotations, des options de fi
 
 2. Quand un utilisateur ajoute une annotation, et que celle-ci se trouve à être la première de son type, l’interface graphique doit se mettre à jour, sans qu’il ait à rafraîchir la page, et ajouter celle-ci au tableau afin que l’utilisateur puisse interagir avec.
 
-3. Quand un utilisateur supprime la dernière annotation d'un certain type, le tableau de filtres doit se mettre à jour et décocher le filtre de cette annotation dans le tableau de filtres de ce document.
+3. Quand un utilisateur supprime une annotation, et que celle-ci se trouve à être la dernière de son type, le tableau de filtre doit se mettre à jour et supprimer ce type d’annotation du tableau de filtre, sans que l’utilisateur ait à rafraichir la page, pour que l’utilisateur ne puisse plus interagir avec.
 
-4. Lors d'un ajout ou d'une suppression d'une type d'annotation (entité ou évènement) par l'administrateur, l'interface graphique du tableau doit se mettre à jour et afficher le nouveau tableau de filtres.
+4. Quand une nouvelle entitée, attribut, relation ou événement est ajouté dans l’interface de gestion de projet, celle-ci doit être disponible dans l’interface d’édition de documents, afin que si l’utilisateur décide d’ajouter une annotation de ce type, celle-ci suit les points 2 et 3 mentionnés plus haut.
+
 
 ![Implémentation des filtres dans l'interface](https://i.imgur.com/OOq8bqs.jpg)
 
