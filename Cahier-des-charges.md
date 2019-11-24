@@ -243,6 +243,8 @@ Il doit pouvoir...
 <u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentification par courriel ou grâce aux différents réseaux sociaux. De plus, c'est ici qu'un utilisateur peut demander à réinitialiser son mot de passe. Pour ce faire, l’utilisateur doit fournir son adresse courriel et suivre le lien reçu au dit courriel afin de changer son mot de passe. 
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur aura lorsque sa session sera commencée.
+![](C:\Users\Ray\Desktop\Prise d'ecran)
+
 
 ### **3.2** Manipulation des projets <a name="3.2"></a>
 
