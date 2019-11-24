@@ -245,6 +245,8 @@ Il doit pouvoir...
 <u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur aura lorsque sa session sera commencée.
 
 
+<a href="https://ibb.co/wYStz8D"><img src="https://i.ibb.co/x31Z7wV/CapLogin.png" alt="CapLogin" border="0"></a>
+<p><b>Interface Utilisateur</b></p>
 
 ### **3.2** Manipulation des projets <a name="3.2"></a>
 
