@@ -262,9 +262,17 @@ Il doit pouvoir...
 
 <a href="//imgur.com/a/EFjuMhG"><img src="https://i.imgur.com/kPCJcOj.png" title="source: imgur.com" /></a>
 
-<u>Interactions</u> : Cette interface permet la création d’un projet (titre  et  description). Dès sa création, le nouveau projet aura comme administrateur l’utilisateur qui l’a créé. Le nouveau projet viendra s’ajouter à l’interface 3.2.1 Administration des Projets et pourra dorénavant être consulté et modifié via l’interface 3.2.3 Gestion d’un projet. 
+##3 Interactions : Cette interface permet la création d’un projet (titre et description). 
 
-<u>Relation avec les autres interfaces</u> : Bien sûr, l’interface est associée avec l’interface 3.2.1 Administration des Projets ainsi qu’à l’interface 3.2.3 Gestion d’un projet.
+     C’est seulement l’administrateur du projet qui doit être à mesure de modifier le titre et la description du projet.
+
+     Dès sa création, le nouveau projet aura comme administrateur l’utilisateur qui l’a créé. 
+
+     Le nouveau projet viendra s’ajouter à l’interface 3.2.1 Administration des Projets et pourra dorénavant être consulté et modifié via l’interface 3.2.3 Gestion d’un projet.
+
+3.3.6. Relation avec les autres interfaces : Bien sûr, l’interface est associée avec l’interface 3.2.1 Administration des Projets ainsi qu’à l’interface 3.2.3 Gestion 
+
+  <u>Relation avec les autres interfaces</u> : Bien sûr, l’interface est associée avec l’interface 3.2.1 Administration des Projets ainsi qu’à l’interface 3.2.3 Gestion d’un projet.
 
 #### **3.2.3** Gestion d'un projet <a name="3.2.3"></a>
 
@@ -824,7 +832,7 @@ Cette section permettra de définir la manière dont l’annotateur unique s’a
 
 8.1.3 Lorsque l’annotateur aura terminé ses annotations, il soumettra son travail à l’administrateur du projet (Expert) qui pourra valider les annotations et ainsi rendre le document final disponible/public en lecture seulement aux utilisateurs.
 
-8.1.4 Le document final ne fera aucune mention de l’annotateur.
+8.1.4 Le document final ne fera aucune mention de l’annotateur.# ## ### 
 
 8.1.5 Seul l’expert ( administrateur du projet) détient l’information quant aux auteurs des annotations de chaque copie du corpus.
 
