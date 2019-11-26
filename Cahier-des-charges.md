@@ -262,7 +262,7 @@ Il doit pouvoir...
 
 <a href="//imgur.com/a/EFjuMhG"><img src="https://i.imgur.com/kPCJcOj.png" title="source: imgur.com" /></a>
 
-##3 Interactions : Cette interface permet la création d’un projet (titre et description). 
+ Interactions : Cette interface permet la création d’un projet (titre et description). 
 
     3.2.3 C’est seulement l’administrateur du projet qui doit être à mesure de modifier le titre et la description du projet.
 
