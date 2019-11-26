@@ -263,13 +263,16 @@ Il doit pouvoir...
 <a href="//imgur.com/a/EFjuMhG"><img src="https://i.imgur.com/kPCJcOj.png" title="source: imgur.com" /></a>
 
  Interactions : Cette interface permet la création d’un projet (titre et description). 
- 3.2.3 C’est seulement l’administrateur du projet qui doit être à mesure de modifier le titre et la description du projet.
- 3.2.4 Dès sa création, le nouveau projet aura comme administrateur l’utilisateur qui l’a créé.                                3.2.5 Le nouveau projet viendra s’ajouter à l’interface 3.2.1 Administration des Projets et pourra dorénavant être consulté et modifié via l’interface 3.2.3 Gestion d’un projet.
- 3.2.6. Relation avec les autres interfaces : Bien sûr, l’interface est associée avec l’interface 3.2.1 Administration des Projets ainsi qu’à l’interface 3.2.8 Gestion 
+ 
+3.2.3 <u>C’est seulement l’administrateur du projet qui doit être à mesure de modifier le titre et la description du projet.</u>
 
- 3.2.7 <u>Relation avec les autres interfaces</u> : Bien sûr, l’interface est associée avec l’interface 3.2.1 Administration des Projets ainsi qu’à l’interface 3.2.8 Gestion d’un projet.
+ 3.2.4 <u>Dès sa création, le nouveau projet aura comme administrateur l’utilisateur qui l’a créé.</u>
 
-#### **3.2.8** Gestion d'un projet <a name="3.2.8"></a>
+ 3.2.5 <u>Le nouveau projet viendra s’ajouter à l’interface 3.2.1 Administration des Projets et pourra dorénavant être consulté et modifié via l’interface 3.2.3 Gestion d’un projet.</u>
+
+  3.2.7 <u>Relation avec les autres interfaces</u> : Bien sûr, l’interface est associée avec l’interface 3.2.1 Administration des Projets ainsi qu’à l’interface 3.2.7 Gestion d’un projet.
+
+#### **3.2.7** Gestion d'un projet <a name="3.2.8"></a>
 
 ![Gestion d'un projet](https://i.imgur.com/SfoQDSi.png "Gestion d'un projet")
 
