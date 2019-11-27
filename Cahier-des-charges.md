@@ -230,9 +230,7 @@ Il doit pouvoir...
 
 * Assigner des administrateurs de projets sur un ou des projets.
 
-* Visualiser ou modifier les utilisateurs du système.
-
-* Retirer un utilisateur du système.
+* Visualiser, retirer ou modifier les utilisateurs du système. L'interface utilisée pour afficher cette liste d'utilisateurs devra être accessible par l'administrateur système seulement. Tout autre utilisateur essayant d'accéder à cette interface sera bloqué et redirigé à la page d'accueil.
 
 * Faire des modifications au système lui-même en cas de besoin.
 
