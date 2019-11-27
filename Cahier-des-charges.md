@@ -240,7 +240,7 @@ Il doit pouvoir...
 
 ### **3.1** Authentification des utilisateurs <a name="3.1"></a>
 
-<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentification par courriel ou grâce aux différents réseaux sociaux. De plus, c'est ici qu'un utilisateur peut demander à réinitialiser son mot de passe. Pour ce faire, l’utilisateur doit fournir son adresse courriel et suivre le lien reçu au dit courriel afin de changer son mot de passe. 
+<u>Interactions</u> : Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question grâce à une authentification par courriel ou grâce aux différents réseaux sociaux. De plus, c'est ici qu'un utilisateur peut demander à réinitialiser son mot de passe. Pour ce faire, l’utilisateur doit fournir son adresse courriel et suivre le lien reçu au dit courriel afin de changer son mot de passe.Si le compte de l'utilisateur est enregistré dans l'application , il doit recevoir un message à son courriel incluant un lien URL qui lui permet de réinitialiser son mot de passe, aussi ,l’option d’ignorer ce message s’il n’était pas sûre qu’il l’a initié .Lorsque son compte n’est pas enregistré dans l'application,un message de réinitialisation du mot de passe par défaut sera envoyé au courriel indiqué , mais avec l'impossibilité de réinitialiser son mot de passe. 
 
 <u>Relation avec les autres interfaces</u> : Cette interface définit les droits que l’utilisateur aura lorsque sa session sera commencée.
 
