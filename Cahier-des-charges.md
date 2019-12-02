@@ -247,12 +247,24 @@ Il doit pouvoir...
 <p><b>Interface Utilisateur</b></p>
 
 #### **3.1.1** Creation de comptes utilisateurs
-Cette interface sert à la création de compte utilisateurs pour avoir accès a cette interface cliquer sur SING UP qui se trouve à droite dans l'entête de la page principale ou en cliquant sur le bouton register à partir de page LOGIN 
+Cette interface sert à la création de compte utilisateurs pour avoir accès a cette interface cliquer sur SIGN UP qui se trouve à droite dans l'entête de la page principale ou en cliquant sur le bouton register à partir de page LOGIN.
+ 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/7WJF6t1/Capture-Register.png" alt="Capture-Register" border="0"></a>
+
 <p><b>Interface register</b></p>
 
+<a href="https://ibb.co/mRKMjyF"><img src="https://i.ibb.co/513f0jx/Capture-save-Succ.png" alt="Capture-save-Succ" border="0"></a>
+
 L'utilisateur doit pouvoir...
- *Remplir tous les entrées à partir des informations mentionees dans les champs du formulaire  
+ * Remplir tous les entrées(input) du formulaire à partir des informations mentionnées dans les champs d'entêtes 
+ * Cliquer sur register pour sauvegarder l'utilisateur 
+ * Une fenêtre s'ouvre qui confirme que l'utilisateur est enregistré avec succès
+ * Suivre les instructions que la fenêtre affiche pour vous rediriger vers la page de votre choix             
+   en cliquant sur Ok pour rediriger vers la page LOGIN ou Cancel vers la page principale.
+
+<p><b><u>Note</u> : L'utilisateur ne doit pas se connecter automatiquement après la creation de compte.  
+</b></p>
+
 
 ### **3.2** Manipulation des projets <a name="3.2"></a>
 
@@ -706,14 +718,7 @@ des fichiers séparés par une virgule
 
 5.2.2. La liste de fichiers affiche un bouton **Supprimer** pour les administrateurs, qui supprime ensuite le fichier de la liste.
 
-5.2.3. Lorsqu'un annotateur clique sur le bouton **View** d'un corpus, le système vérifie les deux conditions suivantes: 
-
-1. Les modifications (ajouts ou suppressions) apportés aux éléments (Entity, Attributes, Events, Relations)  du projet ont été sauvegardés avec le bouton **Save** où annule avec le bouton **cancel**. 
-
-1. Le projet contient au moins un attribut, entities, relations ou events. 
-
-Si les deux conditions ci-dessus sont vraies, alors l'utilisateur est dirigé vers sa page d'annotation du document.
-
+5.2.3. Si un annotateur clique sur le bouton **View** d'un fichier, il est redirigé vers la page d'annotation de ce dernier.
 
 5.2.4 La liste des fichiers doit être ordonnée en ordre alphabétique.
 
@@ -733,9 +738,6 @@ Cette section permet aux administrateurs de déterminer les entités disponibles
 
 5.3.6. La liste est affichée en ordre alphabétique.
 
-5.3.7. Le nom d’un entités doit pouvoir être lisible en tout temps.
-
-
 ### 5.4 Attributs <a name="5.4"></a>
 
 Cette section permet aux administrateurs de déterminer les attributs disponibles pour un projet.
@@ -749,9 +751,6 @@ Cette section permet aux administrateurs de déterminer les attributs disponible
 5.4.4. Un bouton sur chaque ligne permet la modification de l'attribut (nom, symbole ou catégorie).
 
 5.4.5. La liste des attributs est disponible dans l'interface de Brat comme attributs sur l'entity correspondant à la catégorie associée.
-
-5.4.6. Le nom d’un attribut doit pouvoir être lisible en tout temps.
-
 
 ### 5.5 Relations <a name="5.5"></a>
 
@@ -767,9 +766,7 @@ Cette section permet aux administrateurs de déterminer les relations disponible
 
 5.5.5. Les relations dans la liste sont disponibles dans l'interface de Brat comme relations sur les entity correspondant aux catégories associées.
 
-5.5.6. Une relation est unique de nom pour un projet.
-
-5.5.7. Le nom d’un relation doit pouvoir être lisible en tout temps.
+5.5.6 Une relation est unique de nom pour un projet.
 
 ### 5.6 Événements <a name="5.6"></a>
 
