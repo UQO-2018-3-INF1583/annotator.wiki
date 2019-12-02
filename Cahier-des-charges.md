@@ -246,6 +246,10 @@ Il doit pouvoir...
 <a href="https://ibb.co/wYStz8D"><img src="https://i.ibb.co/x31Z7wV/CapLogin.png" alt="CapLogin" border="0"></a>
 <p><b>Interface Utilisateur</b></p>
 
+#### **3.1.1** Creation de comptes utilisateurs
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/7WJF6t1/Capture-Register.png" alt="Capture-Register" border="0"></a>
+<p><b>Interface register</b></p>
+
 ### **3.2** Manipulation des projets <a name="3.2"></a>
 
 #### **3.2.1** Administration des projets <a name="3.1.1"></a>
@@ -492,40 +496,22 @@ Les champs de données (nom et type de données) demandées à l’utilisateur (
 
 #### <mark>Données des collections (collData)</mark>
 
-##### <mark>Entité</mark>
+##### <mark>Type</mark>
 
 ```json
 {
   "entity_types": [
     {
-      "name": "Person",                         
       "type": "Person",
       "labels": [ "Person", "Per" ],
       "bgColor": "#7fa2ff",
-      "borderColor": "darken",
-      "unused": false,                          
-      "attributes": ["Notorious", "Polarity"],  
-      "arcs": [{                               
-          "arrowHead": "triangle,5",
-          "color": "black",
-          "labels": ["Ennemy", "Enn"],
-          "dashArray": ",",
-          "hotkey": "T",
-          "type": "Ennemy",
-          "targets": ["Person"]
-      }],
-      "children": [{                           
-          "name": "Child",
-          "type"   : "Child",
-          "labels" : ["Child", "Chi"],
-          "bgColor": "#FE2E2E",
-          "borderColor": "darken",
-          "children": []
-      }]
+      "borderColor": "darken"
+    }
+  ]
 }
 ```
 
-##### <mark>Attribut d'Entités</mark>
+##### <mark>Attribut</mark>
 
 ```json
 {
@@ -534,28 +520,12 @@ Les champs de données (nom et type de données) demandées à l’utilisateur (
       "type": "Notorious",
       "values": {"Notorious": { "glyph": "★" }},
       "bool": "Notorious"
-    },
-    {
-        "type": "Polarity",
-        "name": "Polarity",
-        "values": {
-            "Positive": {
-                "box": "none",
-                "glyph": "\n[Polarity:true]",
-                "dashArray": "1,2"
-            },
-            "Negative": {
-                "box": "crossed",
-                "glyph": "\n[Polarity:false]",
-                "dashArray": "3,4"
-            }
-        }
     }
   ]
 }
 ```
 
-##### <mark>Relation</mark>
+##### Relation
 
 ```json
 {
@@ -569,84 +539,34 @@ Les champs de données (nom et type de données) demandées à l’utilisateur (
         {"role": "Anaphor", "targets": [ "Person" ]},
         {"role": "Entity",  "targets": [ "Person" ]}
       ]
-    },
-    {
-      "type"     : "Destruction",
-      "labels"   : ["Destruction", "Dest"],
-      "dashArray": "3,3",
-      "color"    : "purple",
-      "args"     : [
-          {"role": "Destructor", "targets": ["Person", "Object"] },
-          {"role": "Destroyed",  "targets": ["Person", "Object"] }
-      ]
-  }
+    }
   ]
 }
 ```
 
-##### <mark>Événement</mark>
+##### Événement
 
 ```json
 {  
-  "event_types": [{
-      "name": "Assassination",
-      "type"   : "Assassination",
-      "labels" : ["Assassination", "Assas"],
+  "event_types": [
+    {
+      "type": "Assassination",
+      "labels": [ "Assassination", "Assas" ],
       "bgColor": "lightgreen",
       "borderColor": "darken",
-      "attributes": ["Epic"],
-      "children": [],
-      "unused": false,
       "arcs": [
-          {
-              "type": "Victim",
-              "labels": ["Victim","Vict"],
-              "targets": ["Person"],
-          },
-          {
-              "type": "Perpetrator",
-              "labels": ["Perpetrator","Perp"],
-              "targets": ["Person"],
-              "color": "green"
-          }
+        {
+          "type": "Victim",
+          "labels": [ "Victim", "Vict" ]
+        },
+        {
+          "type": "Perpetrator",
+          "labels": [ "Perpetrator", "Perp" ],
+          "color": "green"
+        }
       ]
-  }]
-}
-```
-
-##### <mark>Attribut de relations</mark>
-
-```json
-{  
-  "relation_attribute_types": [{
-      "labels": null,
-      "type":"RelConfidence",
-      "name":"Relation Confidence",
-      "unused":false,
-      "values":{
-          "Certain":{"dashArray":","},
-          "Likely":{"dashArray":"3,3"},
-          "Possible":{"dashArray":"3,6"}
-      }
-  }]
-}
-```
-
-##### <mark>Attribut d'événements</mark>
-
-```json
-{  
-  "event_attribute_types": [{
-      "labels": null,
-      "type":"Confidence",
-      "name":"Confidence",
-      "unused":false,
-      "values":{
-          "Certain":{"dashArray":","},
-          "Likely":{"dashArray":"3,3"},
-          "Possible":{"dashArray":"3,6"}
-      }
-  }]
+    }
+  ]
 }
 ```
 
@@ -767,77 +687,76 @@ Cette section permet à l'administrateur de projet d'ajouter de nouveaux fichier
 
 ### 5.3 Entités <a name="5.3"></a>
 
-Cette section décrit le fonctionnement de l'interface d'administration des types d'entités. Elle permet aux administrateurs de projet de créer, modifier et supprimer les entités pour un projet.
+Cette section permet aux administrateurs de déterminer les entités disponibles pour un projet.
 
-5.3.1. La liste affiche les entités du projet, dont la première rangée représente une nouvelle entité pouvant être ajoutée au projet.
+5.3.1. La liste affiche les entités du projet, en affichant la couleur choisie pour la catégorie en arrière-plan de la ligne.
 
-5.3.2. Il y a quatre boutons disponibles sur cette interface : le bouton vert permet d'ajouter un paramètre, le bouton rouge permet de supprimer un paramètre, le bouton jaune permet de remettre les entités à leur état initial et le bouton bleu permet d'enregistrer les modifications apportées à une entité. Le bouton vert et rouge permettent respectivement de créer et supprimer une entité.
+5.3.2. Un bouton en haut de la liste permet d'ajouter une nouvelle entité. Lorsque ce bouton est cliqué, une boîte de dialogue apparaît permettant de choisir le nom, le type, l’étiquette et la couleur de l’entité.
 
-5.3.3. Les entrées permettent de modifier les propriétés d'une entité (type, étiquettes, couleur d'arrière-plan et couleur de bordure).
+5.3.3. Un bouton sur chaque ligne permet la suppression de l’entité.
 
-5.3.4. Les entités dans la liste sont disponibles dans l'interface de _Brat_ comme entity.
+5.3.4. Un bouton sur chaque ligne permet la modification de l’entité (nom, type, étiquette ou couleur).
 
-5.3.5. La liste est affichée en ordre alphabétique.
+5.3.5. Les entités dans la liste sont disponibles dans l'interface de _Brat_ comme entity.
 
-5.3.6. Une entité doit posséder un type et des couleurs unique.
+5.3.6. La liste est affichée en ordre alphabétique.
 
-### 5.4 Attributs d'Entités <a name="5.4"></a>
+### 5.4 Attributs <a name="5.4"></a>
 
-Cette section décrit le fonctionnement de l'interface d'administration des types d'attributs d'entités. Elle permet aux administrateurs de projet de créer, modifier et supprimer les attributs d'entités pour un projet.
+Cette section permet aux administrateurs de déterminer les attributs disponibles pour un projet.
 
-5.4.1. La liste affiche les attributs d'entités du projet, dont la première rangée représente un nouvel attribut pouvant être ajoutée au projet.
+5.4.1. La liste affiche les attributs du projet et est ordonnée en ordre alphabétique.
 
-5.3.2. Il y a quatre boutons disponibles sur cette interface : le bouton vert permet d'ajouter un paramètre, le bouton rouge permet de supprimer un paramètre, le bouton jaune permet de remettre les entités à leur état initial et le bouton bleu permet d'enregistrer les modifications apportées à une entité. Le bouton vert et rouge permettent respectivement de créer et supprimer un attribut.
+5.4.2. Un bouton en haut de la liste permet d'ajouter un nouvel attribut. Lorsque le bouton est cliqué, une boîte de dialogue apparaît permettant le choix du nom et du symbole représentant l'attribut, ainsi qu'un menu déroulant permettant le choix de la catégorie à laquelle il est appliqué.
 
-5.4.3. Les entrées permettent de modifier les propriétés de l'attribut (type, glyph et entités associés). L'administrateur de projet peut choisir un glyph via un menu déroulant. Les attributs d'entités doivent être associés à leur entité. Il y a donc un autre menu déroulant pour faire cette association.
+5.4.3. Un bouton sur chaque ligne permet la suppression de l'attribut.
 
-5.4.4. La liste des attributs est disponible dans l'interface de Brat comme attributs sur l'entity correspondant à la catégorie associée.
+5.4.4. Un bouton sur chaque ligne permet la modification de l'attribut (nom, symbole ou catégorie).
 
-5.4.5. La liste affiche les attributs du projet et est ordonnée en ordre alphabétique.
-
-5.4.5. Un attribut d'entité doit posséder un type et des glyphs uniques.
+5.4.5. La liste des attributs est disponible dans l'interface de Brat comme attributs sur l'entity correspondant à la catégorie associée.
 
 ### 5.5 Relations <a name="5.5"></a>
 
-Cette section décrit le fonctionnement de l'interface d'administration des types de relations. Elle permet aux administrateurs de projet de créer, modifier et supprimer les relations associées à un projet.
+Cette section permet aux administrateurs de déterminer les relations disponibles pour un projet.
 
 5.5.1. La liste affiche les relations du projet et est ordonnée en ordre alphabétique.
 
-5.5.2. Il y a quatre boutons disponibles sur cette interface : le bouton vert permet d'ajouter un paramètre, le bouton rouge permet de supprimer un paramètre, le bouton jaune permet de remettre les entités à leur état initial et le bouton bleu permet d'enregistrer les modifications apportées à une entité. Le bouton vert et rouge permettent respectivement de créer et supprimer une relation.
+5.5.2. Un bouton en haut de la liste permet d'ajouter une nouvelle relation. Lorsque le bouton est cliqué, une boîte de dialogue apparaît permettant de choisir le nom et la couleur de la relation, ainsi que deux menus déroulants permettant le choix des catégories auxquelles elle est appliquée.
 
-5.5.3. Les entrées permettent de modifier les propriétés de la relation (type, étiquettes, tirets, rôles et cibles de la source et la destination). L'administrateur de projet peut choisir les cibles via un menu déroulant.
+5.5.3. Un bouton sur chaque ligne permet la suppression de la relation.
 
-5.5.4. La sélection du type de tiret utilise une expression régulière afin d'obtenir une valeur appropriée.
+5.5.4. Un bouton sur chaque ligne permet la modification de la relation (nom, couleur ou attributs).
 
-5.5.5. Lorsqu'une relation est effectuée à une entité, celle-ci doit ajouter la relation parmi ses propriétés.
+5.5.5. Les relations dans la liste sont disponibles dans l'interface de Brat comme relations sur les entity correspondant aux catégories associées.
 
-5.5.6. Les relations dans la liste sont disponibles dans l'interface de Brat comme relations sur les entités correspondant aux catégories associées.
-
-5.5.7 Une relation doit posséder un type unique.
+5.5.6 Une relation est unique de nom pour un projet.
 
 ### 5.6 Événements <a name="5.6"></a>
 
-Cette section décrit le fonctionnement de l'interface d'administration des types d'événements. Elle permet aux administrateurs de projet de créer, modifier et supprimer les événements associés à un projet.
+Cette section permet aux administrateurs de déterminer les événements disponibles pour un projet.
 
-5.6.1. La liste affiche les événements du projet, dont la première rangée représente un nouvel événement pouvant être ajouté au projet.
+5.6.1. La liste affiche les événements du projet, en affichant la couleur choisie pour l'événement en arrière-plan de la ligne.
 
-5.6.2. Il y a quatre boutons disponibles sur cette interface : le bouton vert permet d'ajouter un paramètre, le bouton rouge permet de supprimer un paramètre, le bouton jaune permet de remettre les entités à leur état initial et le bouton bleu permet d'enregistrer les modifications apportées à un événement. Le bouton vert et rouge permettent respectivement de créer et supprimer un événement.
+5.6.2. Un bouton en haut de la liste permet d'ajouter un nouvel événement. Lorsque le bouton est cliqué, un dialogue apparaît permettant le choix du nom et de la couleur de l’événement, ainsi que deux menus déroulants permettant le choix des catégories associées.
 
-5.6.3. Les entrées permettent de modifier les propriétés d'un événement (type, étiquettes, couleurs et arcs). 
+5.6.3. Un bouton sur chaque ligne permet la suppression de l'événement.
 
-5.6.4. Les événements dans la liste sont disponibles dans l'interface de Brat comme events.
+5.6.4. Un bouton sur chaque ligne permet la modification de l'événement (nom, couleur ou catégories).
 
-5.6.5.1 Un événement est unique de nom pour un projet.
+5.6.5. Les événements dans la liste sont disponibles dans l'interface de Brat comme events.
 
-5.6.5.2 Un événement doit avoir un nom. Le caractère « espace » ne peut être mis comme nom de l’événement.
+5.6.6.1 Un événement est unique de nom pour un projet.
 
-5.6.6 Les fenêtres des événements doivent être fixes et permettre l’utilisation d’un ascenseur vertical.
+5.6.6.2 Un événement doit avoir un nom. Le caractère « espace » ne peut être mis comme nom de l’événement.
 
-5.6.7 Le titre de chaque événement ne doit pas dépasser 100 caractères.
+5.6.7 Les fenêtres des événements doivent être fixes et permettre l’utilisation d’un ascenseur vertical.
 
-5.6.8 Le nom d’un événement doit pouvoir être lisible en tout temps.
+5.6.8 Le titre de chaque événement ne doit pas dépasser 100 caractères.
 
-5.6.90 La liste des évènements doit être en ordre alphabétique.
+5.6.9 Le nom d’un événement doit pouvoir être lisible en tout temps.
+
+5.6.10 La liste des évènements doit être en ordre alphabétique.
+Cette section permet aux administrateurs de déterminer les événements disponibles pour un projet.
 
 ### 5.7 Annotateurs et Administrateurs <a name="5.7"></a>
 
