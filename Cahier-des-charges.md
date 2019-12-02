@@ -683,26 +683,26 @@ En haut de l’interface se trouvent les trois champs: nom du projet, état du p
 
 Cette section permet à l'administrateur de projet d'ajouter de nouveaux fichiers et aux annotateurs de les sélectionner pour les annoter.
 
-5.2.1 Ajout d'un/des fichier(s) au corpus.
+5.2.1. - Ajout d'un/des fichier(s) au corpus.
 
-5.2.1.1 Une boîte de dialogue s'ouvre suite à la sélection du bouton d'ajout
+5.2.1.1. - Une boîte de dialogue s'ouvre suite à la sélection du bouton d'ajout
 
-5.2.1.2 Deux champs se trouvent dans la boîte de dialogue : le/les fichier(s) à rajouter dans le corpus et le/les nom(s) 
+5.2.1.2. - Deux champs se trouvent dans la boîte de dialogue : le/les fichier(s) à rajouter dans le corpus et le/les nom(s) 
 des fichiers séparés par une virgule
 
-5.2.1.3 L'ajout d'un ficher est fait de deux façons :
+5.2.1.3. - L'ajout d'un ficher est fait de deux façons :
 
-5.2.1.3.1 L'administrateur de projet peut naviguer dans son système de fichiers pour en choisir un seul
+5.2.1.3.1. - L'administrateur de projet peut naviguer dans son système de fichiers pour en choisir un seul
 
-5.2.1.3.2 L'administrateur de projet peut sélectionner et déposer plusieurs fichiers dans la boîte de dialogue
+5.2.1.3.2. - L'administrateur de projet peut sélectionner et déposer plusieurs fichiers dans la boîte de dialogue
 
-5.2.1.4 L'option **Annuler** est disponible et ferme la boîte de dialogue
+5.2.1.4. - L'option **Annuler** est disponible et ferme la boîte de dialogue
 
-5.2.1.5 L'option **Ajouter** est disponible que si :
+5.2.1.5. - L'option **Ajouter** est disponible que si :
 
-5.2.1.5.1 Un/des ficher(s) ont été ajouter
+5.2.1.5.1. - Un/des ficher(s) ont été ajouter
 
-5.2.1.5.2 Chacun des fichiers ajoutés à un nom
+5.2.1.5.2. - Chacun des fichiers ajoutés à un nom
 
 5.2.2. La liste de fichiers affiche un bouton **Supprimer** pour les administrateurs, qui supprime ensuite le fichier de la liste.
 
