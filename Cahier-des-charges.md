@@ -247,8 +247,12 @@ Il doit pouvoir...
 <p><b>Interface Utilisateur</b></p>
 
 #### **3.1.1** Creation de comptes utilisateurs
+Cette interface sert à la création de compte utilisateurs pour avoir accès a cette interface cliquer sur SING UP qui se trouve à droite dans l'entête de la page principale ou en cliquant sur le bouton register à partir de page LOGIN 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/7WJF6t1/Capture-Register.png" alt="Capture-Register" border="0"></a>
 <p><b>Interface register</b></p>
+
+L'utilisateur doit pouvoir...
+ *Remplir tous les entrées à partir des informations mentionees dans les champs du formulaire  
 
 ### **3.2** Manipulation des projets <a name="3.2"></a>
 
