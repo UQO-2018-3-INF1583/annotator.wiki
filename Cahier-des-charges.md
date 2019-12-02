@@ -443,6 +443,8 @@ Changer la relation.
 
 1. Double-cliquer sur une annotation.
 2. Appuyer sur "Delete".
+3. Appuyer sur "Save".
+
 
 ### 4.1.4 Filtrer des annotations <a name="43-filtrer-des-annotations-"></a>
 
