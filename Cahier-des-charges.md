@@ -733,6 +733,9 @@ Cette section permet aux administrateurs de déterminer les entités disponibles
 
 5.3.6. La liste est affichée en ordre alphabétique.
 
+5.3.7. Le nom d’un entités doit pouvoir être lisible en tout temps.
+
+
 ### 5.4 Attributs <a name="5.4"></a>
 
 Cette section permet aux administrateurs de déterminer les attributs disponibles pour un projet.
@@ -746,6 +749,9 @@ Cette section permet aux administrateurs de déterminer les attributs disponible
 5.4.4. Un bouton sur chaque ligne permet la modification de l'attribut (nom, symbole ou catégorie).
 
 5.4.5. La liste des attributs est disponible dans l'interface de Brat comme attributs sur l'entity correspondant à la catégorie associée.
+
+5.4.6. Le nom d’un attribut doit pouvoir être lisible en tout temps.
+
 
 ### 5.5 Relations <a name="5.5"></a>
 
@@ -761,7 +767,9 @@ Cette section permet aux administrateurs de déterminer les relations disponible
 
 5.5.5. Les relations dans la liste sont disponibles dans l'interface de Brat comme relations sur les entity correspondant aux catégories associées.
 
-5.5.6 Une relation est unique de nom pour un projet.
+5.5.6. Une relation est unique de nom pour un projet.
+
+5.5.7. Le nom d’un relation doit pouvoir être lisible en tout temps.
 
 ### 5.6 Événements <a name="5.6"></a>
 
