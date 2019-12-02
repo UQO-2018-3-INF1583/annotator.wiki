@@ -706,7 +706,14 @@ des fichiers séparés par une virgule
 
 5.2.2. La liste de fichiers affiche un bouton **Supprimer** pour les administrateurs, qui supprime ensuite le fichier de la liste.
 
-5.2.3. Si un annotateur clique sur le bouton **View** d'un fichier, il est redirigé vers la page d'annotation de ce dernier.
+5.2.3. Lorsqu'un annotateur clique sur le bouton **View** d'un corpus, le système vérifie les deux conditions suivantes: 
+
+1. Les modifications (ajouts ou suppressions) apportés aux éléments (Entity, Attributes, Events, Relations)  du projet ont été sauvegardés avec le bouton **Save** où annule avec le bouton **cancel**. 
+
+1. Le projet contient au moins un attribut, entities, relations ou events. 
+
+Si les deux conditions ci-dessus sont vraies, alors l'utilisateur est dirigé vers sa page d'annotation du document.
+
 
 5.2.4 La liste des fichiers doit être ordonnée en ordre alphabétique.
 
