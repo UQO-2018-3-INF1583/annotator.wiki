@@ -230,7 +230,7 @@ Il doit pouvoir...
 
 * Assigner des administrateurs de projets sur un ou des projets.
 
-* Visualiser, retirer ou modifier les utilisateurs du système. L'interface utilisée pour afficher cette liste d'utilisateurs devra être accessible par l'administrateur système seulement. Tout autre utilisateur essayant d'accéder à cette interface sera bloqué et redirigé à la page d'accueil.
+* Visualiser les utilisateurs du système. Retirer ou modifier les membres et les letcteurs. L'interface utilisée pour afficher cette liste d'utilisateurs devra être accessible par l'administrateur système seulement. Tout autre utilisateur essayant d'accéder à cette interface sera bloqué et redirigé à la page d'accueil.
 
 * Faire des modifications au système lui-même en cas de besoin.
 
@@ -302,7 +302,7 @@ L'utilisateur doit pouvoir...
 
 ### **3.4** Administration du système <a name="admindusystem"></a>
 
-<u>Interactions</u> : Cette interface permet de visualiser/modifier les utilisateurs du système. Elle devrait lister l'ensemble des utilisateurs du système avec les attributs e-mail, nom et rôle. De plus, il est possible de modifier le rôle de l'utilisateur à travers cette interface accessible seulement par un administrateur du système.
+<u>Interactions</u> : Cette interface permet de visualiser les utilisateurs du système, et supprimer/modifier les membres et les visiteurs. Elle devrait lister l'ensemble des utilisateurs du système avec les attributs e-mail, nom et rôle. De plus, il est possible de modifier le rôle des membres et des visiteurs à travers cette interface accessible seulement par un administrateur du système.
 
 <u>Relation avec les autres interfaces</u> : Cette interface interagit avec la plupart des autres interfaces.
 
