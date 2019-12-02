@@ -492,22 +492,40 @@ Les champs de données (nom et type de données) demandées à l’utilisateur (
 
 #### <mark>Données des collections (collData)</mark>
 
-##### <mark>Type</mark>
+##### <mark>Entité</mark>
 
 ```json
 {
   "entity_types": [
     {
+      "name": "Person",                         
       "type": "Person",
       "labels": [ "Person", "Per" ],
       "bgColor": "#7fa2ff",
-      "borderColor": "darken"
-    }
-  ]
+      "borderColor": "darken",
+      "unused": false,                          
+      "attributes": ["Notorious", "Polarity"],  
+      "arcs": [{                               
+          "arrowHead": "triangle,5",
+          "color": "black",
+          "labels": ["Ennemy", "Enn"],
+          "dashArray": ",",
+          "hotkey": "T",
+          "type": "Ennemy",
+          "targets": ["Person"]
+      }],
+      "children": [{                           
+          "name": "Child",
+          "type"   : "Child",
+          "labels" : ["Child", "Chi"],
+          "bgColor": "#FE2E2E",
+          "borderColor": "darken",
+          "children": []
+      }]
 }
 ```
 
-##### <mark>Attribut</mark>
+##### <mark>Attribut d'Entités</mark>
 
 ```json
 {
@@ -516,12 +534,28 @@ Les champs de données (nom et type de données) demandées à l’utilisateur (
       "type": "Notorious",
       "values": {"Notorious": { "glyph": "★" }},
       "bool": "Notorious"
+    },
+    {
+        "type": "Polarity",
+        "name": "Polarity",
+        "values": {
+            "Positive": {
+                "box": "none",
+                "glyph": "\n[Polarity:true]",
+                "dashArray": "1,2"
+            },
+            "Negative": {
+                "box": "crossed",
+                "glyph": "\n[Polarity:false]",
+                "dashArray": "3,4"
+            }
+        }
     }
   ]
 }
 ```
 
-##### Relation
+##### <mark>Relation</mark>
 
 ```json
 {
@@ -535,34 +569,84 @@ Les champs de données (nom et type de données) demandées à l’utilisateur (
         {"role": "Anaphor", "targets": [ "Person" ]},
         {"role": "Entity",  "targets": [ "Person" ]}
       ]
-    }
+    },
+    {
+      "type"     : "Destruction",
+      "labels"   : ["Destruction", "Dest"],
+      "dashArray": "3,3",
+      "color"    : "purple",
+      "args"     : [
+          {"role": "Destructor", "targets": ["Person", "Object"] },
+          {"role": "Destroyed",  "targets": ["Person", "Object"] }
+      ]
+  }
   ]
 }
 ```
 
-##### Événement
+##### <mark>Événement</mark>
 
 ```json
 {  
-  "event_types": [
-    {
-      "type": "Assassination",
-      "labels": [ "Assassination", "Assas" ],
+  "event_types": [{
+      "name": "Assassination",
+      "type"   : "Assassination",
+      "labels" : ["Assassination", "Assas"],
       "bgColor": "lightgreen",
       "borderColor": "darken",
+      "attributes": ["Epic"],
+      "children": [],
+      "unused": false,
       "arcs": [
-        {
-          "type": "Victim",
-          "labels": [ "Victim", "Vict" ]
-        },
-        {
-          "type": "Perpetrator",
-          "labels": [ "Perpetrator", "Perp" ],
-          "color": "green"
-        }
+          {
+              "type": "Victim",
+              "labels": ["Victim","Vict"],
+              "targets": ["Person"],
+          },
+          {
+              "type": "Perpetrator",
+              "labels": ["Perpetrator","Perp"],
+              "targets": ["Person"],
+              "color": "green"
+          }
       ]
-    }
-  ]
+  }]
+}
+```
+
+##### <mark>Attribut de relations</mark>
+
+```json
+{  
+  "relation_attribute_types": [{
+      "labels": null,
+      "type":"RelConfidence",
+      "name":"Relation Confidence",
+      "unused":false,
+      "values":{
+          "Certain":{"dashArray":","},
+          "Likely":{"dashArray":"3,3"},
+          "Possible":{"dashArray":"3,6"}
+      }
+  }]
+}
+```
+
+##### <mark>Attribut d'événements</mark>
+
+```json
+{  
+  "event_attribute_types": [{
+      "labels": null,
+      "type":"Confidence",
+      "name":"Confidence",
+      "unused":false,
+      "values":{
+          "Certain":{"dashArray":","},
+          "Likely":{"dashArray":"3,3"},
+          "Possible":{"dashArray":"3,6"}
+      }
+  }]
 }
 ```
 
