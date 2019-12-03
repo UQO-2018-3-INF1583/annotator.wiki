@@ -355,9 +355,11 @@ L'utilisateur doit pouvoir...
 1. Choisir le type.
 2. Appuyer sur "OK".
 
+Notons que dans le cas de l'ajout d'une annotation si ni une entité un événement n'est pas sélectionné et que l utilisateur clique sur le bouton "OK" aucune annotation ne doit être crée.
+
 ![Ajouter une entité ou un événement](https://i.imgur.com/Hd9pbw2.png "Ajouter une entité ou un événement")
 <p>Image: Ajouter une entité ou un événement</p>
-
+ 
 ##### Relation
 
 1.  Cibler les entités qu’on veut mettre en relation.
