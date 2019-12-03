@@ -319,7 +319,7 @@ Après cela, il doit pouvoir :
 <u>Relation entre deux entités</u>
 1.	La relation peut se faire de l’entité A vers l’entité B et inversement.
 2.	On doit choisir un seul type de relation pour chaque direction (A --> B ou B --> A), non pas le même type dans la liste de type de relation.
-3.	Être capable de faire des relations entre différents types d’entités.
+3.	Être capable de faire des relations entre différents types d’entités. Des arguments peuvent être spécifiés pour n'inclure que certaines entités.
 ![Gestion de relation entre annotations](https://i.imgur.com/IyZsE7z.png "Gestion de relation entre annotations")
 
 
@@ -347,6 +347,7 @@ Après cela, il doit pouvoir :
 #### 4.1.1 Ajouter une annotation <a name="ajouteruneannotation"></a>
 
 ##### <mark>Entité</mark>
+Une entité définit les types d'éléments pouvant être marqués dans le texte en tant que types de texte, tels que les mentions de "choses" réelles, telles que des personnes ou des emplacements. Une entité est liste avec un type par ligne.
 
 1. Sélectionner une section de texte.
 2. Choix d'un type dans la liste de type disponible à la gauche.
@@ -355,7 +356,7 @@ Après cela, il doit pouvoir :
 5. Appuyer sur "OK".
 
 ##### Événement
-
+Un évènement définit les associations n-aire entre d'autres annotations (entités ou événements).
 1. Sélectionner une section de texte.
 2. Choix d'un type d'événement.
 3. (?) Ajouter un (des) attribut(s) à l'événement.
@@ -372,6 +373,7 @@ Notons que dans le cas de l'ajout d'une annotation si ni une entité ou ni un é
 <p>Image: Ajouter une entité ou un événement</p>
  
 ##### Relation
+Une relation définit un type de relation, les entités qu’elle peut associer et, éventuellement, les propriétés de la relation. Une relation est fondamentalement une ligne entre deux entités, donc elle peut exister indépendamment.
 
 1.  Cibler les entités qu’on veut mettre en relation.
 2.	Cliquer sur la 1ere l'entité, garder enfoncé et déplacer le curseur sur l’autre entité.
