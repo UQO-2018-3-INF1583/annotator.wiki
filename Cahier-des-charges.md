@@ -826,6 +826,8 @@ Cette section permet aux administrateurs de système de déterminer quels utilis
 
 5.7.5 Un bouton devrait permettre à l’administrateur de projets d’assigner le projet à un autre administrateur de projet.
 
+5.7.6 Il doit y avoir un administrateur pour chaque projet en tout temps. Si l'utilisateur qui l'a créé souhaite l'assigner à un autre utilisateur afin que ce dernier s'en occupe, il doit lui confier avant de se retirer du groupe des administrateurs
+
 
 ### 6.0 Historique <a name="historique"></a>
 #### 6.1 Annotations <a name="annotarions"></a>
