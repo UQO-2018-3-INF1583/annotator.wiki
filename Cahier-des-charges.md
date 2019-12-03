@@ -740,6 +740,8 @@ Cette section permet aux administrateurs de déterminer les entités disponibles
 
 5.3.6. La liste est affichée en ordre alphabétique.
 
+5.3.7. Une entité doit avoir un nom. Un nom d'entité ne peut pas être composé d'espaces seulement.
+
 ### 5.4 Attributs <a name="5.4"></a>
 
 Cette section permet aux administrateurs de déterminer les attributs disponibles pour un projet.
@@ -753,6 +755,8 @@ Cette section permet aux administrateurs de déterminer les attributs disponible
 5.4.4. Un bouton sur chaque ligne permet la modification de l'attribut (nom, symbole ou catégorie).
 
 5.4.5. La liste des attributs est disponible dans l'interface de Brat comme attributs sur l'entity correspondant à la catégorie associée.
+
+5.4.6. Un attribut doit avoir un nom. Un nom d’attribut ne peut pas être composé d'espaces seulement.
 
 ### 5.5 Relations <a name="5.5"></a>
 
@@ -784,9 +788,9 @@ Cette section permet aux administrateurs de déterminer les événements disponi
 
 5.6.5. Les événements dans la liste sont disponibles dans l'interface de Brat comme events.
 
-5.6.6.1 Un événement est unique de nom pour un projet.
+5.6.6.1. Un événement est unique de nom pour un projet.
 
-5.6.6.2 Un événement doit avoir un nom. Le caractère « espace » ne peut être mis comme nom de l’événement.
+5.6.6.2. Un événement doit avoir un nom. Un nom d’événement ne peut pas être composé d'espaces seulement.
 
 5.6.7 Les fenêtres des événements doivent être fixes et permettre l’utilisation d’un ascenseur vertical.
 
