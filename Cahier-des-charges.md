@@ -265,6 +265,17 @@ L'utilisateur doit pouvoir...
 <p><b><u>Note</u> : L'utilisateur ne doit pas se connecter automatiquement après la creation de compte.  
 </b></p>
 
+#### **3.1.2** Interaction avec le bouton « Contact »
+Cette interface sert à contacter un membre (un annotateur ou un administrateur du projet). Cette interface est accessible par tout ce qui ont un compte valide. Par exemple, un lecteur peut l’utiliser pour contacter un membre de l’équipe des annotateurs.
+ 
+Pour accéder à cette fonctionnalité, l’utilisateur doit au préalable :
+ * Se connecter à l’application
+ * Cliquer sur « Contact »  
+   
+Après cela, il doit pouvoir :
+ * Entrer les informations de la personne qu’il souhaite contacter. 
+ * Écrire le message.
+ * Cliquer sur le bouton « Submit ».
 
 ### **3.2** Manipulation des projets <a name="3.2"></a>
 
