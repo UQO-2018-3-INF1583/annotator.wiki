@@ -222,15 +222,15 @@ Tâche assignée par l'administrateur du système.
 
 #### 2.1.3 Administrateur du système <a name="system"></a>
 
-Un administrateur système est un super-utilisateur connecté du système, qui possède tous les droits sur les utilisateurs du système
+Un administrateur système est un super-utilisateur connecté du système, qui possède tous les droits sur les utilisateurs du système.
 
 Il doit pouvoir...
 
 * Créer des projets.
 
-* Assigner des administrateurs de projets sur un ou des projets.
+* Assigner des annotateurs et des administrateurs de projets à un projet.
 
-* Visualiser les utilisateurs du système. Retirer ou modifier les membres et les letcteurs. L'interface utilisée pour afficher cette liste d'utilisateurs devra être accessible par l'administrateur système seulement. Tout autre utilisateur essayant d'accéder à cette interface sera bloqué et redirigé à la page d'accueil.
+* Visualiser les utilisateurs du système. Retirer ou modifier les membres et les lecteurs. L'interface utilisée pour afficher cette liste d'utilisateurs devra être accessible par l'administrateur système seulement. Tout autre utilisateur essayant d'accéder à cette interface sera bloqué et redirigé à la page d'accueil.
 
 * Faire des modifications au système lui-même en cas de besoin.
 
